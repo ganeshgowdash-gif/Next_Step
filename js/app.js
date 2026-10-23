@@ -37,8 +37,43 @@ const App = {
     this.setupRouter();
     this.bindGlobalEvents();
 
-    // 6. Navigate to initial route
+    // 6. Update Auth UI in Header
+    this.updateAuthNavUI();
+
+    // 7. Navigate to initial route
     this.handleRoute();
+  },
+
+  updateAuthNavUI() {
+    const navAuthBtn = document.getElementById('navAuthBtn');
+    const mobileAuthLink = document.getElementById('mobileAuthLink');
+    const isLogged = window.AuthService && window.AuthService.isLoggedIn();
+    const profile = window.AuthService ? window.AuthService.getUserProfile() : null;
+    const name = profile?.name || 'My Space';
+
+    if (navAuthBtn) {
+      if (isLogged) {
+        navAuthBtn.href = '#/myspace';
+        navAuthBtn.classList.add('logged-in');
+        navAuthBtn.innerHTML = `<span class="auth-icon">👤</span><span class="auth-label">${name}</span>`;
+        navAuthBtn.title = `${name} - My Space`;
+      } else {
+        navAuthBtn.href = '#/auth';
+        navAuthBtn.classList.remove('logged-in');
+        navAuthBtn.innerHTML = `<span class="auth-icon">👤</span><span class="auth-label" data-i18n="navLogin">${getTranslation('navLogin')}</span>`;
+        navAuthBtn.title = 'Student Login or Sign Up';
+      }
+    }
+
+    if (mobileAuthLink) {
+      if (isLogged) {
+        mobileAuthLink.href = '#/myspace';
+        mobileAuthLink.textContent = `👤 ${name} (${getTranslation('navMySpace')})`;
+      } else {
+        mobileAuthLink.href = '#/auth';
+        mobileAuthLink.textContent = `👤 ${getTranslation('navLogin')}`;
+      }
+    }
   },
 
   initTheme() {
@@ -49,7 +84,7 @@ const App = {
 
     const themeBtn = document.getElementById('themeToggleBtn');
     if (themeBtn) {
-      themeBtn.innerHTML = (theme === 'dark') ? '☀️ <span class="theme-label">Light</span>' : '🌙 <span class="theme-label">Dark</span>';
+      themeBtn.innerHTML = (theme === 'dark') ? '☀️' : '🌙';
     }
   },
 
@@ -61,7 +96,7 @@ const App = {
 
     const themeBtn = document.getElementById('themeToggleBtn');
     if (themeBtn) {
-      themeBtn.innerHTML = (next === 'dark') ? '☀️ <span class="theme-label">Light</span>' : '🌙 <span class="theme-label">Dark</span>';
+      themeBtn.innerHTML = (next === 'dark') ? '☀️' : '🌙';
     }
   },
 
@@ -71,7 +106,12 @@ const App = {
     });
 
     window.addEventListener('languageChanged', () => {
+      this.updateAuthNavUI();
       this.handleRoute();
+    });
+
+    window.addEventListener('nextstep:auth-changed', () => {
+      this.updateAuthNavUI();
     });
   },
 
@@ -82,21 +122,20 @@ const App = {
       themeBtn.addEventListener('click', () => this.toggleTheme());
     }
 
-    // Language toggle
-    const langBtn = document.getElementById('langToggleBtn');
-    if (langBtn) {
-      langBtn.addEventListener('click', () => {
-        const nextLang = (currentLang === 'en') ? 'kn' : 'en';
-        setLanguage(nextLang);
+    // Segmented Language switch buttons
+    document.querySelectorAll('.lang-seg-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.getAttribute('data-lang');
+        setLanguage(lang);
       });
-    }
+    });
 
     // Mobile menu toggle
     const mobileMenuBtn = document.getElementById('mobileMenuToggle');
     const mobileDrawer = document.getElementById('mobileDrawer');
     if (mobileMenuBtn && mobileDrawer) {
       mobileMenuBtn.addEventListener('click', () => {
-        mobileDrawer.style.display = (mobileDrawer.style.display === 'flex') ? 'none' : 'flex';
+        mobileDrawer.style.display = (mobileDrawer.style.display === 'flex' || mobileDrawer.style.display === 'block') ? 'none' : 'block';
       });
     }
 
@@ -143,6 +182,14 @@ const App = {
     } else if (route.startsWith('course/')) {
       const courseId = route.split('/')[1];
       this.renderCourseDetail(appContainer, courseId);
+    } else if (route === 'auth') {
+      if (window.AuthService && window.AuthService.isLoggedIn()) {
+        window.location.hash = '#/myspace';
+        return;
+      }
+      this.renderAuth(appContainer);
+    } else if (route === 'myspace') {
+      this.renderMySpace(appContainer);
     } else if (route === 'fees') {
       this.renderStandaloneFees(appContainer);
     } else if (route === 'colleges') {
@@ -434,6 +481,18 @@ const App = {
       ? (isKn ? '೧೦ನೇ ತರಗತಿ ನಂತರ' : 'After 10th (SSLC)') 
       : (isKn ? 'ಪಿಯುಸಿ / ೧೨ನೇ ನಂತರ' : 'After PU / 12th');
 
+    // Save recommendations permanently to user profile & session
+    const matchedIds = matchedCourses.map(c => c.id);
+    if (window.AuthService) {
+      window.AuthService.saveRecommendedCourses(matchedIds);
+    }
+    sessionStorage.setItem('nextstep_session_answers', JSON.stringify({
+      level: this.userState.level,
+      stream: this.userState.stream,
+      interests: this.userState.interests,
+      savedCourses: matchedIds
+    }));
+
     container.innerHTML = `
       <div class="step-flow-wrap" style="max-width: 1100px;">
         <!-- Stepper Progress Header -->
@@ -516,12 +575,21 @@ const App = {
             </button>
           </div>
         ` : `
-          <div class="courses-grid" style="margin-bottom: 3rem;">
+          <div class="courses-grid" style="margin-bottom: 2.5rem;">
             ${matchedCourses.map(c => this.generateResultCardHTML(c, isKn)).join('')}
           </div>
         `}
+
+        <!-- Colleges Near Me Section Mount Point -->
+        <div id="resultsNearbyCollegesMount"></div>
       </div>
     `;
+
+    // Mount Nearby Colleges component
+    const nearbyMount = document.getElementById('resultsNearbyCollegesMount');
+    if (nearbyMount) {
+      this.renderNearbyCollegesComponent(nearbyMount, { courseId: null });
+    }
 
     // Bind Budget Slider
     const budgetSlider = document.getElementById('resultsBudgetSlider');
@@ -819,6 +887,9 @@ const App = {
             </div>
           ` : ''}
 
+          <!-- Nearby Colleges Section specifically for this course -->
+          <div id="courseNearbyCollegesMount"></div>
+
           <!-- Back Button Footer -->
           <div style="margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border-light); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;">
             <a href="#/results" class="btn-secondary-outline">
@@ -831,6 +902,12 @@ const App = {
         </div>
       </div>
     `;
+
+    // Mount course specific nearby colleges
+    const courseNearbyMount = document.getElementById('courseNearbyCollegesMount');
+    if (courseNearbyMount) {
+      this.renderNearbyCollegesComponent(courseNearbyMount, { courseId: course.id });
+    }
   },
 
   // =========================================================================
@@ -1088,6 +1165,844 @@ const App = {
     `;
 
     FAQsEngine.init();
+  },
+
+  // =========================================================================
+  // NEARBY COLLEGES COMPONENT (Calculates distance via Haversine & 3 area modes)
+  // =========================================================================
+  renderNearbyCollegesComponent(mountEl, options = {}) {
+    if (!mountEl) return;
+    const isKn = (currentLang === 'kn');
+    const courseId = options.courseId || null;
+    const pref = window.GeoService ? window.GeoService.getLocationPreference() : { district: 'Bengaluru Urban', taluk: 'Bengaluru North', pincode: '560001', lat: 12.9716, lng: 77.5946 };
+
+    // Maintain local component state
+    if (!this.nearbyState) {
+      this.nearbyState = {
+        mode: 'dropdown',
+        selectedDistrict: pref.district || 'Bengaluru Urban',
+        selectedTaluk: pref.taluk || 'Bengaluru North',
+        pincode: pref.pincode || '560001',
+        coords: { lat: pref.lat || 12.9716, lng: pref.lng || 77.5946 },
+        quotaFilter: 'all',
+        maxFee: 2500000,
+        gpsLoading: false,
+        gpsError: ''
+      };
+    }
+
+    const state = this.nearbyState;
+    const allColleges = AppData.colleges || (window.FALLBACK_DATA ? window.FALLBACK_DATA.colleges : []);
+
+    // Filter and compute distances
+    const nearbyList = window.GeoService.getNearbyColleges(allColleges, state.coords, {
+      courseId: courseId,
+      quotaType: state.quotaFilter,
+      maxFee: state.maxFee < 2500000 ? state.maxFee : null
+    });
+
+    const districts = window.GeoService.getDistricts();
+    const taluks = window.GeoService.getTaluks(state.selectedDistrict);
+
+    // Check if any college is within 50 km or in the chosen district
+    const hasVeryCloseColleges = nearbyList.some(c => c.distanceKm <= 50 || c.district === state.selectedDistrict);
+
+    mountEl.innerHTML = `
+      <div class="nearby-colleges-container">
+        <h3 class="nearby-colleges-title">
+          <span>📍</span> <span>${getTranslation('nearbyCollegesTitle')}</span>
+        </h3>
+        <p class="nearby-colleges-subtitle">
+          ${getTranslation('nearbyCollegesSubtitle')}
+        </p>
+
+        <!-- Area Selector Toolbar -->
+        <div class="area-selector-toolbar">
+          <div class="area-mode-tabs">
+            <button type="button" class="area-mode-tab ${state.mode === 'dropdown' ? 'active' : ''}" id="tabAreaDropdown">
+              🏛️ ${getTranslation('tabAreaDropdown')}
+            </button>
+            <button type="button" class="area-mode-tab ${state.mode === 'pincode' ? 'active' : ''}" id="tabAreaPincode">
+              📮 ${getTranslation('tabAreaPincode')}
+            </button>
+            <button type="button" class="area-mode-tab ${state.mode === 'gps' ? 'active' : ''}" id="tabAreaGps">
+              🧭 ${getTranslation('tabAreaGps')}
+            </button>
+          </div>
+
+          <!-- Area Controls based on Mode -->
+          <div class="area-controls-row">
+            ${state.mode === 'dropdown' ? `
+              <select class="area-select-input" id="selNearbyDistrict">
+                ${districts.map(d => `<option value="${d}" ${d === state.selectedDistrict ? 'selected' : ''}>${d}</option>`).join('')}
+              </select>
+              <select class="area-select-input" id="selNearbyTaluk">
+                ${taluks.map(t => `<option value="${t}" ${t === state.selectedTaluk ? 'selected' : ''}>${t}</option>`).join('')}
+              </select>
+              <button type="button" class="btn-apply-area" id="btnApplyDistrict">
+                ${getTranslation('btnApplyArea')}
+              </button>
+            ` : ''}
+
+            ${state.mode === 'pincode' ? `
+              <input type="text" class="area-pincode-input" id="inputNearbyPin" maxlength="6" placeholder="e.g. 560001" value="${state.pincode || ''}">
+              <button type="button" class="btn-apply-area" id="btnApplyPin">
+                ${getTranslation('btnApplyArea')}
+              </button>
+            ` : ''}
+
+            ${state.mode === 'gps' ? `
+              <button type="button" class="btn-apply-area" id="btnDetectGps" ${state.gpsLoading ? 'disabled' : ''}>
+                ${state.gpsLoading ? (isKn ? 'ಪತ್ತೆಹಚ್ಚಲಾಗುತ್ತಿದೆ...' : 'Detecting...') : getTranslation('btnLocateMe')}
+              </button>
+              ${state.gpsError ? `<span style="font-size: 0.85rem; color: #ef4444;">${state.gpsError}</span>` : ''}
+            ` : ''}
+          </div>
+
+          <!-- Filters: Quota & Fee -->
+          <div style="display: flex; gap: 1rem; align-items: center; margin-top: 1rem; flex-wrap: wrap; padding-top: 0.75rem; border-top: 1px solid var(--border-light);">
+            <div style="display: flex; align-items: center; gap: 0.4rem;">
+              <label style="font-size: 0.82rem; font-weight: 700; color: var(--text-muted);">${getTranslation('filterCollegeType')}</label>
+              <select class="area-select-input" id="selNearbyQuota" style="font-size: 0.84rem; padding: 0.35rem 0.65rem;">
+                <option value="all" ${state.quotaFilter === 'all' ? 'selected' : ''}>${getTranslation('allTypes')}</option>
+                <option value="Government" ${state.quotaFilter === 'Government' ? 'selected' : ''}>${getTranslation('typeGovt')}</option>
+                <option value="Aided" ${state.quotaFilter === 'Aided' ? 'selected' : ''}>${getTranslation('typeAided')}</option>
+                <option value="Private" ${state.quotaFilter === 'Private' ? 'selected' : ''}>${getTranslation('typePrivate')}</option>
+              </select>
+            </div>
+            <div style="font-size: 0.85rem; color: var(--text-subtle);">
+              <span>📍 ${state.selectedDistrict} (${state.selectedTaluk || state.pincode})</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Fallback notice if no college found right in this taluk -->
+        ${!hasVeryCloseColleges ? `
+          <div style="background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.3); border-radius: var(--radius-md); padding: 0.75rem 1rem; font-size: 0.88rem; color: #92400e; margin-bottom: 1.25rem;">
+            ⚠️ ${getTranslation('noNearbyCollegesNotice')}
+          </div>
+        ` : ''}
+
+        <!-- Colleges List -->
+        <div class="nearby-colleges-list">
+          ${nearbyList.length === 0 ? `
+            <div style="text-align: center; padding: 2rem; color: var(--text-muted);">
+              ${getTranslation('noResultsFound')}
+            </div>
+          ` : nearbyList.slice(0, 10).map(col => {
+            const isBookmarked = window.AuthService ? window.AuthService.isCollegeBookmarked(col.id) : false;
+            const distLabel = col.distanceKm !== 999 ? `${col.distanceKm} ${getTranslation('labelDistanceAway')}` : '';
+            return `
+              <div class="nearby-college-item-card">
+                <div style="flex: 1; min-width: 260px;">
+                  <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem; flex-wrap: wrap;">
+                    <span class="step-stepper-pill" style="font-size: 0.75rem;">${col.type}</span>
+                    <span style="font-size: 0.8rem; font-weight: 700; color: var(--text-subtle);">📍 ${col.taluk || col.district}, ${col.district}</span>
+                    ${distLabel ? `<span class="college-distance-badge">🚗 ${distLabel}</span>` : ''}
+                  </div>
+                  <h4 style="font-size: 1.1rem; font-weight: 800; color: var(--text-main); margin-bottom: 0.35rem;">
+                    ${col.name}
+                  </h4>
+                  <div style="font-size: 0.85rem; color: var(--text-muted);">
+                    <strong>${isKn ? 'ಆರಂಭಿಕ ವಾರ್ಷಿಕ ಶುಲ್ಕ:' : 'Starting Yearly Fee:'}</strong> 
+                    <span style="font-weight: 800; color: var(--accent-emerald);">${FeesEngine.formatINR(col.minYearlyFee)}</span>
+                  </div>
+                </div>
+
+                <div style="display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap;">
+                  <a href="https://www.google.com/maps/dir/?api=1&destination=${col.lat},${col.lng}" target="_blank" rel="noopener noreferrer" class="btn-maps-directions" title="Open Google Maps directions">
+                    🗺️ ${getTranslation('btnGetDirections')}
+                  </a>
+                  <button type="button" class="btn-bookmark-college ${isBookmarked ? 'bookmarked' : ''}" data-col-id="${col.id}">
+                    ${isBookmarked ? getTranslation('btnSavedCollege') : getTranslation('btnSaveCollege')}
+                  </button>
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      </div>
+    `;
+
+    // Bind Area Tab Switches
+    mountEl.querySelector('#tabAreaDropdown')?.addEventListener('click', () => {
+      state.mode = 'dropdown';
+      this.renderNearbyCollegesComponent(mountEl, options);
+    });
+    mountEl.querySelector('#tabAreaPincode')?.addEventListener('click', () => {
+      state.mode = 'pincode';
+      this.renderNearbyCollegesComponent(mountEl, options);
+    });
+    mountEl.querySelector('#tabAreaGps')?.addEventListener('click', () => {
+      state.mode = 'gps';
+      this.renderNearbyCollegesComponent(mountEl, options);
+    });
+
+    // Bind District Dropdown change
+    const selDist = mountEl.querySelector('#selNearbyDistrict');
+    if (selDist) {
+      selDist.addEventListener('change', (e) => {
+        state.selectedDistrict = e.target.value;
+        const newTaluks = window.GeoService.getTaluks(state.selectedDistrict);
+        state.selectedTaluk = newTaluks[0] || '';
+        const coords = window.GeoService.getCoordinatesForDistrict(state.selectedDistrict);
+        if (coords) {
+          state.coords = { lat: coords.lat, lng: coords.lng };
+          state.pincode = coords.pincode;
+        }
+        this.renderNearbyCollegesComponent(mountEl, options);
+      });
+    }
+
+    // Bind Taluk Dropdown change
+    const selTaluk = mountEl.querySelector('#selNearbyTaluk');
+    if (selTaluk) {
+      selTaluk.addEventListener('change', (e) => {
+        state.selectedTaluk = e.target.value;
+      });
+    }
+
+    // Bind Apply District button
+    mountEl.querySelector('#btnApplyDistrict')?.addEventListener('click', () => {
+      window.GeoService.saveLocationPreference({
+        district: state.selectedDistrict,
+        taluk: state.selectedTaluk,
+        pincode: state.pincode,
+        lat: state.coords.lat,
+        lng: state.coords.lng
+      });
+      this.renderNearbyCollegesComponent(mountEl, options);
+    });
+
+    // Bind Apply PIN button
+    mountEl.querySelector('#btnApplyPin')?.addEventListener('click', () => {
+      const pinVal = mountEl.querySelector('#inputNearbyPin')?.value?.trim();
+      const coords = window.GeoService.getCoordinatesForPincode(pinVal);
+      if (coords) {
+        state.pincode = pinVal;
+        state.selectedDistrict = coords.district;
+        state.coords = { lat: coords.lat, lng: coords.lng };
+        window.GeoService.saveLocationPreference({
+          district: coords.district,
+          taluk: coords.district,
+          pincode: pinVal,
+          lat: coords.lat,
+          lng: coords.lng
+        });
+        this.renderNearbyCollegesComponent(mountEl, options);
+      } else {
+        alert(isKn ? 'ದಯವಿಟ್ಟು ಸರಿಯಾದ ೬-ಅಂಕಿಯ ಕರ್ನಾಟಕ ಪಿನ್ ಕೋಡ್ ನಮೂದಿಸಿ (560000 - 591999)' : 'Please enter a valid 6-digit Karnataka PIN code (560000 - 591999)');
+      }
+    });
+
+    // Bind Detect GPS Location
+    mountEl.querySelector('#btnDetectGps')?.addEventListener('click', async () => {
+      state.gpsLoading = true;
+      state.gpsError = '';
+      this.renderNearbyCollegesComponent(mountEl, options);
+
+      try {
+        const gpsLoc = await window.GeoService.getUserCurrentLocation();
+        state.coords = { lat: gpsLoc.lat, lng: gpsLoc.lng };
+        state.selectedDistrict = gpsLoc.district;
+        state.selectedTaluk = gpsLoc.district;
+        state.gpsLoading = false;
+        window.GeoService.saveLocationPreference({
+          district: gpsLoc.district,
+          taluk: gpsLoc.district,
+          lat: gpsLoc.lat,
+          lng: gpsLoc.lng
+        });
+        this.renderNearbyCollegesComponent(mountEl, options);
+      } catch (err) {
+        state.gpsLoading = false;
+        state.gpsError = err.message || getTranslation('locationPermissionDenied');
+        this.renderNearbyCollegesComponent(mountEl, options);
+      }
+    });
+
+    // Bind Quota Filter
+    mountEl.querySelector('#selNearbyQuota')?.addEventListener('change', (e) => {
+      state.quotaFilter = e.target.value;
+      this.renderNearbyCollegesComponent(mountEl, options);
+    });
+
+    // Bind Bookmark button clicks
+    mountEl.querySelectorAll('.btn-bookmark-college').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const colId = btn.getAttribute('data-col-id');
+        const isNowSaved = await window.AuthService.toggleCollegeBookmark(colId);
+        btn.classList.toggle('bookmarked', isNowSaved);
+        btn.textContent = isNowSaved ? getTranslation('btnSavedCollege') : getTranslation('btnSaveCollege');
+      });
+    });
+  },
+
+  // =========================================================================
+  // AUTHENTICATION VIEW (#/auth)
+  // =========================================================================
+  renderAuth(container) {
+    const isKn = (currentLang === 'kn');
+    if (!this.authState) {
+      this.authState = {
+        tab: 'phone', // 'phone' or 'email'
+        emailMode: 'signin', // 'signin' or 'signup'
+        phoneStep: 'enter_phone', // 'enter_phone' or 'enter_otp'
+        phone: '',
+        otpCode: '',
+        countdown: 30,
+        timerId: null,
+        feedback: null, // { type: 'error'|'success', msg: '' }
+        email: '',
+        password: '',
+        fullName: ''
+      };
+    }
+
+    const state = this.authState;
+    const isDev = window.AuthService ? window.AuthService.isDevMode() : false;
+
+    container.innerHTML = `
+      <div class="auth-page-wrap">
+        <div class="auth-card">
+          <div class="auth-header">
+            <div class="auth-brand-badge">🎓</div>
+            <h1 class="auth-title">${getTranslation('authTitle')}</h1>
+            <p class="auth-subtitle">${getTranslation('authSubtitle')}</p>
+          </div>
+
+          ${isDev ? `
+            <div class="auth-dev-banner">
+              <strong>${getTranslation('devModeNotice')}</strong>
+            </div>
+          ` : ''}
+
+          <!-- Feedback message -->
+          ${state.feedback ? `
+            <div class="auth-feedback-banner ${state.feedback.type}">
+              <span>${state.feedback.type === 'error' ? '⚠️' : '✅'}</span>
+              <span>${state.feedback.msg}</span>
+            </div>
+          ` : ''}
+
+          <!-- Auth Mode Tabs -->
+          <div class="auth-tabs-row">
+            <button type="button" class="auth-tab-btn ${state.tab === 'phone' ? 'active' : ''}" id="btnAuthTabPhone">
+              ${getTranslation('tabPhone')}
+            </button>
+            <button type="button" class="auth-tab-btn ${state.tab === 'email' ? 'active' : ''}" id="btnAuthTabEmail">
+              ${getTranslation('tabEmail')}
+            </button>
+          </div>
+
+          <!-- TAB 1: PHONE AUTH -->
+          ${state.tab === 'phone' ? `
+            <form id="phoneAuthForm" onsubmit="return false;">
+              ${state.phoneStep === 'enter_phone' ? `
+                <div class="auth-form-group">
+                  <label class="auth-label" for="phoneInput">${getTranslation('phoneLabel')}</label>
+                  <div class="phone-input-wrap">
+                    <span class="phone-prefix-badge">🇮🇳 +91</span>
+                    <input 
+                      type="tel" 
+                      id="phoneInput" 
+                      class="auth-input phone-input-field" 
+                      maxlength="10" 
+                      placeholder="${getTranslation('phonePlaceholder')}" 
+                      value="${state.phone}"
+                      required
+                    >
+                  </div>
+                  <small style="font-size: 0.78rem; color: var(--text-subtle); margin-top: 4px; display: block;">
+                    ${isKn ? '೧೦-ಅಂಕಿಯ ಭಾರತೀಯ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ (೬-೯ ರಿಂದ ಆರಂಭವಾಗುವ)' : 'Enter 10-digit Indian mobile number (starts with 6, 7, 8, or 9)'}
+                  </small>
+                </div>
+
+                <button type="submit" class="btn-auth-submit" id="btnSubmitSendOtp">
+                  ${getTranslation('btnSendOtp')} →
+                </button>
+              ` : `
+                <div class="auth-form-group">
+                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.45rem;">
+                    <label class="auth-label" style="margin: 0;">${getTranslation('otpLabel')}</label>
+                    <span style="font-size: 0.82rem; color: var(--primary-600); font-weight: 700;">+91 ${state.phone}</span>
+                  </div>
+                  <input 
+                    type="text" 
+                    id="otpInput" 
+                    class="auth-input" 
+                    maxlength="6" 
+                    placeholder="123456" 
+                    value="${state.otpCode}" 
+                    style="letter-spacing: 0.25em; font-size: 1.25rem; text-align: center;"
+                    required
+                  >
+                </div>
+
+                <button type="submit" class="btn-auth-submit" id="btnSubmitVerifyOtp">
+                  ${getTranslation('btnVerifyOtp')}
+                </button>
+
+                <div class="resend-timer-box">
+                  <button type="button" class="btn-text-link" id="btnEditPhone">
+                    ← ${isKn ? 'ಸಂಖ್ಯೆ ಬದಲಿಸಿ' : 'Change Number'}
+                  </button>
+
+                  <span id="resendTimerText">
+                    ${state.countdown > 0 
+                      ? getTranslation('resendInSeconds', { sec: state.countdown }) 
+                      : `<button type="button" class="btn-text-link" id="btnResendOtp">${getTranslation('btnResendOtp')}</button>`}
+                  </span>
+                </div>
+              `}
+            </form>
+          ` : `
+            <!-- TAB 2: EMAIL AUTH -->
+            <form id="emailAuthForm" onsubmit="return false;">
+              ${state.emailMode === 'signup' ? `
+                <div class="auth-form-group">
+                  <label class="auth-label" for="emailFullName">${getTranslation('fullNameLabel')}</label>
+                  <input type="text" id="emailFullName" class="auth-input" placeholder="e.g. Rahul Patil" value="${state.fullName}">
+                </div>
+              ` : ''}
+
+              <div class="auth-form-group">
+                <label class="auth-label" for="emailInput">${getTranslation('emailLabel')}</label>
+                <input type="email" id="emailInput" class="auth-input" placeholder="student@example.com" value="${state.email}" required>
+              </div>
+
+              <div class="auth-form-group">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.45rem;">
+                  <label class="auth-label" style="margin: 0;" for="passwordInput">${getTranslation('passwordLabel')}</label>
+                  ${state.emailMode === 'signin' ? `
+                    <button type="button" class="btn-text-link" id="btnForgotPass" style="font-size: 0.8rem;">
+                      ${getTranslation('btnForgotPassword')}
+                    </button>
+                  ` : ''}
+                </div>
+                <input type="password" id="passwordInput" class="auth-input" placeholder="••••••••" minlength="8" value="${state.password}" required>
+              </div>
+
+              <button type="submit" class="btn-auth-submit" id="btnSubmitEmailAuth">
+                ${state.emailMode === 'signup' ? getTranslation('btnSignUp') : getTranslation('btnSignIn')} →
+              </button>
+
+              <div style="text-align: center; margin-top: 1.25rem; font-size: 0.88rem;">
+                ${state.emailMode === 'signin' ? `
+                  <span>${isKn ? 'ಹೊಸ ವಿದ್ಯಾರ್ಥಿಯೇ?' : 'New student?'} </span>
+                  <button type="button" class="btn-text-link" id="btnToggleEmailMode">
+                    ${getTranslation('needAccount')}
+                  </button>
+                ` : `
+                  <span>${isKn ? 'ಈಗಾಗಲೇ ಖಾತೆ ಹೊಂದಿದ್ದೀರಾ?' : 'Already have an account?'} </span>
+                  <button type="button" class="btn-text-link" id="btnToggleEmailMode">
+                    ${getTranslation('alreadyHaveAccount')}
+                  </button>
+                `}
+              </div>
+            </form>
+          `}
+        </div>
+      </div>
+    `;
+
+    // Bind Tab Switching
+    container.querySelector('#btnAuthTabPhone')?.addEventListener('click', () => {
+      state.tab = 'phone';
+      state.feedback = null;
+      this.renderAuth(container);
+    });
+
+    container.querySelector('#btnAuthTabEmail')?.addEventListener('click', () => {
+      state.tab = 'email';
+      state.feedback = null;
+      this.renderAuth(container);
+    });
+
+    // TAB 1 HANDLERS: Phone Auth
+    const sendOtpBtn = container.querySelector('#btnSubmitSendOtp');
+    if (sendOtpBtn) {
+      sendOtpBtn.addEventListener('click', async () => {
+        const phoneVal = container.querySelector('#phoneInput')?.value?.trim();
+        state.phone = phoneVal;
+        state.feedback = null;
+
+        try {
+          sendOtpBtn.disabled = true;
+          sendOtpBtn.textContent = isKn ? 'OTP ಕಳುಹಿಸಲಾಗುತ್ತಿದೆ...' : 'Sending OTP...';
+          await window.AuthService.sendPhoneOtp(phoneVal, 'recaptcha-container');
+          state.phoneStep = 'enter_otp';
+          state.countdown = 30;
+
+          // Start 30s countdown timer
+          if (state.timerId) clearInterval(state.timerId);
+          state.timerId = setInterval(() => {
+            state.countdown--;
+            const timerEl = document.getElementById('resendTimerText');
+            if (timerEl) {
+              if (state.countdown > 0) {
+                timerEl.textContent = getTranslation('resendInSeconds', { sec: state.countdown });
+              } else {
+                clearInterval(state.timerId);
+                timerEl.innerHTML = `<button type="button" class="btn-text-link" id="btnResendOtp">${getTranslation('btnResendOtp')}</button>`;
+                document.getElementById('btnResendOtp')?.addEventListener('click', () => sendOtpBtn.click());
+              }
+            }
+          }, 1000);
+
+          this.renderAuth(container);
+        } catch (err) {
+          sendOtpBtn.disabled = false;
+          sendOtpBtn.textContent = `${getTranslation('btnSendOtp')} →`;
+          let msg = err.message;
+          if (err.message === 'INVALID_PHONE_FORMAT') msg = getTranslation('errInvalidPhone');
+          else if (err.message === 'TOO_MANY_ATTEMPTS') msg = getTranslation('errTooManyAttempts');
+          state.feedback = { type: 'error', msg };
+          this.renderAuth(container);
+        }
+      });
+    }
+
+    const verifyOtpBtn = container.querySelector('#btnSubmitVerifyOtp');
+    if (verifyOtpBtn) {
+      verifyOtpBtn.addEventListener('click', async () => {
+        const otpVal = container.querySelector('#otpInput')?.value?.trim();
+        state.otpCode = otpVal;
+        state.feedback = null;
+
+        try {
+          verifyOtpBtn.disabled = true;
+          verifyOtpBtn.textContent = isKn ? 'ದೃಢೀಕರಿಸಲಾಗುತ್ತಿದೆ...' : 'Verifying...';
+          await window.AuthService.verifyPhoneOtp(otpVal);
+          if (state.timerId) clearInterval(state.timerId);
+          window.location.hash = '#/myspace';
+        } catch (err) {
+          verifyOtpBtn.disabled = false;
+          verifyOtpBtn.textContent = getTranslation('btnVerifyOtp');
+          let msg = err.message;
+          if (err.message === 'WRONG_OTP') msg = getTranslation('errWrongOtp');
+          else if (err.message === 'OTP_EXPIRED') msg = getTranslation('errExpiredOtp');
+          else if (err.message === 'TOO_MANY_ATTEMPTS') msg = getTranslation('errTooManyAttempts');
+          state.feedback = { type: 'error', msg };
+          this.renderAuth(container);
+        }
+      });
+    }
+
+    container.querySelector('#btnEditPhone')?.addEventListener('click', () => {
+      state.phoneStep = 'enter_phone';
+      state.feedback = null;
+      if (state.timerId) clearInterval(state.timerId);
+      this.renderAuth(container);
+    });
+
+    // TAB 2 HANDLERS: Email Auth
+    container.querySelector('#btnToggleEmailMode')?.addEventListener('click', () => {
+      state.emailMode = (state.emailMode === 'signin') ? 'signup' : 'signin';
+      state.feedback = null;
+      this.renderAuth(container);
+    });
+
+    container.querySelector('#btnForgotPass')?.addEventListener('click', async () => {
+      const email = container.querySelector('#emailInput')?.value?.trim();
+      if (!email) {
+        state.feedback = { type: 'error', msg: getTranslation('errInvalidEmail') };
+        this.renderAuth(container);
+        return;
+      }
+      try {
+        await window.AuthService.sendPasswordReset(email);
+        state.feedback = { type: 'success', msg: getTranslation('passwordResetSent') };
+        this.renderAuth(container);
+      } catch (e) {
+        state.feedback = { type: 'error', msg: getTranslation('errInvalidEmail') };
+        this.renderAuth(container);
+      }
+    });
+
+    const submitEmailBtn = container.querySelector('#btnSubmitEmailAuth');
+    if (submitEmailBtn) {
+      submitEmailBtn.addEventListener('click', async () => {
+        const email = container.querySelector('#emailInput')?.value?.trim();
+        const pass = container.querySelector('#passwordInput')?.value;
+        const name = container.querySelector('#emailFullName')?.value?.trim();
+        state.email = email;
+        state.password = pass;
+        state.feedback = null;
+
+        if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          state.feedback = { type: 'error', msg: getTranslation('errInvalidEmail') };
+          this.renderAuth(container);
+          return;
+        }
+
+        if (!pass || pass.length < 8) {
+          state.feedback = { type: 'error', msg: getTranslation('errShortPassword') };
+          this.renderAuth(container);
+          return;
+        }
+
+        try {
+          submitEmailBtn.disabled = true;
+          submitEmailBtn.textContent = isKn ? 'ಪ್ರಕ್ರಿಯೆ ನಡೆಯುತ್ತಿದೆ...' : 'Processing...';
+
+          if (state.emailMode === 'signup') {
+            await window.AuthService.signUpWithEmail(email, pass, name);
+          } else {
+            await window.AuthService.signInWithEmail(email, pass);
+          }
+          window.location.hash = '#/myspace';
+        } catch (err) {
+          submitEmailBtn.disabled = false;
+          submitEmailBtn.textContent = state.emailMode === 'signup' ? `${getTranslation('btnSignUp')} →` : `${getTranslation('btnSignIn')} →`;
+          let msg = err.message;
+          if (err.message === 'INVALID_CREDENTIALS') msg = getTranslation('errInvalidCreds');
+          else if (err.message === 'PASSWORD_TOO_SHORT') msg = getTranslation('errShortPassword');
+          else if (err.message === 'EMAIL_EXISTS') msg = isKn ? 'ಈ ಇಮೇಲ್ ಈಗಾಗಲೇ ನೋಂದಾಯಿತವಾಗಿದೆ. ಲಾಗಿನ್ ಆಗಿ.' : 'An account with this email already exists.';
+          state.feedback = { type: 'error', msg };
+          this.renderAuth(container);
+        }
+      });
+    }
+  },
+
+  // =========================================================================
+  // USER ACCOUNT AREA: "My Space" Dashboard (#/myspace)
+  // =========================================================================
+  renderMySpace(container) {
+    const isKn = (currentLang === 'kn');
+    const isLogged = window.AuthService && window.AuthService.isLoggedIn();
+
+    if (!isLogged) {
+      container.innerHTML = `
+        <div class="myspace-dashboard-wrap" style="text-align: center; padding: 4rem 1.5rem;">
+          <div style="font-size: 3.5rem; margin-bottom: 1rem;">👤</div>
+          <h2 style="font-size: 1.8rem; font-weight: 800; margin-bottom: 0.5rem;">${getTranslation('mySpaceTitle')}</h2>
+          <p style="font-size: 1rem; color: var(--text-muted); max-width: 500px; margin: 0 auto 2rem; line-height: 1.5;">
+            ${isKn ? 'ನಿಮ್ಮ ಶಿಫಾರಸು ಕೋರ್ಸ್‌ಗಳು, ಉಳಿಸಿದ ಕಾಲೇಜುಗಳು ಮತ್ತು ರಸಪ್ರಶ್ನೆ ಫಲಿತಾಂಶಗಳನ್ನು ನೋಡಲು ದಯವಿಟ್ಟು ಲಾಗಿನ್ ಆಗಿ.' : 'Sign in to access your personal space with saved recommendations, shortlisted colleges, and profile preferences.'}
+          </p>
+          <a href="#/auth" class="btn-primary-quiz" style="padding: 0.8rem 1.8rem; font-size: 1rem;">
+            ${getTranslation('navLogin')} →
+          </a>
+        </div>
+      `;
+      return;
+    }
+
+    const profile = window.AuthService.getUserProfile();
+    const allCourses = AppData.courses || [];
+    const allColleges = AppData.colleges || [];
+
+    // Resolve saved courses objects
+    const savedCoursesList = (profile.savedCourses || []).map(cid => allCourses.find(c => c.id === cid)).filter(Boolean);
+
+    // Resolve shortlisted colleges objects
+    const savedCollegesList = (profile.savedColleges || []).map(cid => allColleges.find(col => col.id === cid)).filter(Boolean);
+
+    container.innerHTML = `
+      <div class="myspace-dashboard-wrap">
+        <!-- Header Profile Banner -->
+        <div class="myspace-header-card">
+          <div class="myspace-user-info">
+            <div class="myspace-avatar-circle">👤</div>
+            <div>
+              <h1 class="myspace-user-name">${profile.name}</h1>
+              <div class="myspace-user-tag">
+                📱 ${profile.phone || profile.email} &bull; 📍 ${profile.district}
+              </div>
+            </div>
+          </div>
+
+          <div class="myspace-actions-row">
+            <button type="button" class="btn-logout" id="btnLogoutMySpace">
+              🚪 ${getTranslation('navLogout')}
+            </button>
+          </div>
+        </div>
+
+        <!-- Section 1: Profile Details -->
+        <div class="dashboard-card-section">
+          <div class="dashboard-section-title">
+            <span>👤 ${getTranslation('profileSectionTitle')}</span>
+            <button type="button" class="btn-secondary-outline" id="btnToggleEditProfile" style="font-size: 0.82rem; padding: 0.4rem 0.85rem;">
+              ✏️ ${getTranslation('btnEditProfile')}
+            </button>
+          </div>
+
+          <!-- Edit Profile Form (Hidden by default) -->
+          <div id="editProfileFormWrap" style="display: none; background: var(--bg-surface-subtle); padding: 1.25rem; border-radius: var(--radius-lg); margin-bottom: 1.5rem;">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 1rem;">
+              <div>
+                <label class="auth-label">${getTranslation('fullNameLabel')}</label>
+                <input type="text" id="editProfileName" class="auth-input" value="${profile.name}">
+              </div>
+              <div>
+                <label class="auth-label">${getTranslation('selectDistrictPrompt')}</label>
+                <select id="editProfileDistrict" class="auth-input">
+                  ${window.GeoService.getDistricts().map(d => `<option value="${d}" ${d === profile.district ? 'selected' : ''}>${d}</option>`).join('')}
+                </select>
+              </div>
+              <div>
+                <label class="auth-label">PIN Code</label>
+                <input type="text" id="editProfilePin" class="auth-input" maxlength="6" value="${profile.pincode || ''}">
+              </div>
+            </div>
+            <button type="button" class="btn-apply-area" id="btnSaveProfileEdits">
+              ${isKn ? 'ಉಳಿಸಿ' : 'Save Changes'}
+            </button>
+          </div>
+
+          <div class="profile-meta-grid">
+            <div class="profile-meta-item">
+              <div class="profile-meta-label">${getTranslation('labelClassLevel')}</div>
+              <div class="profile-meta-value">${profile.level === 'after_10th' ? (isKn ? '೧೦ನೇ ತರಗತಿ (SSLC)' : '10th (SSLC)') : (isKn ? 'ಪಿಯುಸಿ (12th)' : 'PU (12th)')}</div>
+            </div>
+            <div class="profile-meta-item">
+              <div class="profile-meta-label">${getTranslation('labelStream')}</div>
+              <div class="profile-meta-value" style="text-transform: capitalize;">${profile.stream || 'General'}</div>
+            </div>
+            <div class="profile-meta-item">
+              <div class="profile-meta-label">${getTranslation('labelDistrictArea')}</div>
+              <div class="profile-meta-value">${profile.district} (${profile.pincode || ''})</div>
+            </div>
+            <div class="profile-meta-item">
+              <div class="profile-meta-label">${getTranslation('labelPreferredLang')}</div>
+              <div class="profile-meta-value">${profile.language === 'kn' ? 'ಕನ್ನಡ (Kannada)' : 'English'}</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 2: Saved Interests & Career Focus -->
+        <div class="dashboard-card-section">
+          <div class="dashboard-section-title">
+            <span>✨ ${getTranslation('savedInterestsTitle')}</span>
+            <a href="#/quiz" class="btn-secondary-outline" style="font-size: 0.82rem; padding: 0.4rem 0.85rem;">
+              🎯 ${isKn ? 'ರಸಪ್ರಶ್ನೆ ತೆಗೆದುಕೊಳ್ಳಿ' : 'Take Career Quiz'}
+            </a>
+          </div>
+
+          ${(!profile.savedInterests || profile.savedInterests.length === 0) ? `
+            <p style="color: var(--text-muted); font-size: 0.95rem;">${getTranslation('noSavedInterests')}</p>
+          ` : `
+            <div style="display: flex; flex-wrap: wrap; gap: 0.6rem;">
+              ${profile.savedInterests.map(item => `
+                <span class="pill-course" style="font-size: 0.92rem; padding: 0.45rem 0.95rem;">
+                  ${item}
+                </span>
+              `).join('')}
+            </div>
+          `}
+        </div>
+
+        <!-- Section 3: Saved Course Recommendations (Fixed from Step 3) -->
+        <div class="dashboard-card-section">
+          <div class="dashboard-section-title">
+            <div>
+              <span>🎯 ${getTranslation('savedCoursesTitle')}</span>
+              <p style="font-size: 0.85rem; font-weight: 500; color: var(--text-muted); margin-top: 0.25rem;">
+                ${getTranslation('savedCoursesDesc')}
+              </p>
+            </div>
+            <a href="#/step1" class="btn-secondary-outline" style="font-size: 0.82rem; padding: 0.4rem 0.85rem; white-space: nowrap;">
+              ${getTranslation('btnUpdateAnswers')}
+            </a>
+          </div>
+
+          ${savedCoursesList.length === 0 ? `
+            <div style="text-align: center; padding: 2rem; background: var(--bg-surface-subtle); border-radius: var(--radius-lg);">
+              <p style="color: var(--text-muted); margin-bottom: 1rem;">
+                ${isKn ? 'ನೀವು ಇನ್ನೂ ಕೋರ್ಸ್ ಶಿಫಾರಸುಗಳನ್ನು ಉಳಿಸಿಲ್ಲ. ೩-ಹಂತದ ಮಾರ್ಗದಲ್ಲಿ ಭಾಗವಹಿಸಿ.' : 'No course suggestions saved yet. Complete the 3-step pathway to generate and lock your recommendations.'}
+              </p>
+              <a href="#/step1" class="btn-primary-quiz">${isKn ? '೩-ಹಂತದ ಆಯ್ಕೆ ಪ್ರಾರಂಭಿಸಿ' : 'Start 3-Step Flow'} →</a>
+            </div>
+          ` : `
+            <div class="courses-grid">
+              ${savedCoursesList.map(c => this.generateResultCardHTML(c, isKn)).join('')}
+            </div>
+          `}
+        </div>
+
+        <!-- Section 4: Shortlisted Colleges -->
+        <div class="dashboard-card-section">
+          <div class="dashboard-section-title">
+            <span>🏫 ${getTranslation('savedCollegesTitle')} (${savedCollegesList.length})</span>
+            <a href="#/colleges" class="btn-secondary-outline" style="font-size: 0.82rem; padding: 0.4rem 0.85rem;">
+              🔍 ${isKn ? 'ಇನ್ನಷ್ಟು ಕಾಲೇಜು ಹುಡುಕಿ' : 'Browse All Colleges'}
+            </a>
+          </div>
+
+          ${savedCollegesList.length === 0 ? `
+            <div style="text-align: center; padding: 2.5rem 1.5rem; background: var(--bg-surface-subtle); border-radius: var(--radius-lg);">
+              <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1rem;">
+                ${getTranslation('noSavedColleges')}
+              </p>
+              <a href="#/colleges" class="btn-primary-quiz">${isKn ? 'ಕಾಲೇಜುಗಳ ಡೈರೆಕ್ಟರಿ ನೋಡಿ' : 'Explore Colleges'} →</a>
+            </div>
+          ` : `
+            <div class="shortlisted-grid">
+              ${savedCollegesList.map(col => `
+                <div class="shortlist-card">
+                  <div>
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; margin-bottom: 0.5rem;">
+                      <span class="step-stepper-pill" style="font-size: 0.72rem;">${col.type}</span>
+                      <span style="font-size: 0.8rem; font-weight: 700; color: var(--text-subtle);">📍 ${col.district}</span>
+                    </div>
+                    <h4 style="font-size: 1.1rem; font-weight: 800; margin-bottom: 0.5rem;">${col.name}</h4>
+                    <div style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.75rem;">
+                      <strong>${isKn ? 'ವಾರ್ಷಿಕ ಶುಲ್ಕ:' : 'Yearly Fee:'}</strong> <span style="color: var(--accent-emerald); font-weight: 800;">${FeesEngine.formatINR(col.minYearlyFee)}</span>
+                    </div>
+                  </div>
+
+                  <div style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-light); padding-top: 0.75rem;">
+                    <a href="https://www.google.com/maps/dir/?api=1&destination=${col.lat},${col.lng}" target="_blank" rel="noopener noreferrer" class="btn-text-link" style="font-size: 0.84rem;">
+                      🗺️ ${getTranslation('btnGetDirections')}
+                    </a>
+                    <button type="button" class="btn-remove-shortlist" data-remove-id="${col.id}">
+                      🗑️ ${getTranslation('btnRemoveCollege')}
+                    </button>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          `}
+        </div>
+      </div>
+    `;
+
+    // Bind Logout
+    container.querySelector('#btnLogoutMySpace')?.addEventListener('click', async () => {
+      await window.AuthService.logout();
+      window.location.hash = '#/step1';
+    });
+
+    // Bind Edit Profile Toggle
+    const editWrap = container.querySelector('#editProfileFormWrap');
+    container.querySelector('#btnToggleEditProfile')?.addEventListener('click', () => {
+      if (editWrap) editWrap.style.display = (editWrap.style.display === 'none') ? 'block' : 'none';
+    });
+
+    // Bind Save Profile Edits
+    container.querySelector('#btnSaveProfileEdits')?.addEventListener('click', async () => {
+      const newName = container.querySelector('#editProfileName')?.value?.trim();
+      const newDist = container.querySelector('#editProfileDistrict')?.value;
+      const newPin = container.querySelector('#editProfilePin')?.value?.trim();
+
+      await window.AuthService.updateUserProfile({
+        name: newName || profile.name,
+        district: newDist || profile.district,
+        pincode: newPin || profile.pincode
+      });
+      this.renderMySpace(container);
+    });
+
+    // Bind Remove Shortlist Buttons
+    container.querySelectorAll('.btn-remove-shortlist').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const removeId = btn.getAttribute('data-remove-id');
+        await window.AuthService.toggleCollegeBookmark(removeId);
+        this.renderMySpace(container);
+      });
+    });
   }
 };
 
@@ -1095,3 +2010,4 @@ const App = {
 document.addEventListener('DOMContentLoaded', () => {
   App.init();
 });
+
