@@ -1,0 +1,22 @@
+{
+  "name": "next-step-karnataka",
+  "version": "1.0.0",
+  "description": "Comprehensive Higher Education and Career Guidance Portal for 10th and PU students in Karnataka, India.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "bundle-data": "node -e \"const fs=require('fs'); const courses=JSON.parse(fs.readFileSync('./data/courses.json')); const colleges=JSON.parse(fs.readFileSync('./data/colleges.json')); const scholarships=JSON.parse(fs.readFileSync('./data/scholarships.json')); const timeline=JSON.parse(fs.readFileSync('./data/timeline.json')); const quiz=JSON.parse(fs.readFileSync('./data/quiz.json')); const faqs=JSON.parse(fs.readFileSync('./data/faqs.json')); fs.writeFileSync('./js/fallback-data.js', 'window.FALLBACK_DATA = ' + JSON.stringify({courses, colleges, scholarships, timeline, quiz, faqs}, null, 2) + ';'); console.log('Data bundled successfully!');\""
+  },
+  "keywords": [
+    "karnataka",
+    "sslc",
+    "pu-college",
+    "kcet",
+    "neet",
+    "career-guidance",
+    "fee-comparison"
+  ],
+  "author": "Next Step Karnataka Initiative",
+  "license": "MIT"
+}

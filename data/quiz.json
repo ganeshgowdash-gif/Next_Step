@@ -1,0 +1,312 @@
+[
+  {
+    "id": 1,
+    "question": "When you have free time on the weekend, what do you enjoy doing most?",
+    "questionKn": "ವಾರಾಂತ್ಯದಲ್ಲಿ ನಿಮಗೆ ಬಿಡುವಿನ ಸಮಯ ಸಿಕ್ಕಾಗ ನೀವು ಏನು ಮಾಡಲು ಹೆಚ್ಚು ಇಷ್ಟಪಡುತ್ತೀರಿ?",
+    "options": [
+      {
+        "text": "Exploring apps, playing with computer settings, or learning how technology works",
+        "textKn": "ಹೊಸ ಆ್ಯಪ್‌ಗಳನ್ನು ನೋಡುವುದು, ಕಂಪ್ಯೂಟರ್ ಅಥವಾ ತಂತ್ರಜ್ಞಾನ ಹೇಗೆ ಕೆಲಸ ಮಾಡುತ್ತದೆ ಎಂದು ತಿಳಿಯುವುದು",
+        "scores": { "engineering_tech": 3, "hands_on_vocational": 1 }
+      },
+      {
+        "text": "Learning about the human body, plants, wildlife, or health tips",
+        "textKn": "ಮಾನವ ದೇಹ, ಸಸ್ಯಗಳು, ಪ್ರಾಣಿ ಸಂಕುಲ ಅಥವಾ ಆರೋಗ್ಯಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ವಿಷಯಗಳನ್ನು ಓದುವುದು",
+        "scores": { "medical_biology": 3 }
+      },
+      {
+        "text": "Calculating business ideas, tracking pocket money, or discussing how shops make money",
+        "textKn": "ಪಾಕೆಟ್ ಮನಿ ಲೆಕ್ಕ ಹಾಕುವುದು, ವ್ಯಾಪಾರ ಕಲ್ಪನೆಗಳು ಅಥವಾ ಅಂಗಡಿಗಳು ಹೇಗೆ ಲಾಭ ಮಾಡುತ್ತವೆ ಎಂದು ಚರ್ಚಿಸುವುದು",
+        "scores": { "commerce_finance": 3 }
+      },
+      {
+        "text": "Drawing, sketching, decorating things, editing photos, or cooking new recipes",
+        "textKn": "ಚಿತ್ರ ಬಿಡಿಸುವುದು, ಡೆಕೋರೇಶನ್ ಮಾಡುವುದು, ಫೋಟೋ ಎಡಿಟಿಂಗ್ ಅಥವಾ ಹೊಸ ಅಡುಗೆ ಮಾಡುವುದು",
+        "scores": { "creative_design": 3 }
+      },
+      {
+        "text": "Reading stories, watching news debates, or discussing justice, politics, and social issues",
+        "textKn": "ಕಥೆಗಳನ್ನು ಓದುವುದು, ಸುದ್ದಿ ಚರ್ಚೆಗಳನ್ನು ನೋಡುವುದು, ರಾಜಕೀಯ ಮತ್ತು ಸಮಾಜದ ನ್ಯಾಯದ ಬಗ್ಗೆ ಮಾತನಾಡುವುದು",
+        "scores": { "humanities_law_civil": 3 }
+      },
+      {
+        "text": "Opening up broken appliances, fixing bikes, wiring gadgets, or building physical models",
+        "textKn": "ಹಾಳಾದ ಗೃಹೋಪಯೋಗಿ ವಸ್ತುಗಳನ್ನು ಬಿಚ್ಚಿ ನೋಡುವುದು, ಬೈಕ್ ರಿಪೇರಿ ಅಥವಾ ತಂತಿ/ವೈರಿಂಗ್ ಸರಿಪಡಿಸುವುದು",
+        "scores": { "hands_on_vocational": 3, "engineering_tech": 1 }
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Which school subjects did you find most exciting and natural to understand?",
+    "questionKn": "ಶಾಲೆಯಲ್ಲಿ ನಿಮಗೆ ಯಾವ ವಿಷಯಗಳನ್ನು ಕಲಿಯುವುದು ಅತ್ಯಂತ ಆಸಕ್ತಿದಾಯಕ ಮತ್ತು ಸುಲಭವೆನಿಸುತ್ತಿತ್ತು?",
+    "options": [
+      {
+        "text": "Mathematics and Physical Science (Physics & Chemistry)",
+        "textKn": "ಗಣಿತ ಮತ್ತು ಭೌತಶಾಸ್ತ್ರ / ರಸಾಯನಶಾಸ್ತ್ರ (ಸಮಸ್ಯೆಗಳನ್ನು ಬಿಡಿಸುವುದು)",
+        "scores": { "engineering_tech": 3, "hands_on_vocational": 1 }
+      },
+      {
+        "text": "Biology, Life Sciences, and Health Sciences",
+        "textKn": "ಜೀವಶಾಸ್ತ್ರ (ಬಯಾಲಜಿ) ಮತ್ತು ಪರಿಸರ ವಿಜ್ಞಾನ",
+        "scores": { "medical_biology": 3 }
+      },
+      {
+        "text": "Mental Maths, Commerce basics, or managing school events and funds",
+        "textKn": "ಮಾನಸಿಕ ಗಣಿತ, ಲೆಕ್ಕಾಚಾರ ಅಥವಾ ಶಾಲಾ ಕಾರ್ಯಕ್ರಮದ ಹಣಕಾಸು ನಿರ್ವಹಣೆ",
+        "scores": { "commerce_finance": 3 }
+      },
+      {
+        "text": "Social Science, History, Civics, and Languages (Kannada / English)",
+        "textKn": "ಸಮಾಜ ವಿಜ್ಞಾನ, ಇತಿಹಾಸ, ಪೌರನೀತಿ ಮತ್ತು ಭಾಷಾ ವಿಷಯಗಳು",
+        "scores": { "humanities_law_civil": 3 }
+      },
+      {
+        "text": "Drawing, Craft, SUPW, Computer Lab, or practical workshop",
+        "textKn": "ಚಿತ್ರಕಲೆ, ಕರಕುಶಲ ಕಲೆ, ಕಂಪ್ಯೂಟರ್ ಲ್ಯಾಬ್ ಅಥವಾ ಪ್ರಾಯೋಗಿಕ ಕೆಲಸ",
+        "scores": { "creative_design": 2, "hands_on_vocational": 2 }
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "How do you prefer to spend your daily work life in the future?",
+    "questionKn": "ಭವಿಷ್ಯದಲ್ಲಿ ನಿಮ್ಮ ದೈನಂದಿನ ಕೆಲಸದ ಜೀವನ ಹೇಗಿರಬೇಕೆಂದು ನೀವು ಬಯಸುತ್ತೀರಿ?",
+    "options": [
+      {
+        "text": "In a modern IT office / lab, coding algorithms or designing tech systems",
+        "textKn": "ಆಧುನಿಕ ಐಟಿ ಆಫೀಸ್ ಅಥವಾ ಲ್ಯಾಬ್‌ನಲ್ಲಿ ಕುಳಿತು ಸಾಫ್ಟ್‌ವೇರ್ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ರೂಪಿಸುವುದು",
+        "scores": { "engineering_tech": 3 }
+      },
+      {
+        "text": "In a hospital, clinic, or diagnostic lab helping cure sick patients and saving lives",
+        "textKn": "ಆಸ್ಪತ್ರೆ ಅಥವಾ ಕ್ಲಿನಿಕ್‌ನಲ್ಲಿ ರೋಗಿಗಳಿಗೆ ಚಿಕಿತ್ಸೆ ನೀಡಿ ಜನರ ಜೀವ ಉಳಿಸುವುದು",
+        "scores": { "medical_biology": 3 }
+      },
+      {
+        "text": "In corporate finance, banking, managing investments, or building my own enterprise",
+        "textKn": "ಕಾರ್ಪೊರೇಟ್ ಹಣಕಾಸು, ಬ್ಯಾಂಕಿಂಗ್, ಷೇರು ಮಾರುಕಟ್ಟೆ ಅಥವಾ ಸ್ವಂತ ಬಿಸಿನೆಸ್ ಕಟ್ಟುವುದು",
+        "scores": { "commerce_finance": 3 }
+      },
+      {
+        "text": "In a courtroom, government administration office, or journalism field fighting for justice",
+        "textKn": "ನ್ಯಾಯಾಲಯದಲ್ಲಿ ವಕಾಲತ್ತು, ಸರ್ಕಾರಿ ಅಧಿಕಾರಿಯಾಗಿ ಆಡಳಿತ ನಡೆಸುವುದು ಅಥವಾ ಪತ್ರಿಕೋದ್ಯಮ",
+        "scores": { "humanities_law_civil": 3 }
+      },
+      {
+        "text": "On an active site, factory floor, or workshop working directly with heavy machines and tools",
+        "textKn": "ಫ್ಯಾಕ್ಟರಿ, ತಾಂತ್ರಿಕ ಕಾರ್ಯಾಗಾರ ಅಥವಾ ಸೈಟ್‌ನಲ್ಲಿ ಯಂತ್ರೋಪಕರಣಗಳೊಂದಿಗೆ ನೇರವಾಗಿ ಕೆಲಸ ಮಾಡುವುದು",
+        "scores": { "hands_on_vocational": 3 }
+      },
+      {
+        "text": "In a creative design studio, film/animation room, or luxury hospitality setting",
+        "textKn": "ಕ್ರಿಯೇಟಿವ್ ಡಿಸೈನ್ ಸ್ಟುಡಿಯೋ, ಅನಿಮೇಷನ್ ಅಥವಾ ಐಷಾರಾಮಿ ಹೊಟೇಲ್ ಆತಿಥ್ಯ",
+        "scores": { "creative_design": 3 }
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "When a computer game or smartphone doesn't work, what is your first reaction?",
+    "questionKn": "ಕಂಪ್ಯೂಟರ್ ಅಥವಾ ಮೊಬೈಲ್ ಸರಿಯಾಗಿ ಕೆಲಸ ಮಾಡದಿದ್ದಾಗ ನಿಮ್ಮ ಮೊದಲ ಪ್ರತಿಕ್ರಿಯೆ ಹೇಗಿರುತ್ತದೆ?",
+    "options": [
+      {
+        "text": "I search online for bug fixes, restart in safe mode, and try to troubleshoot the software",
+        "textKn": "ಗೂಗಲ್‌ನಲ್ಲಿ ಪರಿಹಾರ ಹುಡುಕಿ, ಸೆಟ್ಟಿಂಗ್ಸ್ ಬದಲಾಯಿಸಿ ಸಾಫ್ಟ್‌ವೇರ್ ಸರಿಪಡಿಸಲು ಪ್ರಯತ್ನಿಸುತ್ತೇನೆ",
+        "scores": { "engineering_tech": 3 }
+      },
+      {
+        "text": "I check the physical cables, charger port, battery, and check if any part is physically damaged",
+        "textKn": "ಕೇಬಲ್, ಚಾರ್ಜರ್ ಪಿನ್ ಅಥವಾ ಬ್ಯಾಟರಿ ಏನಾದರೂ ಹಾಳಾಗಿದೆಯೇ ಎಂದು ಭೌತಿಕವಾಗಿ ಪರೀಕ್ಷಿಸುತ್ತೇನೆ",
+        "scores": { "hands_on_vocational": 3 }
+      },
+      {
+        "text": "I calculate whether it's worth fixing or if buying a replacement makes more economic sense",
+        "textKn": "ಇದನ್ನು ರಿಪೇರಿ ಮಾಡುವುದು ಲಾಭದಾಯಕವೇ ಅಥವಾ ಹೊಸತು ಕೊಳ್ಳುವುದು ಉತ್ತಮವೇ ಎಂದು ಲೆಕ್ಕ ಹಾಕುತ್ತೇನೆ",
+        "scores": { "commerce_finance": 2 }
+      },
+      {
+        "text": "I admire how the user interface was designed and think how it could be made more intuitive",
+        "textKn": "ಅದರ ಸ್ಕ್ರೀನ್ ಮತ್ತು ಬಟನ್‌ಗಳನ್ನು ಇನ್ನಷ್ಟು ಸುಲಭವಾಗಿ ಹೇಗೆ ಡಿಸೈನ್ ಮಾಡಬಹುದಿತ್ತು ಎಂದು ಯೋಚಿಸುತ್ತೇನೆ",
+        "scores": { "creative_design": 2 }
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "How comfortable are you with memorizing complex scientific biological terms and diagrams?",
+    "questionKn": "ಕ್ಲಿಷ್ಟಕರವಾದ ವೈಜ್ಞಾನಿಕ ವಿವರಗಳು, ಜೀವಕೋಶಗಳು ಮತ್ತು ರೇಖಾಚಿತ್ರಗಳನ್ನು ನೆನಪಿಟ್ಟುಕೊಳ್ಳಲು ನಿಮಗೆಷ್ಟು ಇಷ್ಟ?",
+    "options": [
+      {
+        "text": "I love it! The intricate mechanics of living organisms, cells, and organs fascinate me",
+        "textKn": "ತುಂಬಾ ಇಷ್ಟ! ಮಾನವ ಅಂಗರಚನೆ ಮತ್ತು ಜೀವಿಗಳ ಕಾರ್ಯವಿಧಾನ ನನಗೆ ಅತ್ಯಂತ ಆಕರ್ಷಕ",
+        "scores": { "medical_biology": 3 }
+      },
+      {
+        "text": "I prefer logical equations, numerical problem solving, and formulas over rote biology",
+        "textKn": "ಬಯಾಲಜಿಗಿಂತ ಗಣಿತದ ಸೂತ್ರಗಳು ಮತ್ತು ಲಾಜಿಕ್ ಮೂಲಕ ಸಮಸ್ಯೆ ಬಿಡಿಸುವುದು ನನಗೆ ಹೆಚ್ಚು ಇಷ್ಟ",
+        "scores": { "engineering_tech": 2, "commerce_finance": 1 }
+      },
+      {
+        "text": "I prefer real-world case studies, commercial rules, and financial spreadsheets",
+        "textKn": "ವ್ಯವಹಾರ, ಕಾನೂನು ಮತ್ತು ಹಣಕಾಸಿನ ಲೆಕ್ಕಪತ್ರಗಳು ನನಗೆ ಹೆಚ್ಚು ಆರಾಮದಾಯಕ",
+        "scores": { "commerce_finance": 2, "humanities_law_civil": 1 }
+      },
+      {
+        "text": "I prefer visual art, sketches, 3D shapes, or hands-on machine practice",
+        "textKn": "ರೇಖಾಚಿತ್ರಗಳು, ೩ಡಿ ಮಾದರಿಗಳು ಅಥವಾ ನೇರ ಕೈಕೆಲಸ ನನಗೆ ಹೆಚ್ಚು ಸುಲಭ",
+        "scores": { "creative_design": 2, "hands_on_vocational": 2 }
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "question": "If your school organized an annual exhibition, which stall would you manage?",
+    "questionKn": "ಶಾಲಾ ವಾರ್ಷಿಕ ಪ್ರದರ್ಶನದಲ್ಲಿ ನೀವು ಯಾವ ಮಳಿಗೆಯನ್ನು (ಸ್ಟಾಲ್) ಮುನ್ನಡೆಸಲು ಬಯಸುತ್ತೀರಿ?",
+    "options": [
+      {
+        "text": "Working science model: Automated sensor, robot car, or coding game demo",
+        "textKn": "ಸೆನ್ಸಾರ್, ರೋಬೋಟಿಕ್ ಕಾರು ಅಥವಾ ಕಂಪ್ಯೂಟರ್ ಗೇಮ್ ಪ್ರಾಜೆಕ್ಟ್",
+        "scores": { "engineering_tech": 3, "hands_on_vocational": 1 }
+      },
+      {
+        "text": "Free health check-up: Blood group testing, BMI calculator, or first aid booth",
+        "textKn": "ರಕ್ತದ ಗುಂಪು ಪರೀಕ್ಷೆ, ಪ್ರಥಮ ಚಿಕಿತ್ಸೆ ಅಥವಾ ಆರೋಗ್ಯ ತಪಾಸಣಾ ಬೂತ್",
+        "scores": { "medical_biology": 3 }
+      },
+      {
+        "text": "Ticket sales, finance counter, food stall budget manager, or event sponsorships",
+        "textKn": "ಟಿಕೆಟ್ ಮಾರಾಟ, ಹಣಕಾಸು ನಿರ್ವಹಣೆ ಅಥವಾ ಫುಡ್ ಸ್ಟಾಲ್‌ನ ಲೆಕ್ಕಪತ್ರ",
+        "scores": { "commerce_finance": 3 }
+      },
+      {
+        "text": "Art gallery, photography display, or stage decoration & banner design",
+        "textKn": "ಚಿತ್ರಕಲಾ ಗ್ಯಾಲರಿ, ಫೋಟೋಗ್ರಫಿ ಅಥವಾ ವೇದಿಕೆಯ ಸುಂದರ ಅಲಂಕಾರ",
+        "scores": { "creative_design": 3 }
+      },
+      {
+        "text": "Mock Parliament, debate forum on Karnataka history & social justice",
+        "textKn": "ಅಣಕು ಸಂಸತ್ತು (ಮಾಕ್ ಪಾರ್ಲಿಮೆಂಟ್) ಅಥವಾ ಸಮಾಜ ಸುಧಾರಣೆಯ ಚರ್ಚಾ ಕೂಟ",
+        "scores": { "humanities_law_civil": 3 }
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "What is your preference regarding course duration and getting a job?",
+    "questionKn": "ಕೋರ್ಸ್‌ನ ಅವಧಿ ಮತ್ತು ಬೇಗ ಉದ್ಯೋಗ ಪಡೆಯುವ ಬಗ್ಗೆ ನಿಮ್ಮ ಆದ್ಯತೆ ಏನು?",
+    "options": [
+      {
+        "text": "I want a quick 1-3 year practical qualification (ITI / Diploma) to start earning soon",
+        "textKn": "೧ ರಿಂದ ೩ ವರ್ಷಗಳ ಪ್ರಾಯೋಗಿಕ ಕೋರ್ಸ್ (ITI / ಡಿಪ್ಲೊಮಾ) ಮುಗಿಸಿ ಶೀಘ್ರವೇ ಸ್ವಂತ ಕಾಲ ಮೇಲೆ ನಿಲ್ಲಬೇಕು",
+        "scores": { "hands_on_vocational": 3 }
+      },
+      {
+        "text": "I am ready to invest 4 years in a solid B.E./B.Tech, B.Pharm, or B.Sc professional degree",
+        "textKn": "೪ ವರ್ಷಗಳ ಇಂಜಿನಿಯರಿಂಗ್, ಫಾರ್ಮಸಿ ಅಥವಾ ಬಿಎಸ್ಸಿ ಪದವಿಗೆ ಸಿದ್ಧನಿದ್ದೇನೆ",
+        "scores": { "engineering_tech": 2, "medical_biology": 1 }
+      },
+      {
+        "text": "I am passionate and patient enough for 5 to 6 years of rigorous medical/surgical study (MBBS)",
+        "textKn": "೫-೬ ವರ್ಷಗಳ ಕಾಲ ಕಠಿಣ ವೈದ್ಯಕೀಯ (MBBS) ಅಧ್ಯಯನ ಮಾಡಲು ಸಂಪೂರ್ಣ ತಾಳ್ಮೆ ಮತ್ತು ಬದ್ಧತೆ ಇದೆ",
+        "scores": { "medical_biology": 3 }
+      },
+      {
+        "text": "I prefer a 3-year bachelor degree (B.Com/BBA/BCA) alongside professional exams (CA/Banking/Govt exams)",
+        "textKn": "೩ ವರ್ಷಗಳ ಪದವಿಯ ಜತೆಗೆ ಸಿಎ (CA) ಅಥವಾ ಬ್ಯಾಂಕಿಂಗ್/ಸರ್ಕಾರಿ ಪರೀಕ್ಷೆಗಳಿಗೆ ಸಿದ್ಧತೆ ಮಾಡುವುದು",
+        "scores": { "commerce_finance": 2, "humanities_law_civil": 2 }
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Which of these real-life issues would you feel most driven to solve?",
+    "questionKn": "ಈ ಕೆಳಗಿನ ಯಾವ ನೈಜ ಸಮಸ್ಯೆಯನ್ನು ಪರಿಹರಿಸಲು ನೀವು ಹೆಚ್ಚು ಬಯಸುತ್ತೀರಿ?",
+    "options": [
+      {
+        "text": "Building smart solar grids or clean energy systems to stop climate change",
+        "textKn": "ಸ್ಮಾರ್ಟ್ ಸೌರಶಕ್ತಿ ಮತ್ತು ತಂತ್ರಜ್ಞಾನ ಬಳಸಿ ಪರಿಸರ ಮಾಲಿನ್ಯ ತಡೆಯುವುದು",
+        "scores": { "engineering_tech": 2, "hands_on_vocational": 2 }
+      },
+      {
+        "text": "Finding accessible, affordable cancer treatments or disease cures for common people",
+        "textKn": "ಸಾಮಾನ್ಯ ಜನರಿಗೆ ಕೈಗೆಟುಕುವ ಕ್ಯಾನ್ಸರ್ ಚಿಕಿತ್ಸೆ ಅಥವಾ ಹೊಸ ರೋಗಗಳಿಗೆ ಔಷಧಿ ಕಂಡುಹಿಡಿಯುವುದು",
+        "scores": { "medical_biology": 3 }
+      },
+      {
+        "text": "Helping small shop owners and farmers get fair credit, insurance, and profit",
+        "textKn": "ರೈತರಿಗೆ ಮತ್ತು ಸಣ್ಣ ವ್ಯಾಪಾರಿಗಳಿಗೆ ನ್ಯಾಯಯುತ ಸಾಲ, ವಿಮೆ ಮತ್ತು ಲಾಭ ಸಿಗುವಂತೆ ಮಾಡುವುದು",
+        "scores": { "commerce_finance": 3, "humanities_law_civil": 1 }
+      },
+      {
+        "text": "Filing legal petitions to defend human rights, clean governance, and civic safety",
+        "textKn": "ಮಾನವ ಹಕ್ಕುಗಳ ರಕ್ಷಣೆ, ಭ್ರಷ್ಟಾಚಾರ ನಿರ್ಮೂಲನೆ ಮತ್ತು ಸಾರ್ವಜನಿಕ ಸುರಕ್ಷತೆಗೆ ಕಾನೂನು ಹೋರಾಟ",
+        "scores": { "humanities_law_civil": 3 }
+      },
+      {
+        "text": "Redesigning public transport apps and city road signage so anyone can navigate easily",
+        "textKn": "ಸಾಮಾನ್ಯರೂ ಸುಲಭವಾಗಿ ಬಳಸುವಂತೆ ಮೊಬೈಲ್ ಆ್ಯಪ್ ಮತ್ತು ನಗರದ ಸಂಚಾರ ವ್ಯವಸ್ಥೆ ಡಿಸೈನ್ ಮಾಡುವುದು",
+        "scores": { "creative_design": 3, "engineering_tech": 1 }
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "How do you feel about speaking in front of people or debating opposing viewpoints?",
+    "questionKn": "ಜನರ ಮುಂದೆ ಮಾತನಾಡುವುದು ಅಥವಾ ವಿರುದ್ಧ ವಾದಗಳನ್ನು ಮಂಡಿಸುವ ಬಗ್ಗೆ ನಿಮ್ಮ ಭಾವನೆ ಏನು?",
+    "options": [
+      {
+        "text": "I love speaking up, arguing logical points, and convincing others of my perspective",
+        "textKn": "ನ್ಯಾಯಯುತವಾಗಿ ವಾದಿಸುವುದು ಮತ್ತು ಜನರಿಗೆ ವಿಷಯ ಮನವರಿಕೆ ಮಾಡಿಕೊಡುವುದು ನನಗೆ ಇಷ್ಟ",
+        "scores": { "humanities_law_civil": 3, "commerce_finance": 1 }
+      },
+      {
+        "text": "I prefer letting my work, code, or technical results speak for themselves",
+        "textKn": "ಭಾಷಣಕ್ಕಿಂತ ನನ್ನ ಕೆಲಸ, ಕೋಡಿಂಗ್ ಅಥವಾ ತಾಂತ್ರಿಕ ಫಲಿತಾಂಶವೇ ಮಾತನಾಡಲಿ ಎಂಬುದು ನನ್ನ ಅಭಿಪ್ರಾಯ",
+        "scores": { "engineering_tech": 2, "hands_on_vocational": 2 }
+      },
+      {
+        "text": "I am empathetic and good at listening quietly to one person's suffering and reassuring them",
+        "textKn": "ಒಬ್ಬರ ಸಂಕಷ್ಟವನ್ನು ಶಾಂತವಾಗಿ ಆಲಿಸಿ ಅವರಿಗೆ ಸಾಂತ್ವನ ಮತ್ತು ಧೈರ್ಯ ಹೇಳುವುದರಲ್ಲಿ ನಾನು ಸಿದ್ಧ",
+        "scores": { "medical_biology": 2 }
+      },
+      {
+        "text": "I communicate best through visuals, sketches, slide presentations, or posters",
+        "textKn": "ಚಿತ್ರಗಳು, ಪ್ರೆಸೆಂಟೇಶನ್ ಮತ್ತು ಪೋಸ್ಟರ್‌ಗಳ ಮೂಲಕ ನನ್ನ ಭಾವನೆಗಳನ್ನು ಉತ್ತಮವಾಗಿ ವ್ಯಕ್ತಪಡಿಸುತ್ತೇನೆ",
+        "scores": { "creative_design": 2 }
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "What kind of achievement would make your parents and family most proud of you?",
+    "questionKn": "ನಿಮ್ಮ ಯಾವ ಸಾಧನೆಯು ನಿಮ್ಮ ಪೋಷಕರಿಗೆ ಮತ್ತು ಕುಟುಂಬಕ್ಕೆ ಅತ್ಯಂತ ಹೆಮ್ಮೆ ತರುತ್ತದೆ?",
+    "options": [
+      {
+        "text": "Securing a respected doctor's white coat (MBBS) or saving patients in our district",
+        "textKn": "ಗೌರವಾನ್ವಿತ ವೈದ್ಯರಾಗಿ (ಡಾಕ್ಟರ್) ಜನರ ಸೇವೆ ಮಾಡುವುದು",
+        "scores": { "medical_biology": 3 }
+      },
+      {
+        "text": "Cracking KCET/JEE and working as a high-earning software engineer in a global tech firm",
+        "textKn": "ಉತ್ತಮ ಇಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜು ಸೇರಿ ಜಾಗತಿಕ ಸಾಫ್ಟ್‌ವೇರ್ ಕಂಪನಿಯಲ್ಲಿ ಉನ್ನತ ಹುದ್ದೆ ಗಳಿಸುವುದು",
+        "scores": { "engineering_tech": 3 }
+      },
+      {
+        "text": "Clearing KPSC / UPSC to become a Government Officer (KAS/IAS/PSI) or Lawyer",
+        "textKn": "ಕೆಎಎಸ್ / ಐಎಎಸ್ ಅಥವಾ ಪೊಲೀಸ್ ಅಧಿಕಾರಿಯಾಗಿ / ವಕೀಲರಾಗಿ ಸಮಾಜದಲ್ಲಿ ಅಧಿಕಾರ ಮತ್ತು ಗೌರವ ಗಳಿಸುವುದು",
+        "scores": { "humanities_law_civil": 3 }
+      },
+      {
+        "text": "Becoming a qualified CA / Banker and managing investments and businesses successfully",
+        "textKn": "ಸಿಎ (CA) ಅಥವಾ ಬ್ಯಾಂಕ್ ಅಧಿಕಾರಿಯಾಗಿ ಹಣಕಾಸು ಕ್ಷೇತ್ರದಲ್ಲಿ ಯಶಸ್ವಿಯಾಗುವುದು",
+        "scores": { "commerce_finance": 3 }
+      },
+      {
+        "text": "Starting a technical workshop/business or securing a reliable railway/defense job quickly",
+        "textKn": "ಬೇಗನೇ ರೈಲ್ವೆ, ರಕ್ಷಣಾ ಪಡೆ ಅಥವಾ ತಾಂತ್ರಿಕ ಕೆಲಸ ಪಡೆದು ಕುಟುಂಬಕ್ಕೆ ಆರ್ಥಿಕ ಆಸರೆಯಾಗುವುದು",
+        "scores": { "hands_on_vocational": 3 }
+      }
+    ]
+  }
+]

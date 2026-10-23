@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+  <!-- Rounded Base Background -->
+  <rect width="48" height="48" rx="12" fill="url(#bg-gradient)"/>
+  
+  <!-- Stepping Blocks / Upward Path -->
+  <path d="M10 35H18V38H10V35Z" fill="#FCD34D" opacity="0.9"/>
+  <path d="M16 29H24V32H16V29Z" fill="#FBBF24"/>
+  <path d="M22 23H30V26H22V23Z" fill="#F59E0B"/>
+  
+  <!-- Upward Arrow -->
+  <path d="M28 20L36 12M36 12H29M36 12V19" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <!-- Graduation Cap -->
+  <path d="M24 10L12 16L24 22L36 16L24 10Z" fill="#FFFFFF"/>
+  <path d="M16 18.5V23.5C16 25.5 19.5 27.5 24 27.5C28.5 27.5 32 25.5 32 23.5V18.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M33 17.5V24.5" stroke="#FCD34D" stroke-width="1.8" stroke-linecap="round"/>
+  <circle cx="33" cy="25" r="1.5" fill="#FCD34D"/>
+
+  <!-- Gradient Definitions -->
+  <defs>
+    <linearGradient id="bg-gradient" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,488 @@
+/* ==========================================================================
+   Next Step Karnataka (ಮುಂದಿನ ಹೆಜ್ಜೆ) - Step Flow & Course Detail Page Styles
+   ========================================================================== */
+
+.step-flow-wrap {
+  max-width: 880px;
+  margin: 1.5rem auto 3.5rem;
+  padding: 0 1rem;
+}
+
+/* Stepper Progress Bar */
+.step-stepper-header {
+  margin-bottom: 2rem;
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.step-stepper-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-subtle);
+  margin-bottom: 0.75rem;
+}
+
+.step-stepper-pill {
+  background: var(--primary-100);
+  color: var(--primary-800);
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+[data-theme="dark"] .step-stepper-pill {
+  background: rgba(59, 130, 246, 0.25);
+  color: var(--primary-200);
+}
+
+.step-bar-bg {
+  width: 100%;
+  height: 8px;
+  background: var(--bg-surface-subtle);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.step-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary-600), var(--accent-amber));
+  border-radius: var(--radius-full);
+  transition: width 0.35s ease;
+}
+
+/* Step 1: Big Selection Cards */
+.step-view-card {
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-xl);
+  padding: 2.25rem;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 2rem;
+}
+
+.step-screen-title {
+  font-size: clamp(1.5rem, 3.2vw, 2.1rem);
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  line-height: 1.25;
+}
+
+.step-screen-desc {
+  font-size: 1rem;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+  line-height: 1.55;
+}
+
+.level-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.level-select-card {
+  border: 2.5px solid var(--border-light);
+  background: var(--bg-main);
+  border-radius: var(--radius-xl);
+  padding: 1.75rem 1.5rem;
+  cursor: pointer;
+  transition: all var(--transition-normal);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  text-align: left;
+}
+
+.level-select-card:hover {
+  border-color: var(--primary-400);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg);
+}
+
+.level-select-card.active {
+  border-color: var(--primary-600);
+  background: var(--primary-50);
+  box-shadow: var(--shadow-glow);
+}
+
+[data-theme="dark"] .level-select-card.active {
+  background: rgba(37, 99, 235, 0.15);
+  border-color: var(--primary-500);
+}
+
+.level-card-icon {
+  font-size: 2.4rem;
+  margin-bottom: 1rem;
+}
+
+.level-card-title {
+  font-size: 1.3rem;
+  font-weight: 800;
+  margin-bottom: 0.4rem;
+  color: var(--text-main);
+}
+
+.level-card-desc {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+.level-check-indicator {
+  margin-top: auto;
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--primary-600);
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.level-select-card.active .level-check-indicator {
+  opacity: 1;
+}
+
+/* PU Stream Sub-Selector */
+.stream-sub-panel {
+  background: var(--bg-surface-subtle);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2rem;
+  animation: fadeIn 0.3s ease;
+}
+
+.stream-prompt-label {
+  font-size: 0.95rem;
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+.stream-pills-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.stream-pill-btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius-full);
+  border: 1.5px solid var(--border-light);
+  background: var(--bg-surface-elevated);
+  color: var(--text-main);
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.stream-pill-btn:hover {
+  border-color: var(--primary-500);
+}
+
+.stream-pill-btn.active {
+  background: var(--primary-600);
+  color: #ffffff;
+  border-color: var(--primary-600);
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+/* Step 2: Multi-Select Interest Chips */
+.interest-chips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0.9rem;
+  margin-bottom: 2.25rem;
+}
+
+.interest-chip-btn {
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-lg);
+  border: 2px solid var(--border-light);
+  background: var(--bg-main);
+  color: var(--text-main);
+  font-size: 0.98rem;
+  font-weight: 700;
+  text-align: left;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.interest-chip-btn:hover {
+  border-color: var(--primary-400);
+  transform: translateY(-2px);
+}
+
+.interest-chip-btn.selected {
+  border-color: var(--accent-amber);
+  background: rgba(245, 158, 11, 0.12);
+  color: var(--text-main);
+  box-shadow: 0 3px 10px rgba(245, 158, 11, 0.2);
+}
+
+[data-theme="dark"] .interest-chip-btn.selected {
+  background: rgba(245, 158, 11, 0.22);
+  border-color: var(--accent-gold);
+}
+
+/* Nav Actions Row */
+.step-actions-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border-light);
+}
+
+.btn-step-next {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: linear-gradient(135deg, var(--primary-600), var(--primary-800));
+  color: #ffffff;
+  padding: 0.9rem 1.8rem;
+  border-radius: var(--radius-full);
+  font-weight: 800;
+  font-size: 1.05rem;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+  transition: all var(--transition-bounce);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-step-next:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 22px rgba(37, 99, 235, 0.45);
+  color: #fff;
+}
+
+.btn-step-skip {
+  color: var(--text-subtle);
+  font-size: 0.92rem;
+  font-weight: 700;
+  text-decoration: underline;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+}
+
+.btn-step-skip:hover {
+  color: var(--text-main);
+}
+
+/* Results Screen Header & Controls */
+.results-summary-strip {
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-xl);
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.results-badge-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.results-filter-panel {
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+  align-items: flex-end;
+}
+
+/* Dedicated Full Course Detail Page */
+.course-detail-view {
+  max-width: 960px;
+  margin: 1.5rem auto 4rem;
+  padding: 0 1rem;
+}
+
+.course-detail-top-nav {
+  margin-bottom: 1.5rem;
+}
+
+.btn-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--primary-600);
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-light);
+  padding: 0.5rem 1.1rem;
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-sm);
+  transition: all var(--transition-fast);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn-back-link:hover {
+  transform: translateX(-3px);
+  border-color: var(--primary-500);
+}
+
+.course-hero-banner-wrap {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  margin-bottom: 2rem;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--border-light);
+  max-height: 380px;
+}
+
+.course-hero-photo {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-credit-tag {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #ffffff;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm);
+  font-size: 0.72rem;
+  backdrop-filter: blur(4px);
+}
+
+.course-detail-card-main {
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-xl);
+  padding: 2.25rem;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 2rem;
+}
+
+.salary-highlight-card {
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.12), rgba(59, 130, 246, 0.12));
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  border-radius: var(--radius-lg);
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.salary-number-badge {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--accent-emerald);
+}
+
+.checklist-container-box {
+  background: var(--bg-surface-subtle);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-light);
+  padding: 1.5rem;
+  margin: 1.75rem 0;
+}
+
+.checklist-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.checklist-items-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.checklist-items-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--text-main);
+}
+
+.checklist-check-icon {
+  color: var(--accent-emerald);
+  font-weight: 900;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* Mobile 360px Testing Enhancements */
+@media (max-width: 640px) {
+  .level-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .step-view-card {
+    padding: 1.25rem;
+  }
+
+  .interest-chips-grid {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+
+  .course-detail-card-main {
+    padding: 1.25rem;
+  }
+
+  .course-hero-photo {
+    height: 220px;
+  }
+
+  .results-summary-strip {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .salary-highlight-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

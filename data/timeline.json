@@ -1,0 +1,93 @@
+[
+  {
+    "id": "kcet-2025",
+    "exam": "KCET (Karnataka Common Entrance Test)",
+    "examKn": "ಕೆಸಿಇಟಿ (ಕರ್ನಾಟಕ ಸಿಇಟಿ ಪರೀಕ್ಷೆ)",
+    "targetAudience": "2nd PU Science students aspiring for Engineering, Agriculture (Farm Science), B.Pharm, BSc Nursing",
+    "targetAudienceKn": "ಇಂಜಿನಿಯರಿಂಗ್, ಕೃಷಿ ವಿಜ್ಞಾನ, ಬಿ.ಫಾರ್ಮ್, ಬಿಎಸ್ಸಿ ನರ್ಸಿಂಗ್ ಆಕಾಂಕ್ಷಿಗಳು",
+    "conductedBy": "Karnataka Examinations Authority (KEA)",
+    "typicalDates": "Application: Jan - Feb | Exam: Mid April | Results: Late May | Counselling: June - August",
+    "status": "Annual Major Event",
+    "statusBadge": "high-priority",
+    "portalUrl": "https://cetonline.karnataka.gov.in/kea",
+    "officialContact": "KEA Helpline: 080-23460460"
+  },
+  {
+    "id": "neet-ug-2025",
+    "exam": "NEET-UG (National Eligibility cum Entrance Test)",
+    "examKn": "ನೀಟ್-ಯುಜಿ (ವೈದ್ಯಕೀಯ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ)",
+    "targetAudience": "2nd PU PCMB students seeking MBBS, BDS, BAMS, BHMS, Veterinary across Karnataka",
+    "targetAudienceKn": "ಎಂಬಿಬಿಎಸ್, ಬಿಡಿಎಸ್, ಆಯುರ್ವೇದ (BAMS), ವೆಟರ್ನರಿ ಕೋರ್ಸ್‌ಗಳಿಗೆ",
+    "conductedBy": "National Testing Agency (NTA) & KEA State Counselling",
+    "typicalDates": "Application: Feb - March | Exam: 1st Sunday of May | Results: June | KEA Verification: July",
+    "status": "National Event",
+    "statusBadge": "high-priority",
+    "portalUrl": "https://exams.nta.ac.in/NEET",
+    "officialContact": "NTA Helpdesk & KEA Bengaluru"
+  },
+  {
+    "id": "comedk-uget",
+    "exam": "COMEDK UGET",
+    "examKn": "ಕಾಮೆಡ್-ಕೆ ಯುಜಿಇಟಿ (COMEDK UGET)",
+    "targetAudience": "12th / 2nd PU students seeking private engineering colleges in Karnataka (RVCE, BMS, Ramaiah, etc.)",
+    "targetAudienceKn": "ಕರ್ನಾಟಕದ ಪ್ರತಿಷ್ಠಿತ ಖಾಸಗಿ ಇಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜುಗಳ ಪ್ರವೇಶಕ್ಕೆ",
+    "conductedBy": "Consortium of Medical, Engineering and Dental Colleges of Karnataka",
+    "typicalDates": "Application: Feb - April | Exam: 2nd Sunday of May | Online Counselling: June - July",
+    "status": "Annual Event",
+    "statusBadge": "medium-priority",
+    "portalUrl": "https://www.comedk.org",
+    "officialContact": "studenthelpdesk@comedk.org"
+  },
+  {
+    "id": "dte-polytechnic-admission",
+    "exam": "DTE Karnataka Centralized Polytechnic Admission",
+    "examKn": "ಡಿಟಿಇ ಕರ್ನಾಟಕ ಕೇಂದ್ರೀಕೃತ ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ",
+    "targetAudience": "10th (SSLC) passed students seeking 3-year Engineering Diplomas (Govt & Aided)",
+    "targetAudienceKn": "೧೦ನೇ ತರಗತಿ (SSLC) ನಂತರ ೩ ವರ್ಷಗಳ ಡಿಪ್ಲೊಮಾ ಇಂಜಿನಿಯರಿಂಗ್ ಪ್ರವೇಶಕ್ಕೆ",
+    "conductedBy": "Directorate of Technical Education (DTE), Palace Road, Bengaluru",
+    "typicalDates": "Notification: May (post SSLC result) | Document verification at nodal centres: June | Seat Allotment: July",
+    "status": "No Entrance Exam (10th Merit Based)",
+    "statusBadge": "high-priority",
+    "portalUrl": "https://dte.karnataka.gov.in",
+    "officialContact": "DTE Helpline: 080-22356949"
+  },
+  {
+    "id": "dcet-lateral-entry",
+    "exam": "DCET (Diploma Common Entrance Test)",
+    "examKn": "ಡಿಸಿಇಟಿ (ಡಿಪ್ಲೊಮಾ ಸಿಇಟಿ - DCET)",
+    "targetAudience": "3-Year Polytechnic Diploma holders seeking direct 2nd-year (3rd semester) B.E. admission",
+    "targetAudienceKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಮುಗಿಸಿ ನೇರವಾಗಿ ೨ನೇ ವರ್ಷದ ಇಂಜಿನಿಯರಿಂಗ್ (B.E) ಸೇರಲು",
+    "conductedBy": "Karnataka Examinations Authority (KEA)",
+    "typicalDates": "Application: April - May | Exam: June | Allotment: July - August",
+    "status": "Annual Event",
+    "statusBadge": "medium-priority",
+    "portalUrl": "https://cetonline.karnataka.gov.in/kea",
+    "officialContact": "KEA Admission Cell"
+  },
+  {
+    "id": "ssp-scholarship-window",
+    "exam": "SSP Karnataka Post-Matric Scholarship Window",
+    "examKn": "ಎಸ್.ಎಸ್.ಪಿ ಕರ್ನಾಟಕ ಮೆಟ್ರಿಕ್ ನಂತರದ ಸ್ಕಾಲರ್‌ಶಿಪ್ ಅರ್ಜಿ",
+    "targetAudience": "All SC, ST, OBC, EWS, and Minority students enrolled in PU, Diploma, Degree & Technical courses",
+    "targetAudienceKn": "ಪಿಯುಸಿ, ಡಿಪ್ಲೊಮಾ, ಪದವಿ, ಇಂಜಿನಿಯರಿಂಗ್, ವೈದ್ಯಕೀಯ ಓದುತ್ತಿರುವ ಎಲ್ಲಾ ಅರ್ಹ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ",
+    "conductedBy": "Centre for e-Governance, Govt of Karnataka",
+    "typicalDates": "Portal Opens: August | Application Deadline: November - December (Extended till Jan)",
+    "status": "Critical Financial Aid",
+    "statusBadge": "high-priority",
+    "portalUrl": "https://ssp.postmatric.karnataka.gov.in",
+    "officialContact": "SSP Helpline: 1902"
+  },
+  {
+    "id": "clat-law-entrance",
+    "exam": "CLAT (Common Law Admission Test)",
+    "examKn": "ಕ್ಲ್ಯಾಟ್ (CLAT - ರಾಷ್ಟ್ರೀಯ ಕಾನೂನು ಪ್ರವೇಶ ಪರೀಕ್ಷೆ)",
+    "targetAudience": "12th / 2nd PU students aiming for 5-Year B.A. LL.B. at NLSIU Bengaluru & National Law Universities",
+    "targetAudienceKn": "ಬೆಂಗಳೂರಿನ NLSIU ಹಾಗೂ ರಾಷ್ಟ್ರೀಯ ಕಾನೂನು ವಿಶ್ವವಿದ್ಯಾಲಯಗಳ ೫ ವರ್ಷದ ಕಾನೂನು ಪದವಿಗೆ",
+    "conductedBy": "Consortium of National Law Universities (NLUs)",
+    "typicalDates": "Notification: July | Exam: 1st Sunday of December | Allotment: Jan - May",
+    "status": "National Law Exam",
+    "statusBadge": "medium-priority",
+    "portalUrl": "https://consortiumofnlus.ac.in",
+    "officialContact": "clat@consortiumofnlus.ac.in"
+  }
+]
