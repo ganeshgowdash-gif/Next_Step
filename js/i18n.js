@@ -14,6 +14,9 @@ const translations = {
     navDates: "Important Dates",
     navQuiz: "Interest Quiz",
     navParents: "Parents & FAQ",
+    navLogin: "Login / Sign Up",
+    navMySpace: "My Space",
+    navLogout: "Logout",
     themeToggle: "Theme",
     langToggle: "ಕನ್ನಡ",
 
@@ -88,6 +91,72 @@ const translations = {
     labelTopColleges: "Top Colleges in Karnataka:",
     feeDisclaimerNotice: "Approximate fees for reference - verify on official KEA, DTE, or college portals before admission.",
 
+    // Nearby Colleges
+    nearbyCollegesTitle: "Colleges Near Me",
+    nearbyCollegesSubtitle: "Find verified institutions offering this course sorted by distance from your selected area.",
+    tabAreaDropdown: "District & Taluk",
+    tabAreaPincode: "PIN Code",
+    tabAreaGps: "Use My Location",
+    selectDistrictPrompt: "Select District",
+    selectTalukPrompt: "Select Taluk / City",
+    enterPinPrompt: "Enter 6-Digit PIN (e.g. 560001)",
+    btnLocateMe: "📍 Detect GPS Location",
+    btnApplyArea: "Find Nearby Colleges",
+    labelDistanceAway: "km away",
+    btnGetDirections: "Get Directions ↗",
+    btnSaveCollege: "⭐ Save to My Space",
+    btnSavedCollege: "★ Saved",
+    noNearbyCollegesNotice: "No college found in this immediate taluk for this course. Showing the nearest colleges across Karnataka sorted by distance.",
+    locationPermissionDenied: "Location permission was denied. Please select your district or enter a 6-digit PIN code.",
+
+    // Authentication
+    authTitle: "Student Login & Sign Up",
+    authSubtitle: "Sign in with your Mobile Number (OTP) or Email to save your course choices, quiz results, and shortlisted colleges.",
+    tabPhone: "📱 Mobile Number (OTP)",
+    tabEmail: "✉️ Email & Password",
+    phoneLabel: "Indian Mobile Number (+91)",
+    phonePlaceholder: "Enter 10-digit number (e.g. 9876543210)",
+    btnSendOtp: "Send OTP",
+    otpLabel: "Enter 6-Digit OTP",
+    btnVerifyOtp: "Verify & Sign In",
+    btnResendOtp: "Resend OTP",
+    resendInSeconds: "Resend OTP in {sec}s",
+    emailLabel: "Email Address",
+    passwordLabel: "Password (Min 8 characters)",
+    fullNameLabel: "Full Name",
+    btnSignIn: "Sign In",
+    btnSignUp: "Create Free Account",
+    btnForgotPassword: "Forgot Password?",
+    passwordResetSent: "Password reset link sent to your email address!",
+    alreadyHaveAccount: "Already have an account? Sign In",
+    needAccount: "New student? Create an Account",
+    errWrongOtp: "Incorrect OTP entered. Please check and try again.",
+    errExpiredOtp: "OTP code has expired. Please request a new code.",
+    errTooManyAttempts: "Too many attempts. Please try again after some time.",
+    errInvalidPhone: "Please enter a valid 10-digit Indian mobile number.",
+    errInvalidEmail: "Please enter a valid email address.",
+    errShortPassword: "Password must be at least 8 characters long.",
+    errInvalidCreds: "Invalid email or password. Please verify your credentials.",
+    devModeNotice: "⚙️ Dev Mode: Enter test mobile 9876543210 (OTP: 123456) or any email with 8+ chars password to test immediately!",
+
+    // My Space (User Dashboard)
+    mySpaceTitle: "My Space - Student Dashboard",
+    mySpaceSubtitle: "Your personalized guidance hub. Your chosen pathways and shortlisted colleges remain safely stored here.",
+    profileSectionTitle: "Student Profile",
+    labelClassLevel: "Current Level:",
+    labelStream: "Stream:",
+    labelDistrictArea: "District & Area:",
+    labelPreferredLang: "Language:",
+    btnEditProfile: "Edit Details",
+    savedInterestsTitle: "Your Interests & Career Focus",
+    noSavedInterests: "No interests saved yet. Take the 3-step decision flow to discover matching careers.",
+    savedCoursesTitle: "Saved Course Recommendations (Step 3)",
+    savedCoursesDesc: "These course recommendations are fixed to your account until you choose to update your answers.",
+    btnUpdateAnswers: "✏️ Update My Answers (Redo Flow)",
+    savedCollegesTitle: "My Shortlisted Colleges",
+    noSavedColleges: "You have not bookmarked any colleges yet. Click '⭐ Save to My Space' on any college card to bookmark it here.",
+    btnRemoveCollege: "Remove",
+
     // Other Pages
     feesTitle: "Karnataka Higher Education Fees Comparison",
     feesSubtitle: "Verified fee structures comparing Government, Aided, Private, and Management quotas.",
@@ -114,6 +183,9 @@ const translations = {
     navDates: "ಪ್ರಮುಖ ದಿನಾಂಕಗಳು",
     navQuiz: "ಆಸಕ್ತಿ ರಸಪ್ರಶ್ನೆ",
     navParents: "ಪೋಷಕರ ವಿಭಾಗ & FAQ",
+    navLogin: "ಲಾಗಿನ್ / ಸೈನ್ ಅಪ್",
+    navMySpace: "ನನ್ನ ಖಾತೆ (My Space)",
+    navLogout: "ಲಾಗ್‌ಔಟ್",
     themeToggle: "ಥೀಮ್",
     langToggle: "English",
 
@@ -188,6 +260,72 @@ const translations = {
     labelTopColleges: "ಕರ್ನಾಟಕದ ಪ್ರಮುಖ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗಳು:",
     feeDisclaimerNotice: "ಅಂದಾಜು ಶುಲ್ಕಗಳು - ಪ್ರವೇಶ ಪಡೆಯುವ ಮುನ್ನ ಅಧಿಕೃತ KEA, ಡಿಟಿಇ ಅಥವಾ ಕಾಲೇಜು ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",
 
+    // Nearby Colleges
+    nearbyCollegesTitle: "ನನ್ನ ಹತ್ತಿರದ ಕಾಲೇಜುಗಳು",
+    nearbyCollegesSubtitle: "ನಿಮ್ಮ ಆಯ್ಕೆಯ ಪ್ರದೇಶದಿಂದ ಅಂತರದ ಆಧಾರದಲ್ಲಿ ಪರಿಶೀಲಿಸಿದ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗಳನ್ನು ಹುಡುಕಿ.",
+    tabAreaDropdown: "ಜಿಲ್ಲೆ ಮತ್ತು ತಾಲೂಕು",
+    tabAreaPincode: "ಪಿನ್ ಕೋಡ್",
+    tabAreaGps: "ನನ್ನ ಜಿಪಿಎಸ್ ಸ್ಥಳ",
+    selectDistrictPrompt: "ಜಿಲ್ಲೆ ಆರಿಸಿ",
+    selectTalukPrompt: "ತಾಲೂಕು / ನಗರ ಆರಿಸಿ",
+    enterPinPrompt: "೬-ಅಂಕಿಯ ಪಿನ್ ಕೋಡ್ (ಉದಾ: 560001)",
+    btnLocateMe: "📍 ಜಿಪಿಎಸ್ ಸ್ಥಳ ಗುರುತಿಸಿ",
+    btnApplyArea: "ಕಾಲೇಜುಗಳನ್ನು ಹುಡುಕಿ",
+    labelDistanceAway: "ಕಿ.ಮೀ ದೂರ",
+    btnGetDirections: "ದಾರಿ ನೋಡಿ ↗",
+    btnSaveCollege: "⭐ ನನ್ನ ಖಾತೆಗೆ ಉಳಿಸಿ",
+    btnSavedCollege: "★ ಉಳಿಸಲಾಗಿದೆ",
+    noNearbyCollegesNotice: "ಈ ತಾಲೂಕಿನಲ್ಲಿ ಈ ಕೋರ್ಸ್‌ನ ಕಾಲೇಜು ಸಿಕ್ಕಿಲ್ಲ. ದೂರದ ಆಧಾರದಲ್ಲಿ ಕರ್ನಾಟಕದ ಹತ್ತಿರದ ಕಾಲೇಜುಗಳನ್ನು ತೋರಿಸಲಾಗುತ್ತಿದೆ.",
+    locationPermissionDenied: "ಸ್ಥಳದ ಅನುಮತಿ ನಿರಾಕರಿಸಲಾಗಿದೆ. ದಯವಿಟ್ಟು ಜಿಲ್ಲೆ ಆಯ್ಕೆಮಾಡಿ ಅಥವಾ ಪಿನ್ ಕೋಡ್ ನಮೂದಿಸಿ.",
+
+    // Authentication
+    authTitle: "ವಿದ್ಯಾರ್ಥಿ ಲಾಗಿನ್ & ನೋಂದಣಿ",
+    authSubtitle: "ನಿಮ್ಮ ಕೋರ್ಸ್‌ಗಳು, ರಸಪ್ರಶ್ನೆ ಫಲಿತಾಂಶ ಮತ್ತು ಉಳಿಸಿದ ಕಾಲೇಜುಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡಲು ಮೊಬೈಲ್ OTP ಅಥವಾ ಇಮೇಲ್ ಮೂಲಕ ಲಾಗಿನ್ ಆಗಿ.",
+    tabPhone: "📱 ಮೊಬೈಲ್ ಸಂಖ್ಯೆ (OTP)",
+    tabEmail: "✉️ ಇಮೇಲ್ & ಪಾಸ್‌ವರ್ಡ್",
+    phoneLabel: "ಭಾರತೀಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ (+91)",
+    phonePlaceholder: "೧೦-ಅಂಕಿಯ ಸಂಖ್ಯೆ (ಉದಾ: 9876543210)",
+    btnSendOtp: "OTP ಕಳುಹಿಸಿ",
+    otpLabel: "೬-ಅಂಕಿಯ OTP ನಮೂದಿಸಿ",
+    btnVerifyOtp: "ದೃಢೀಕರಿಸಿ & ಲಾಗಿನ್ ಆಗಿ",
+    btnResendOtp: "ಮತ್ತೆ OTP ಕಳುಹಿಸಿ",
+    resendInSeconds: "{sec} ಸೆಕೆಂಡುಗಳಲ್ಲಿ ಮತ್ತೆ ಕಳುಹಿಸಿ",
+    emailLabel: "ಇಮೇಲ್ ವಿಳಾಸ",
+    passwordLabel: "ಪಾಸ್‌ವರ್ಡ್ (ಕನಿಷ್ಠ ೮ ಅಕ್ಷರ)",
+    fullNameLabel: "ಪೂರ್ಣ ಹೆಸರು",
+    btnSignIn: "ಲಾಗಿನ್ ಆಗಿ",
+    btnSignUp: "ಉಚಿತ ಖಾತೆ ತೆರೆಯಿರಿ",
+    btnForgotPassword: "ಪಾಸ್‌ವರ್ಡ್ ಮರೆತಿರಾ?",
+    passwordResetSent: "ಪಾಸ್‌ವರ್ಡ್ ಮರುಹೊಂದಿಸುವ ಲಿಂಕ್ ನಿಮ್ಮ ಇಮೇಲ್‌ಗೆ ಕಳುಹಿಸಲಾಗಿದೆ!",
+    alreadyHaveAccount: "ಈಗಾಗಲೇ ಖಾತೆ ಹೊಂದಿದ್ದೀರಾ? ಲಾಗಿನ್ ಆಗಿ",
+    needAccount: "ಹೊಸ ವಿದ್ಯಾರ್ಥಿಯೇ? ಖಾತೆ ತೆರೆಯಿರಿ",
+    errWrongOtp: "ತಪ್ಪಾದ OTP ನಮೂದಿಸಲಾಗಿದೆ. ದಯವಿಟ್ಟು ಪರಿಶೀಲಿಸಿ.",
+    errExpiredOtp: "OTP ಕೋಡ್ ಅವಧಿ ಮುಗಿದಿದೆ. ಹೊಸ ಕೋಡ್ ಪಡೆಯಿರಿ.",
+    errTooManyAttempts: "ಹಲವಾರು ಬಾರಿ ಪ್ರಯತ್ನಿಸಲಾಗಿದೆ. ಸ್ವಲ್ಪ ಸಮಯದ ನಂತರ ಪ್ರಯತ್ನಿಸಿ.",
+    errInvalidPhone: "ದಯವಿಟ್ಟು ಮಾನ್ಯವಾದ ೧೦-ಅಂಕಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ.",
+    errInvalidEmail: "ದಯವಿಟ್ಟು ಸರಿಯಾದ ಇಮೇಲ್ ವಿಳಾಸವನ್ನು ನಮೂದಿಸಿ.",
+    errShortPassword: "ಪಾಸ್‌ವರ್ಡ್ ಕನಿಷ್ಠ ೮ ಅಕ್ಷರಗಳನ್ನು ಹೊಂದಿರಬೇಕು.",
+    errInvalidCreds: "ತಪ್ಪಾದ ಇಮೇಲ್ ಅಥವಾ ಪಾಸ್‌ವರ್ಡ್. ಪರಿಶೀಲಿಸಿ.",
+    devModeNotice: "⚙️ ಪರೀಕ್ಷಾ ಮೋಡ್: ತಕ್ಷಣ ಪರೀಕ್ಷಿಸಲು ಮೊಬೈಲ್ 9876543210 (OTP: 123456) ಅಥವಾ ಯಾವುದೇ ಇಮೇಲ್ ಬಳಸಿ!",
+
+    // My Space (User Dashboard)
+    mySpaceTitle: "ನನ್ನ ಖಾತೆ (My Space)",
+    mySpaceSubtitle: "ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಮಾರ್ಗದರ್ಶಿ ಪುಟ. ನಿಮ್ಮ ಶಿಫಾರಸು ಕೋರ್ಸ್‌ಗಳು ಮತ್ತು ಕಾಲೇಜುಗಳು ಇಲ್ಲಿ ಸುರಕ್ಷಿತವಾಗಿರುತ್ತವೆ.",
+    profileSectionTitle: "ವಿದ್ಯಾರ್ಥಿ ವಿವರ",
+    labelClassLevel: "ಪ್ರಸ್ತುತ ಹಂತ:",
+    labelStream: "ವಿಭಾಗ:",
+    labelDistrictArea: "ಜಿಲ್ಲೆ & ತಾಲೂಕು:",
+    labelPreferredLang: "ಭಾಷೆ:",
+    btnEditProfile: "ವಿವರ ಬದಲಿಸಿ",
+    savedInterestsTitle: "ನಿಮ್ಮ ಆಸಕ್ತಿಗಳು ಮತ್ತು ರಸಪ್ರಶ್ನೆ ಫಲಿತಾಂಶ",
+    noSavedInterests: "ನೀವು ಇನ್ನೂ ಆಸಕ್ತಿಗಳನ್ನು ಉಳಿಸಿಲ್ಲ. ೩-ಹಂತದ ಮಾರ್ಗ ಬಳಸಿ ಸೂಕ್ತ ಕೋರ್ಸ್ ಹುಡುಕಿ.",
+    savedCoursesTitle: "ಉಳಿಸಲಾದ ಶಿಫಾರಸು ಕೋರ್ಸ್‌ಗಳು (ಹಂತ ೩)",
+    savedCoursesDesc: "ನೀವು ಆಯ್ಕೆಗಳನ್ನು ಬದಲಾಯಿಸುವವರೆಗೆ ಈ ಕೋರ್ಸ್‌ಗಳು ನಿಮ್ಮ ಖಾತೆಯಲ್ಲಿ ಸ್ಥಿರವಾಗಿ ಉಳಿಯುತ್ತವೆ.",
+    btnUpdateAnswers: "✏️ ನನ್ನ ಆಯ್ಕೆ ಬದಲಿಸಿ (ಮತ್ತೆ ಮಾಡಿ)",
+    savedCollegesTitle: "ಉಳಿಸಲಾದ ಕಾಲೇಜುಗಳು (Shortlisted)",
+    noSavedColleges: "ನೀವು ಇನ್ನೂ ಯಾವುದೇ ಕಾಲೇಜುಗಳನ್ನು ಉಳಿಸಿಲ್ಲ. ಕಾಲೇಜು ಕಾರ್ಡ್ ಮೇಲಿನ ⭐ ಉಳಿಸಿ ಬಟನ್ ಕ್ಲಿಕ್ ಮಾಡಿ.",
+    btnRemoveCollege: "ತೆಗೆದುಹಾಕಿ",
+
     // Other Pages
     feesTitle: "ಕರ್ನಾಟಕ ಕಾಲೇಜುಗಳ ಅಧಿಕೃತ ಶುಲ್ಕ ಹೋಲಿಕೆ",
     feesSubtitle: "ಸರ್ಕಾರಿ, ಅನುದಾನಿತ, ಖಾಸಗಿ ಮತ್ತು ಮ್ಯಾನೇಜ್ಮೆಂಟ್ ಕೋಟಾ ಶುಲ್ಕಗಳ ನಿಖರ ಕೋಷ್ಟಕ.",
@@ -205,20 +343,32 @@ const translations = {
   }
 };
 
-let currentLang = localStorage.getItem('nextstep_lang') || 'en';
+let currentLang = localStorage.getItem('nextstep_lang') || 'kn'; // Default to Kannada or saved preference
 
-function getTranslation(key) {
+function getTranslation(key, params = {}) {
+  let text = '';
   if (translations[currentLang] && translations[currentLang][key]) {
-    return translations[currentLang][key];
+    text = translations[currentLang][key];
+  } else {
+    text = translations.en[key] || key;
   }
-  return translations.en[key] || key;
+  for (const [k, v] of Object.entries(params)) {
+    text = text.replace(new RegExp(`\\{${k}\\}`, 'g'), v);
+  }
+  return text;
 }
 
 function setLanguage(lang) {
+  if (lang !== 'en' && lang !== 'kn') return;
   currentLang = lang;
   localStorage.setItem('nextstep_lang', lang);
   document.documentElement.setAttribute('lang', lang);
   document.body.setAttribute('data-lang', lang);
+
+  // If user is logged in, sync to profile
+  if (window.AuthService && window.AuthService.isLoggedIn()) {
+    window.AuthService.updateUserProfile({ language: lang });
+  }
 
   // Update all data-i18n elements
   document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -238,20 +388,25 @@ function setLanguage(lang) {
     }
   });
 
-  // Update language toggle button text
-  const toggleBtn = document.getElementById('langToggleBtn');
-  if (toggleBtn) {
-    const badge = toggleBtn.querySelector('.lang-badge');
-    const label = toggleBtn.querySelector('.lang-label');
-    if (currentLang === 'en') {
-      if (badge) badge.textContent = 'ಕನ್ನಡ';
-      if (label) label.textContent = 'ಕನ್ನಡ';
+  // Update Segmented Switch buttons
+  document.querySelectorAll('.lang-seg-btn').forEach(btn => {
+    const btnLang = btn.getAttribute('data-lang');
+    if (btnLang === currentLang) {
+      btn.classList.add('active');
+      btn.setAttribute('aria-checked', 'true');
     } else {
-      if (badge) badge.textContent = 'EN';
-      if (label) label.textContent = 'English';
+      btn.classList.remove('active');
+      btn.setAttribute('aria-checked', 'false');
     }
-  }
+  });
 
   // Notify router and views of language change
   window.dispatchEvent(new CustomEvent('languageChanged', { detail: { lang } }));
 }
+
+window.I18n = {
+  getTranslation,
+  setLanguage,
+  getCurrentLang: () => currentLang,
+  translations
+};

@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="kn" data-theme="light">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Next Step Karnataka (ಮುಂದಿನ ಹೆಜ್ಜೆ) - 10th & PU Career Guidance</title>
-  <meta name="description" content="Step-by-step higher education and career guidance portal for SSLC (10th) and 2nd PU students in Karnataka. Compare Government vs Management fees, discover colleges, and find your passion in English and Kannada.">
+  <meta name="description" content="Step-by-step higher education and career guidance portal for SSLC (10th) and 2nd PU students in Karnataka. Compare Government vs Management fees, discover nearby colleges, and find your passion in English and Kannada.">
   <meta name="keywords" content="Karnataka education, SSLC career options, PU science commerce arts, KCET engineering fees, NEET Karnataka fees, polytechnic diploma DTE, ITI trades, SSP scholarship, KEA fees comparison">
   <meta name="author" content="Next Step Karnataka">
   
@@ -13,73 +13,92 @@
 
   <!-- OpenGraph Meta -->
   <meta property="og:title" content="Next Step Karnataka (ಮುಂದಿನ ಹೆಜ್ಜೆ) - Step-by-Step Guidance">
-  <meta property="og:description" content="Decide what to study after 10th or PU in Karnataka with our 3-step decision flow, fees comparison, and college directory.">
+  <meta property="og:description" content="Decide what to study after 10th or PU in Karnataka with our 3-step decision flow, nearby colleges, fees comparison, and user account.">
   <meta property="og:type" content="website">
+
+  <!-- Firebase v10 Compat SDK (Production Client Backend) -->
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
 
   <!-- Stylesheets -->
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/flow.css">
 </head>
-<body>
+<body data-lang="kn">
 
   <!-- ========================================================================
-       Header & Navigation
+       Header & Navigation (Fixed Single Straight Line, Vertically Centered)
        ======================================================================== -->
   <header class="site-header">
     <div class="container nav-container">
-      <a href="#/step1" class="brand-link" id="brandHomeLink">
-        <img src="assets/logo.svg" alt="Next Step Karnataka Logo" class="brand-logo-img" width="44" height="44">
+      <!-- Brand Logo & Title -->
+      <a href="#/step1" class="brand-link" id="brandHomeLink" aria-label="Next Step Karnataka Home">
+        <img src="assets/logo.svg" alt="Next Step Karnataka Logo" class="brand-logo-img" width="40" height="40">
         <div class="brand-titles">
           <span class="brand-name">
             <span class="kn-font">ಮುಂದಿನ ಹೆಜ್ಜೆ</span>
-            <span style="font-size: 0.8em; opacity: 0.85;">| NextStep</span>
+            <span class="brand-name-en">| NextStep</span>
           </span>
-          <span class="brand-tagline" data-i18n="siteTagline">Career Guidance for 10th & PU Students</span>
+          <span class="brand-tagline" data-i18n="siteTagline">ಕರ್ನಾಟಕದ ೧೦ನೇ ಮತ್ತು ಪಿಯು ವಿದ್ಯಾರ್ಥಿಗಳ ಶೈಕ್ಷಣಿಕ ಮಾರ್ಗದರ್ಶಿ</span>
         </div>
       </a>
 
-      <!-- Desktop Nav -->
-      <nav class="nav-menu" id="desktopNavMenu">
-        <a href="#/step1" class="nav-link active" data-i18n="navHome">Find My Path</a>
-        <a href="#/fees" class="nav-link" data-i18n="navFees">Fees Comparison</a>
-        <a href="#/colleges" class="nav-link" data-i18n="navColleges">Colleges</a>
-        <a href="#/scholarships" class="nav-link" data-i18n="navScholarships">Scholarships</a>
-        <a href="#/dates" class="nav-link" data-i18n="navDates">Dates</a>
-        <a href="#/quiz" class="nav-link" data-i18n="navQuiz">Interest Quiz</a>
-        <a href="#/faq" class="nav-link" data-i18n="navParents">Parents & FAQ</a>
+      <!-- Desktop Navigation Menu (Single Horizontal Row) -->
+      <nav class="nav-menu" id="desktopNavMenu" aria-label="Main Navigation">
+        <a href="#/step1" class="nav-link active" data-i18n="navHome">ನನ್ನ ದಾರಿ ಹುಡುಕಿ</a>
+        <a href="#/fees" class="nav-link" data-i18n="navFees">ಶುಲ್ಕ ಹೋಲಿಕೆ</a>
+        <a href="#/colleges" class="nav-link" data-i18n="navColleges">ಕಾಲೇಜುಗಳು</a>
+        <a href="#/scholarships" class="nav-link" data-i18n="navScholarships">ಸ್ಕಾಲರ್‌ಶಿಪ್‌ಗಳು</a>
+        <a href="#/dates" class="nav-link" data-i18n="navDates">ಪ್ರಮುಖ ದಿನಾಂಕಗಳು</a>
+        <a href="#/quiz" class="nav-link" data-i18n="navQuiz">ಆಸಕ್ತಿ ರಸಪ್ರಶ್ನೆ</a>
+        <a href="#/faq" class="nav-link" data-i18n="navParents">ಪೋಷಕರ ವಿಭಾಗ & FAQ</a>
       </nav>
 
-      <!-- Nav Action Controls (Lang, Theme, Mobile Hamburger) -->
+      <!-- Nav Action Controls: Segmented Switch, Theme, Account Button, Mobile Toggle -->
       <div class="nav-controls">
-        <!-- Language Switcher Button -->
-        <button type="button" class="btn-control" id="langToggleBtn" title="Switch Language between English and Kannada">
-          <span class="lang-badge">ಕನ್ನಡ</span>
-          <span class="lang-label">ಕನ್ನಡ</span>
+        <!-- Segmented Language Switcher (ಕನ್ನಡ | English) -->
+        <div class="segmented-lang-switch" role="radiogroup" aria-label="Select Language">
+          <button type="button" class="lang-seg-btn active" data-lang="kn" role="radio" aria-checked="true" aria-label="ಕನ್ನಡ ಭಾಷೆ">ಕನ್ನಡ</button>
+          <button type="button" class="lang-seg-btn" data-lang="en" role="radio" aria-checked="false" aria-label="English language">English</button>
+        </div>
+
+        <!-- Theme Toggle Button -->
+        <button type="button" class="btn-control btn-theme-toggle" id="themeToggleBtn" title="Toggle Light and Dark Mode" aria-label="Toggle dark mode">
+          <span class="theme-icon">🌙</span>
         </button>
 
-        <!-- Theme Switcher Button -->
-        <button type="button" class="btn-control" id="themeToggleBtn" title="Toggle Light and Dark Mode">
-          🌙 <span class="theme-label">Dark</span>
-        </button>
+        <!-- User Account / Login Button -->
+        <a href="#/auth" class="btn-auth-nav" id="navAuthBtn" title="Student Login or My Space">
+          <span class="auth-icon">👤</span>
+          <span class="auth-label" data-i18n="navLogin">ಲಾಗಿನ್ / ಸೈನ್ ಅಪ್</span>
+        </a>
 
-        <!-- Mobile Menu Toggle Button -->
-        <button type="button" class="mobile-menu-btn" id="mobileMenuToggle" aria-label="Toggle navigation menu">
+        <!-- Mobile Drawer Menu Toggle Button -->
+        <button type="button" class="mobile-menu-btn" id="mobileMenuToggle" aria-label="Open mobile navigation menu">
           ☰
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Mobile Drawer Menu -->
-  <div id="mobileDrawer" style="display: none; background: var(--bg-surface-elevated); border-bottom: 2px solid var(--border-light); padding: 1.5rem; text-align: center; flex-direction: column; gap: 1rem;">
-    <a href="#/step1" class="nav-link" data-i18n="navHome">Find My Path (Step 1-3)</a>
-    <a href="#/fees" class="nav-link" data-i18n="navFees">Fees Comparison</a>
-    <a href="#/colleges" class="nav-link" data-i18n="navColleges">College Directory</a>
-    <a href="#/scholarships" class="nav-link" data-i18n="navScholarships">Scholarships</a>
-    <a href="#/dates" class="nav-link" data-i18n="navDates">Important Dates</a>
-    <a href="#/quiz" class="nav-link" data-i18n="navQuiz">Interest Quiz</a>
-    <a href="#/faq" class="nav-link" data-i18n="navParents">Parents & FAQ</a>
+  <!-- Mobile Drawer Menu Dropdown -->
+  <div id="mobileDrawer" class="mobile-drawer" style="display: none;">
+    <div class="mobile-drawer-inner">
+      <a href="#/step1" class="mobile-drawer-link" data-i18n="navHome">ನನ್ನ ದಾರಿ ಹುಡುಕಿ (Step 1-3)</a>
+      <a href="#/fees" class="mobile-drawer-link" data-i18n="navFees">ಶುಲ್ಕ ಹೋಲಿಕೆ</a>
+      <a href="#/colleges" class="mobile-drawer-link" data-i18n="navColleges">ಕಾಲೇಜುಗಳು</a>
+      <a href="#/scholarships" class="mobile-drawer-link" data-i18n="navScholarships">ಸ್ಕಾಲರ್‌ಶಿಪ್‌ಗಳು</a>
+      <a href="#/dates" class="mobile-drawer-link" data-i18n="navDates">ಪ್ರಮುಖ ದಿನಾಂಕಗಳು</a>
+      <a href="#/quiz" class="mobile-drawer-link" data-i18n="navQuiz">ಆಸಕ್ತಿ ರಸಪ್ರಶ್ನೆ</a>
+      <a href="#/faq" class="mobile-drawer-link" data-i18n="navParents">ಪೋಷಕರ ವಿಭಾಗ & FAQ</a>
+      <hr style="border: 0; border-top: 1px solid var(--border-light); margin: 0.5rem 0;">
+      <a href="#/auth" class="mobile-drawer-link mobile-drawer-auth" id="mobileAuthLink" data-i18n="navLogin">👤 ಲಾಗಿನ್ / ಸೈನ್ ಅಪ್</a>
+    </div>
   </div>
+
+  <!-- Invisible container for Firebase Phone Auth Recaptcha -->
+  <div id="recaptcha-container"></div>
 
   <!-- ========================================================================
        Dynamic Router View Container
@@ -101,7 +120,7 @@
             <strong style="font-size: 1.15rem; font-weight: 800;">ಮುಂದಿನ ಹೆಜ್ಜೆ - NextStep</strong>
           </div>
           <p class="footer-brand-desc" data-i18n="footerDesc">
-            A free, non-profit educational guidance initiative for SSLC and Pre-University students in Karnataka.
+            ಕರ್ನಾಟಕದ ಎಸ್ಸೆಸ್ಸೆಲ್ಸಿ ಮತ್ತು ಪಿಯುಸಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ರೂಪಿಸಲಾದ ಉಚಿತ ಶೈಕ್ಷಣಿಕ ಮಾರ್ಗದರ್ಶಿ ವೇದಿಕೆ.
           </p>
           <div style="margin-top: 1rem; font-size: 0.82rem; color: var(--text-subtle);">
             Crafted with ❤️ for students and parents across Karnataka's 31 districts.
@@ -117,6 +136,7 @@
             <li><a href="#/results">Step 3: Recommended Courses</a></li>
             <li><a href="#/fees">Official Fees Comparison</a></li>
             <li><a href="#/colleges">Karnataka Colleges Directory</a></li>
+            <li><a href="#/auth">Student Login / My Space</a></li>
           </ul>
         </div>
 
@@ -146,7 +166,7 @@
 
       <!-- Legal & Source Citation Disclaimer -->
       <div class="footer-disclaimer-box" data-i18n="footerDisclaimer">
-        Disclaimer: Next Step Karnataka is an informational guidance portal. All fees, combinations, and dates are referenced from official state gazettes (KEA, DTE Karnataka, DPUE). Always confirm on the official portal before payment.
+        ಗಮನಿಸಿ: Next Step Karnataka ಪೋರ್ಟಲ್ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮಾಹಿತಿ ನೀಡುವ ಉದ್ದೇಶ ಹೊಂದಿದ್ದು, ಶುಲ್ಕ ಮತ್ತು ದಿನಾಂಕಗಳು ಸರ್ಕಾರಿ ಗೆಜೆಟ್ ಹಾಗೂ KEA/DTE ಮೂಲಗಳಿಂದ ಪಡೆದಿವೆ. ಪ್ರವೇಶ ಪಡೆಯುವ ಮುನ್ನ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.
       </div>
 
       <div class="footer-bottom">
@@ -157,33 +177,36 @@
 
   <!-- Mobile Bottom Quick Navigation Bar -->
   <nav class="mobile-bottom-nav" aria-label="Mobile Bottom Navigation">
-    <a href="#/step1" class="mobile-bottom-item active">
+    <a href="#/step1" class="mobile-bottom-item active" id="mobTabPath">
       <span class="mobile-bottom-icon">🧭</span>
       <span>Path</span>
     </a>
-    <a href="#/results" class="mobile-bottom-item">
+    <a href="#/results" class="mobile-bottom-item" id="mobTabResults">
       <span class="mobile-bottom-icon">🎯</span>
       <span>Results</span>
     </a>
-    <a href="#/fees" class="mobile-bottom-item">
+    <a href="#/fees" class="mobile-bottom-item" id="mobTabFees">
       <span class="mobile-bottom-icon">💰</span>
       <span>Fees</span>
     </a>
-    <a href="#/colleges" class="mobile-bottom-item">
+    <a href="#/colleges" class="mobile-bottom-item" id="mobTabColleges">
       <span class="mobile-bottom-icon">🏫</span>
       <span>Colleges</span>
     </a>
-    <a href="#/quiz" class="mobile-bottom-item">
-      <span class="mobile-bottom-icon">❓</span>
-      <span>Quiz</span>
+    <a href="#/auth" class="mobile-bottom-item" id="mobTabAccount">
+      <span class="mobile-bottom-icon">👤</span>
+      <span>Account</span>
     </a>
   </nav>
 
   <!-- Fallback Data (100% offline & local file:// support) -->
   <script src="js/fallback-data.js"></script>
 
-  <!-- Modular Scripts -->
+  <!-- Configuration & Services -->
+  <script src="js/firebase-config.js"></script>
   <script src="js/i18n.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/geo.js"></script>
   <script src="js/data.js"></script>
   <script src="js/quiz.js"></script>
   <script src="js/fees.js"></script>
