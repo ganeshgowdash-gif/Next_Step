@@ -10,16 +10,18 @@ const AppData = {
   timeline: [],
   quiz: [],
   faqs: [],
+  platforms: [],
 
   async init() {
     try {
-      const [coursesRes, collegesRes, scholarshipsRes, timelineRes, quizRes, faqsRes] = await Promise.all([
+      const [coursesRes, collegesRes, scholarshipsRes, timelineRes, quizRes, faqsRes, platformsRes] = await Promise.all([
         fetch('./data/courses.json').catch(() => null),
         fetch('./data/colleges.json').catch(() => null),
         fetch('./data/scholarships.json').catch(() => null),
         fetch('./data/timeline.json').catch(() => null),
         fetch('./data/quiz.json').catch(() => null),
-        fetch('./data/faqs.json').catch(() => null)
+        fetch('./data/faqs.json').catch(() => null),
+        fetch('./data/platforms.json').catch(() => null)
       ]);
 
       if (coursesRes && coursesRes.ok) this.courses = await coursesRes.json();
@@ -28,6 +30,7 @@ const AppData = {
       if (timelineRes && timelineRes.ok) this.timeline = await timelineRes.json();
       if (quizRes && quizRes.ok) this.quiz = await quizRes.json();
       if (faqsRes && faqsRes.ok) this.faqs = await faqsRes.json();
+      if (platformsRes && platformsRes.ok) this.platforms = await platformsRes.json();
 
     } catch (e) {
       console.warn("Fetch from JSON files had an issue (possibly running on file:// protocol).", e);
@@ -42,6 +45,7 @@ const AppData = {
         this.timeline = window.FALLBACK_DATA.timeline || [];
         this.quiz = window.FALLBACK_DATA.quiz || [];
         this.faqs = window.FALLBACK_DATA.faqs || [];
+        this.platforms = window.FALLBACK_DATA.platforms || [];
       }
     }
 

@@ -1,26 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
-  <!-- Rounded Base Background -->
-  <rect width="48" height="48" rx="12" fill="url(#bg-gradient)"/>
+  <!-- Classic Solid Base Background (Refined Navy) -->
+  <rect width="48" height="48" rx="6" fill="#122538"/>
+  <rect x="1.5" y="1.5" width="45" height="45" rx="5" stroke="#2a4058" stroke-width="1"/>
   
-  <!-- Stepping Blocks / Upward Path -->
-  <path d="M10 35H18V38H10V35Z" fill="#FCD34D" opacity="0.9"/>
-  <path d="M16 29H24V32H16V29Z" fill="#FBBF24"/>
-  <path d="M22 23H30V26H22V23Z" fill="#F59E0B"/>
+  <!-- Stepping Blocks / Upward Journey (Muted Gold) -->
+  <path d="M12 34H19V36.5H12V34Z" fill="#b8862d" opacity="0.85"/>
+  <path d="M17 29H24V31.5H17V29Z" fill="#c99738"/>
+  <path d="M22 24H29V26.5H22V24Z" fill="#d8a846"/>
   
-  <!-- Upward Arrow -->
-  <path d="M28 20L36 12M36 12H29M36 12V19" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Upward North-East Arrow -->
+  <path d="M27 21L36 12M36 12H29M36 12V19" stroke="#f4efe6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   
-  <!-- Graduation Cap -->
-  <path d="M24 10L12 16L24 22L36 16L24 10Z" fill="#FFFFFF"/>
-  <path d="M16 18.5V23.5C16 25.5 19.5 27.5 24 27.5C28.5 27.5 32 25.5 32 23.5V18.5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
-  <path d="M33 17.5V24.5" stroke="#FCD34D" stroke-width="1.8" stroke-linecap="round"/>
-  <circle cx="33" cy="25" r="1.5" fill="#FCD34D"/>
-
-  <!-- Gradient Definitions -->
-  <defs>
-    <linearGradient id="bg-gradient" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1E40AF"/>
-      <stop offset="100%" stop-color="#0284C7"/>
-    </linearGradient>
-  </defs>
+  <!-- Academic Cap (Warm Ivory) -->
+  <path d="M24 11L13 16.5L24 22L35 16.5L24 11Z" fill="#f4efe6"/>
+  <path d="M17 19V23.5C17 25.5 20.2 27.2 24 27.2C27.8 27.2 31 25.5 31 23.5V19" stroke="#f4efe6" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M32 18V24" stroke="#c99738" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="32" cy="24.5" r="1.2" fill="#c99738"/>
 </svg>

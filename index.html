@@ -3,18 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Next Step Karnataka (ಮುಂದಿನ ಹೆಜ್ಜೆ) - 10th & PU Career Guidance</title>
-  <meta name="description" content="Step-by-step higher education and career guidance portal for SSLC (10th) and 2nd PU students in Karnataka. Compare Government vs Management fees, discover nearby colleges, and find your passion in English and Kannada.">
-  <meta name="keywords" content="Karnataka education, SSLC career options, PU science commerce arts, KCET engineering fees, NEET Karnataka fees, polytechnic diploma DTE, ITI trades, SSP scholarship, KEA fees comparison">
-  <meta name="author" content="Next Step Karnataka">
+  <title>Next Step Karnataka (ಮುಂದಿನ ಹೆಜ್ಜೆ) - Educational Pathways & Official Portals</title>
+  <meta name="description" content="A trusted, dignified educational guide for students after 10th and PU in Karnataka. Clear answers to what you can do next, career paths, journey roadmaps, and official government portals.">
+  <meta name="keywords" content="Karnataka education, SSLC career options, PU science commerce arts, KCET, NEET, DTE polytechnic diploma, ITI trades, SWAYAM, Skill India, SSP scholarship, KEA portal">
+  <meta name="author" content="Next Step Karnataka Initiative">
   
   <!-- Vector SVG Logo Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
 
   <!-- OpenGraph Meta -->
-  <meta property="og:title" content="Next Step Karnataka (ಮುಂದಿನ ಹೆಜ್ಜೆ) - Step-by-Step Guidance">
-  <meta property="og:description" content="Decide what to study after 10th or PU in Karnataka with our 3-step decision flow, nearby colleges, fees comparison, and user account.">
+  <meta property="og:title" content="Next Step Karnataka (ಮುಂದಿನ ಹೆಜ್ಜೆ) - Pathways & Portals">
+  <meta property="og:description" content="Clear answers for students after 10th or PU in Karnataka: options, roadmaps, career scope, and official portals.">
   <meta property="og:type" content="website">
+
+  <!-- Editorial Google Fonts: Fraunces, Cormorant Garamond, Inter, Noto Serif Kannada, Noto Sans Kannada -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Serif+Kannada:wght@500;600;700&display=swap" rel="stylesheet">
 
   <!-- Firebase v10 Compat SDK (Production Client Backend) -->
   <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-app-compat.js"></script>
@@ -28,31 +33,30 @@
 <body data-lang="kn">
 
   <!-- ========================================================================
-       Header & Navigation (Fixed Single Straight Line, Vertically Centered)
+       Header & Navigation (Slim, Classic Single Row)
        ======================================================================== -->
   <header class="site-header">
     <div class="container nav-container">
       <!-- Brand Logo & Title -->
-      <a href="#/step1" class="brand-link" id="brandHomeLink" aria-label="Next Step Karnataka Home">
-        <img src="assets/logo.svg" alt="Next Step Karnataka Logo" class="brand-logo-img" width="40" height="40">
+      <a href="#/" class="brand-link" id="brandHomeLink" aria-label="Next Step Karnataka Home">
+        <img src="assets/logo.svg" alt="Next Step Karnataka Logo" class="brand-logo-img" width="36" height="36">
         <div class="brand-titles">
           <span class="brand-name">
             <span class="kn-font">ಮುಂದಿನ ಹೆಜ್ಜೆ</span>
-            <span class="brand-name-en">| NextStep</span>
+            <span class="brand-name-en">| Next Step</span>
           </span>
           <span class="brand-tagline" data-i18n="siteTagline">ಕರ್ನಾಟಕದ ೧೦ನೇ ಮತ್ತು ಪಿಯು ವಿದ್ಯಾರ್ಥಿಗಳ ಶೈಕ್ಷಣಿಕ ಮಾರ್ಗದರ್ಶಿ</span>
         </div>
       </a>
 
-      <!-- Desktop Navigation Menu (Single Horizontal Row) -->
+      <!-- Desktop Navigation Menu (Single Clean Row) -->
       <nav class="nav-menu" id="desktopNavMenu" aria-label="Main Navigation">
-        <a href="#/step1" class="nav-link active" data-i18n="navHome">ನನ್ನ ದಾರಿ ಹುಡುಕಿ</a>
-        <a href="#/fees" class="nav-link" data-i18n="navFees">ಶುಲ್ಕ ಹೋಲಿಕೆ</a>
-        <a href="#/colleges" class="nav-link" data-i18n="navColleges">ಕಾಲೇಜುಗಳು</a>
-        <a href="#/scholarships" class="nav-link" data-i18n="navScholarships">ಸ್ಕಾಲರ್‌ಶಿಪ್‌ಗಳು</a>
-        <a href="#/dates" class="nav-link" data-i18n="navDates">ಪ್ರಮುಖ ದಿನಾಂಕಗಳು</a>
-        <a href="#/quiz" class="nav-link" data-i18n="navQuiz">ಆಸಕ್ತಿ ರಸಪ್ರಶ್ನೆ</a>
-        <a href="#/faq" class="nav-link" data-i18n="navParents">ಪೋಷಕರ ವಿಭಾಗ & FAQ</a>
+        <a href="#/" class="nav-link active" data-i18n="navHome">Home</a>
+        <a href="#/step1" class="nav-link" data-i18n="navMyNextStep">My Next Step</a>
+        <a href="#/tree" class="nav-link" data-i18n="btnViewTree">Pathway Tree</a>
+        <a href="#/paths" class="nav-link" data-i18n="navPaths">Paths</a>
+        <a href="#/platforms" class="nav-link" data-i18n="navPlatforms">Platforms and Portals</a>
+        <a href="#/faq" class="nav-link" data-i18n="navParents">Parents and FAQ</a>
       </nav>
 
       <!-- Nav Action Controls: Segmented Switch, Theme, Account Button, Mobile Toggle -->
@@ -65,18 +69,18 @@
 
         <!-- Theme Toggle Button -->
         <button type="button" class="btn-control btn-theme-toggle" id="themeToggleBtn" title="Toggle Light and Dark Mode" aria-label="Toggle dark mode">
-          <span class="theme-icon">🌙</span>
+          <svg class="theme-icon-svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
         </button>
 
         <!-- User Account / Login Button -->
         <a href="#/auth" class="btn-auth-nav" id="navAuthBtn" title="Student Login or My Space">
-          <span class="auth-icon">👤</span>
-          <span class="auth-label" data-i18n="navLogin">ಲಾಗಿನ್ / ಸೈನ್ ಅಪ್</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span class="auth-label" data-i18n="navLogin">ಲಾಗಿನ್</span>
         </a>
 
         <!-- Mobile Drawer Menu Toggle Button -->
         <button type="button" class="mobile-menu-btn" id="mobileMenuToggle" aria-label="Open mobile navigation menu">
-          ☰
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
         </button>
       </div>
     </div>
@@ -85,15 +89,14 @@
   <!-- Mobile Drawer Menu Dropdown -->
   <div id="mobileDrawer" class="mobile-drawer" style="display: none;">
     <div class="mobile-drawer-inner">
-      <a href="#/step1" class="mobile-drawer-link" data-i18n="navHome">ನನ್ನ ದಾರಿ ಹುಡುಕಿ (Step 1-3)</a>
-      <a href="#/fees" class="mobile-drawer-link" data-i18n="navFees">ಶುಲ್ಕ ಹೋಲಿಕೆ</a>
-      <a href="#/colleges" class="mobile-drawer-link" data-i18n="navColleges">ಕಾಲೇಜುಗಳು</a>
-      <a href="#/scholarships" class="mobile-drawer-link" data-i18n="navScholarships">ಸ್ಕಾಲರ್‌ಶಿಪ್‌ಗಳು</a>
-      <a href="#/dates" class="mobile-drawer-link" data-i18n="navDates">ಪ್ರಮುಖ ದಿನಾಂಕಗಳು</a>
-      <a href="#/quiz" class="mobile-drawer-link" data-i18n="navQuiz">ಆಸಕ್ತಿ ರಸಪ್ರಶ್ನೆ</a>
-      <a href="#/faq" class="mobile-drawer-link" data-i18n="navParents">ಪೋಷಕರ ವಿಭಾಗ & FAQ</a>
+      <a href="#/" class="mobile-drawer-link" data-i18n="navHome">Home</a>
+      <a href="#/step1" class="mobile-drawer-link" data-i18n="navMyNextStep">My Next Step</a>
+      <a href="#/tree" class="mobile-drawer-link" data-i18n="btnViewTree">Pathway Tree</a>
+      <a href="#/paths" class="mobile-drawer-link" data-i18n="navPaths">Paths</a>
+      <a href="#/platforms" class="mobile-drawer-link" data-i18n="navPlatforms">Platforms and Portals</a>
+      <a href="#/faq" class="mobile-drawer-link" data-i18n="navParents">Parents and FAQ</a>
       <hr style="border: 0; border-top: 1px solid var(--border-light); margin: 0.5rem 0;">
-      <a href="#/auth" class="mobile-drawer-link mobile-drawer-auth" id="mobileAuthLink" data-i18n="navLogin">👤 ಲಾಗಿನ್ / ಸೈನ್ ಅಪ್</a>
+      <a href="#/auth" class="mobile-drawer-link mobile-drawer-auth" id="mobileAuthLink" data-i18n="navLogin">Login</a>
     </div>
   </div>
 
@@ -108,7 +111,7 @@
   </main>
 
   <!-- ========================================================================
-       Footer
+       Footer (Classic, Organized, Official Disclaimer)
        ======================================================================== -->
   <footer class="site-footer">
     <div class="container">
@@ -116,27 +119,27 @@
         <!-- Brand Info -->
         <div>
           <div style="display: flex; align-items: center; gap: 0.6rem;">
-            <img src="assets/logo.svg" alt="Logo" style="width: 36px; height: 36px;">
-            <strong style="font-size: 1.15rem; font-weight: 800;">ಮುಂದಿನ ಹೆಜ್ಜೆ - NextStep</strong>
+            <img src="assets/logo.svg" alt="Logo" style="width: 32px; height: 32px; border-radius: 4px;">
+            <strong style="font-family: var(--font-serif); font-size: 1.15rem; font-weight: 700;">ಮುಂದಿನ ಹೆಜ್ಜೆ - Next Step</strong>
           </div>
           <p class="footer-brand-desc" data-i18n="footerDesc">
-            ಕರ್ನಾಟಕದ ಎಸ್ಸೆಸ್ಸೆಲ್ಸಿ ಮತ್ತು ಪಿಯುಸಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ರೂಪಿಸಲಾದ ಉಚಿತ ಶೈಕ್ಷಣಿಕ ಮಾರ್ಗದರ್ಶಿ ವೇದಿಕೆ.
+            ಕರ್ನಾಟಕದ ೩೧ ಜಿಲ್ಲೆಗಳ ಎಸ್ಸೆಸ್ಸೆಲ್ಸಿ ಮತ್ತು ಪಿಯುಸಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗಾಗಿ ರೂಪಿಸಲಾದ ಮುಕ್ತ, ಉಚಿತ ಶೈಕ್ಷಣಿಕ ಮಾರ್ಗದರ್ಶಿ ವೇದಿಕೆ.
           </p>
-          <div style="margin-top: 1rem; font-size: 0.82rem; color: var(--text-subtle);">
-            Crafted with ❤️ for students and parents across Karnataka's 31 districts.
+          <div style="margin-top: 0.85rem; font-size: 0.8rem; color: var(--text-subtle);">
+            Empowering students with verified opportunities and official roadmaps.
           </div>
         </div>
 
-        <!-- Quick Links -->
+        <!-- Navigation Links -->
         <div>
-          <h4 class="footer-col-title">Guidance Links</h4>
+          <h4 class="footer-col-title">Navigation</h4>
           <ul class="footer-links-list">
-            <li><a href="#/step1">Step 1: Where are you now?</a></li>
-            <li><a href="#/step2">Step 2: Choose Interests</a></li>
-            <li><a href="#/results">Step 3: Recommended Courses</a></li>
-            <li><a href="#/fees">Official Fees Comparison</a></li>
-            <li><a href="#/colleges">Karnataka Colleges Directory</a></li>
-            <li><a href="#/auth">Student Login / My Space</a></li>
+            <li><a href="#/" data-i18n="navHome">Home</a></li>
+            <li><a href="#/step1" data-i18n="navMyNextStep">My Next Step (3 Steps)</a></li>
+            <li><a href="#/paths" data-i18n="navPaths">Educational Pathways</a></li>
+            <li><a href="#/platforms" data-i18n="navPlatforms">Platforms & Portals</a></li>
+            <li><a href="#/faq" data-i18n="navParents">Parents & FAQ</a></li>
+            <li><a href="#/auth" data-i18n="navLogin">Student Login / My Space</a></li>
           </ul>
         </div>
 
@@ -144,58 +147,69 @@
         <div>
           <h4 class="footer-col-title">Official Portals</h4>
           <ul class="footer-links-list">
-            <li><a href="https://cetonline.karnataka.gov.in/kea" target="_blank" rel="noopener">KEA Karnataka (KCET) ↗</a></li>
-            <li><a href="https://dte.karnataka.gov.in" target="_blank" rel="noopener">DTE Polytechnic ↗</a></li>
-            <li><a href="https://pue.karnataka.gov.in" target="_blank" rel="noopener">DPUE Board ↗</a></li>
-            <li><a href="https://ssp.postmatric.karnataka.gov.in" target="_blank" rel="noopener">SSP Scholarship Portal ↗</a></li>
-            <li><a href="https://kseab.karnataka.gov.in" target="_blank" rel="noopener">KSEAB (SSLC Board) ↗</a></li>
+            <li><a href="https://cetonline.karnataka.gov.in/kea/" target="_blank" rel="noopener">KEA Karnataka (KCET) ↗</a></li>
+            <li><a href="https://dte.karnataka.gov.in/" target="_blank" rel="noopener">DTE Polytechnic ↗</a></li>
+            <li><a href="https://pue.karnataka.gov.in/" target="_blank" rel="noopener">DPUE Board ↗</a></li>
+            <li><a href="https://swayam.gov.in/" target="_blank" rel="noopener">SWAYAM Free Learning ↗</a></li>
+            <li><a href="https://www.skillindiadigital.gov.in/" target="_blank" rel="noopener">Skill India Digital ↗</a></li>
+            <li><a href="https://ssp.postmatric.karnataka.gov.in/" target="_blank" rel="noopener">SSP Scholarship Portal ↗</a></li>
           </ul>
         </div>
 
-        <!-- Helplines -->
+        <!-- State Helplines -->
         <div>
           <h4 class="footer-col-title">State Helplines</h4>
           <ul class="footer-links-list">
+            <li><strong>Student Helpline:</strong> 14417</li>
             <li><strong>SSP Scholarship:</strong> 1902</li>
             <li><strong>KEA KCET Cell:</strong> 080-23460460</li>
             <li><strong>DTE Technical:</strong> 080-22356949</li>
-            <li><strong>Student Helpline:</strong> 14417</li>
           </ul>
         </div>
       </div>
 
       <!-- Legal & Source Citation Disclaimer -->
       <div class="footer-disclaimer-box" data-i18n="footerDisclaimer">
-        ಗಮನಿಸಿ: Next Step Karnataka ಪೋರ್ಟಲ್ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮಾಹಿತಿ ನೀಡುವ ಉದ್ದೇಶ ಹೊಂದಿದ್ದು, ಶುಲ್ಕ ಮತ್ತು ದಿನಾಂಕಗಳು ಸರ್ಕಾರಿ ಗೆಜೆಟ್ ಹಾಗೂ KEA/DTE ಮೂಲಗಳಿಂದ ಪಡೆದಿವೆ. ಪ್ರವೇಶ ಪಡೆಯುವ ಮುನ್ನ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.
+        ಗಮನಿಸಿ: Next Step Karnataka ಪೋರ್ಟಲ್ ಸಾರ್ವಜನಿಕ ಮಾಹಿತಿ ನೀಡುವ ಸ್ವತಂತ್ರ ತಾಣವಾಗಿದ್ದು, ಶುಲ್ಕ, ಪ್ರವೇಶ ನಿಯಮಗಳು ಮತ್ತು ದಿನಾಂಕಗಳನ್ನು ಅಧಿಕೃತ ಮೂಲಗಳಿಂದ (KEA, DTE, DPUE, NTA) ಪಡೆಯಲಾಗಿದೆ. ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಅಥವಾ ಶುಲ್ಕ ಪಾವತಿಸುವ ಮುನ್ನ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್‌ಗಳಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.
       </div>
 
       <div class="footer-bottom">
-        Next Step Karnataka (ಮುಂದಿನ ಹೆಜ್ಜೆ) &copy; 2025-2026. Free, Open & Accessible Guidance.
+        Next Step Karnataka (ಮುಂದಿನ ಹೆಜ್ಜೆ) &copy; 2025-2026. A Public Educational Resource.
       </div>
     </div>
   </footer>
 
-  <!-- Mobile Bottom Quick Navigation Bar -->
+  <!-- Mobile Bottom Quick Navigation Bar (SVG Thin-Line Icons) -->
   <nav class="mobile-bottom-nav" aria-label="Mobile Bottom Navigation">
-    <a href="#/step1" class="mobile-bottom-item active" id="mobTabPath">
-      <span class="mobile-bottom-icon">🧭</span>
-      <span>Path</span>
+    <a href="#/" class="mobile-bottom-item active" id="mobTabHome">
+      <span class="mobile-bottom-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </span>
+      <span data-i18n="navHome">Home</span>
     </a>
-    <a href="#/results" class="mobile-bottom-item" id="mobTabResults">
-      <span class="mobile-bottom-icon">🎯</span>
-      <span>Results</span>
+    <a href="#/step1" class="mobile-bottom-item" id="mobTabGuide">
+      <span class="mobile-bottom-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+      </span>
+      <span data-i18n="navMyNextStep">Guide</span>
     </a>
-    <a href="#/fees" class="mobile-bottom-item" id="mobTabFees">
-      <span class="mobile-bottom-icon">💰</span>
-      <span>Fees</span>
+    <a href="#/paths" class="mobile-bottom-item" id="mobTabPaths">
+      <span class="mobile-bottom-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5Z"/><path d="M6 6h10"/><path d="M6 10h10"/></svg>
+      </span>
+      <span data-i18n="navPaths">Paths</span>
     </a>
-    <a href="#/colleges" class="mobile-bottom-item" id="mobTabColleges">
-      <span class="mobile-bottom-icon">🏫</span>
-      <span>Colleges</span>
+    <a href="#/platforms" class="mobile-bottom-item" id="mobTabPlatforms">
+      <span class="mobile-bottom-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      </span>
+      <span data-i18n="navPlatforms">Portals</span>
     </a>
     <a href="#/auth" class="mobile-bottom-item" id="mobTabAccount">
-      <span class="mobile-bottom-icon">👤</span>
-      <span>Account</span>
+      <span class="mobile-bottom-icon">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </span>
+      <span data-i18n="navLogin">Account</span>
     </a>
   </nav>
 
@@ -213,6 +227,7 @@
   <script src="js/colleges.js"></script>
   <script src="js/dates.js"></script>
   <script src="js/faqs.js"></script>
+  <script src="js/engine.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

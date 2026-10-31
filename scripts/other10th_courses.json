@@ -1,0 +1,590 @@
+[
+  {
+    "id": "gttc-tool-die",
+    "name": "GTTC Diploma in Tool & Die Making (4 Years)",
+    "nameKn": "ಜಿಟಿಟಿಸಿ ಟೂಲ್ & ಡೈ ಮೇಕಿಂಗ್ ಡಿಪ್ಲೊಮಾ (೪ ವರ್ಷ)",
+    "level": "after_10th",
+    "category": "skill",
+    "pathGroup": "skill",
+    "pathGroupKn": "ಕೌಶಲ್ಯ ಮತ್ತು ಉದ್ಯೋಗ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Science",
+      "Mathematics"
+    ],
+    "requiresMaths": true,
+    "requiresBiology": false,
+    "duration": "4 Years (including 1 Year Industry Internship)",
+    "durationKn": "೪ ವರ್ಷಗಳು (೧ ವರ್ಷ ಕೈಗಾರಿಕಾ ಇಂಟರ್ನ್‌ಶಿಪ್ ಸಹಿತ)",
+    "eligibility": "Pass in 10th (SSLC) with minimum 50% marks in Science and Mathematics.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ (SSLC) ವಿಜ್ಞಾನ ಮತ್ತು ಗಣಿತದಲ್ಲಿ ಕನಿಷ್ಠ ೫೦% ಅಂಕಗಳೊಂದಿಗೆ ಉತ್ತೀರ್ಣತೆ.",
+    "entranceExam": "GTTC State Common Entrance Test / 10th Merit Admission",
+    "entranceExamKn": "ಜಿಟಿಟಿಸಿ ರಾಜ್ಯ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ / ೧೦ನೇ ಮೆರಿಟ್ ಪ್ರವೇಶ",
+    "entranceExams": "GTTC State Common Entrance Test / 10th Merit Admission",
+    "entranceExamsKn": "ಜಿಟಿಟಿಸಿ ರಾಜ್ಯ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ / ೧೦ನೇ ಮೆರಿಟ್ ಪ್ರವೇಶ",
+    "demandTag": "high-demand",
+    "demandReason": "GTTC boasts near 100% placement track record across Bengaluru and international tool manufacturing centres with guaranteed stipends.",
+    "demandReasonKn": "ಜಿಟಿಟಿಸಿ ಕೇಂದ್ರಗಳಲ್ಲಿ ತರಬೇತಿ ಪಡೆದವರಿಗೆ ಗ್ಯಾರಂಟಿ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ನೂರಕ್ಕೆ ನೂರು ಉದ್ಯೋಗಾವಕಾಶ.",
+    "overview": "Government Tool Room & Training Centre (GTTC) flagship program in precision plastic injection moulds, press tools, dies, CNC programming and CAD/CAM.",
+    "overviewKn": "ಸರ್ಕಾರಿ ಟೂಲ್ ರೂಂ ಮತ್ತು ತರಬೇತಿ ಕೇಂದ್ರದ (GTTC) ಪ್ರತಿಷ್ಠಿತ ಕೋರ್ಸ್; ಪ್ಲಾಸ್ಟಿಕ್ ಮೋಲ್ಡ್ಸ್, ಪ್ರೆಸ್ ಟೂಲ್ಸ್, ಡೈಸ್ ಮತ್ತು ಸಿಎನ್‌ಸಿ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ತರಬೇತಿ.",
+    "whatYouStudy": "Press Tool Design, Plastic Mould Design, Die Casting Dies, CNC Milling & Turning, Wire EDM, CMM Metrology, 1-year Industry Internship.",
+    "whatYouStudyKn": "ಪ್ರೆಸ್ ಟೂಲ್ ಡಿಸೈನ್, ಪ್ಲಾಸ್ಟಿಕ್ ಮೋಲ್ಡ್ ವಿನ್ಯಾಸ, ವೈರ್ ಇಡಿಎಂ (EDM), ಸಿಎನ್‌ಸಿ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಮತ್ತು ೧ ವರ್ಷದ ಇಂಟರ್ನ್‌ಶಿಪ್.",
+    "coreSubjects": "Tool Design, CNC Machining, Metallurgy, Metrology, Mould Making Practical",
+    "coreSubjectsKn": "ಟೂಲ್ ಡಿಸೈನ್, ಸಿಎನ್‌ಸಿ ಯಂತ್ರಗಳು, ಮೆಟಲರ್ಜಿ, ಮೋಲ್ಡ್ ಮೇಕಿಂಗ್",
+    "jobsAfter": [
+      "Tool & Die Designer, CNC Programmer in Toyota, Bosch, Volvo, Titan, HAL",
+      "Production Specialist in Denmark, Germany and Gulf manufacturing firms"
+    ],
+    "jobsAfterKn": [
+      "ಟೊಯೋಟಾ, ಬಾಷ್, ಟೈಟಾನ್ ಸಂಸ್ಥೆಗಳಲ್ಲಿ ಟೂಲ್ & ಡೈ ಡಿಸೈನರ್, ಸಿಎನ್‌ಸಿ ಪ್ರೋಗ್ರಾಮರ್",
+      "ಜರ್ಮನಿ, ಡೆನ್ಮಾರ್ಕ್ ಮತ್ತು ಗಲ್ಫ್ ದೇಶಗಳಲ್ಲಿ ಕೈಗಾರಿಕಾ ತಂತ್ರಜ್ಞ"
+    ],
+    "startingSalary": "₹3.5 - 6.5 LPA / ₹8.0 - 16.0 LPA (International placements)",
+    "startingSalaryKn": "ವಾರ್ಷಿಕ ₹೩.೫ - ೬.೫ ಲಕ್ಷ / ವಿದೇಶಗಳಲ್ಲಿ ₹೮.೦ - ೧೬.೦ ಲಕ್ಷ",
+    "higherStudies": "Lateral entry to 2nd year B.E. in Tool Engineering / Mechanical / Production via DCET.",
+    "higherStudiesKn": "ಡಿಸಿಇಟಿ ಮೂಲಕ ೨ನೇ ವರ್ಷದ ಬಿ.ಇ. ಟೂಲ್ ಇಂಜಿನಿಯರಿಂಗ್ ಅಥವಾ ಮೆಕ್ಯಾನಿಕಲ್‌ಗೆ ನೇರ ಪ್ರವೇಶ.",
+    "interestTags": [
+      "machines",
+      "maths"
+    ],
+    "image": "assets/images/polytechnic-workshop.jpg",
+    "imageCredit": "Photo by Science in HD on Unsplash",
+    "imageAlt": "GTTC precision tool and die press machinery workshop",
+    "smallFeeNote": {
+      "govtText": "₹15,000 - ₹25,000/yr",
+      "govtTextKn": "₹೧೫,೦೦೦ - ₹೨೫,೦೦೦/ವರ್ಷ",
+      "privateText": "Govt Society Training",
+      "privateTextKn": "ಸರ್ಕಾರಿ ಸ್ವಾಯತ್ತ ಸಂಸ್ಥೆ",
+      "note": "Stipend of ₹8,000 - ₹12,000/mo provided during 4th year industrial internship.",
+      "noteKn": "೪ನೇ ವರ್ಷದ ಕೈಗಾರಿಕಾ ಇಂಟರ್ನ್‌ಶಿಪ್ ಅವಧಿಯಲ್ಲಿ ಮಾಸಿಕ ₹೮,೦೦೦ - ೧೨,೦೦೦ ಸ್ಟೈಫಂಡ್ ದೊರೆಯುತ್ತದೆ.",
+      "source": "Government Tool Room & Training Centre (GTTC)",
+      "sourceUrl": "https://gttc.karnataka.gov.in/"
+    },
+    "entrancePortal": {
+      "name": "GTTC Karnataka Official Portal",
+      "nameKn": "ಜಿಟಿಟಿಸಿ ಕರ್ನಾಟಕ ಅಧಿಕೃತ ಪೋರ್ಟಲ್",
+      "url": "https://gttc.karnataka.gov.in/",
+      "note": "Admission portal across 30+ GTTC training centres in Karnataka.",
+      "noteKn": "ಕರ್ನಾಟಕದ ೩೦ಕ್ಕೂ ಹೆಚ್ಚು ಜಿಟಿಟಿಸಿ ಕೇಂದ್ರಗಳ ಅಧಿಕೃತ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass with 50%+ in Maths and Science.",
+        "descKn": "ಗಣಿತ-ವಿಜ್ಞಾನದಲ್ಲಿ ೫೦% ಅಂಕಗಳೊಂದಿಗೆ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "GTTC Entrance / Merit Admission",
+        "titleKn": "ಜಿಟಿಟಿಸಿ ಪ್ರವೇಶ",
+        "desc": "Apply online on GTTC portal for nearest center.",
+        "descKn": "ಜಿಟಿಟಿಸಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಹತ್ತಿರದ ಕೇಂದ್ರಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ."
+      },
+      {
+        "step": 3,
+        "title": "Years 1 to 3: Intensive Training",
+        "titleKn": "೧ ರಿಂದ ೩ನೇ ವರ್ಷ: ತೀವ್ರ ತರಬೇತಿ",
+        "desc": "Rigorous shop floor precision machining, CAD design and CNC programming.",
+        "descKn": "ವರ್ಕ್‌ಶಾಪ್ ಯಂತ್ರಗಳು, ಸಿಎಡಿ ವಿನ್ಯಾಸ ಮತ್ತು ಸಿಎನ್‌ಸಿ ತರಬೇತಿ."
+      },
+      {
+        "step": 4,
+        "title": "Year 4: Paid Industry Internship",
+        "titleKn": "೪ನೇ ವರ್ಷ: ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಇಂಟರ್ನ್‌ಶಿಪ್",
+        "desc": "Full-time industrial internship in leading manufacturing companies with stipend.",
+        "descKn": "ಪ್ರಮುಖ ಕೈಗಾರಿಕೆಗಳಲ್ಲಿ ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್‌ನೊಂದಿಗೆ ಪ್ರಾಯೋಗಿಕ ಕಾರ್ಯ."
+      },
+      {
+        "step": 5,
+        "title": "Global Tooling Career / BE Lateral",
+        "titleKn": "ಜಾಗತಿಕ ಟೂಲಿಂಗ್ ವೃತ್ತಿ / ಬಿಇ ಪ್ರವೇಶ",
+        "desc": "Senior Tool Maker, CAD/CAM Specialist or join 2nd year B.E.",
+        "descKn": "ಹಿರಿಯ ಟೂಲ್ ಮೇಕರ್, ಸಿಎಡಿ ತಜ್ಞ ಅಥವಾ ೨ನೇ ವರ್ಷದ ಬಿಇಗೆ ಪ್ರವೇಶ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Direct pathway to German and Danish precision manufacturing employment.",
+      "Eligible for lateral entry to B.E. Mechanical / Manufacturing."
+    ],
+    "alternativeRoutesKn": [
+      "ವಿದೇಶಿ ನಿಖರ ಉತ್ಪಾದನಾ ಕಂಪನಿಗಳಿಗೆ ನೇರ ಉದ್ಯೋಗಾವಕಾಶ.",
+      "ಡಿಸಿಇಟಿ ಮೂಲಕ ಬಿಇ ೨ನೇ ವರ್ಷಕ್ಕೆ ನೇರ ಪ್ರವೇಶ."
+    ]
+  },
+  {
+    "id": "paramedical-diploma-10th",
+    "name": "Paramedical Diplomas (DMLT, X-Ray, Health Inspector - 3 Yrs)",
+    "nameKn": "ಪ್ಯಾರಾಮೆಡಿಕಲ್ ಡಿಪ್ಲೊಮಾ (DMLT, ಎಕ್ಸ್‌ರೇ, ಹೆಲ್ತ್ ಇನ್ಸ್‌ಪೆಕ್ಟರ್)",
+    "level": "after_10th",
+    "category": "skill",
+    "pathGroup": "skill",
+    "pathGroupKn": "ಕೌಶಲ್ಯ ಮತ್ತು ಉದ್ಯೋಗ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Science"
+    ],
+    "requiresMaths": false,
+    "requiresBiology": false,
+    "duration": "3 Years for 10th Pass (2 Years for PU Science)",
+    "durationKn": "೩ ವರ್ಷಗಳು (೧೦ನೇ ನಂತರ) / ೨ ವರ್ಷಗಳು (ಪಿಯು ನಂತರ)",
+    "eligibility": "Pass in 10th (SSLC) with Science subjects.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ (SSLC) ವಿಜ್ಞಾನ ವಿಷಯಗಳೊಂದಿಗೆ ಉತ್ತೀರ್ಣತೆ.",
+    "entranceExam": "Direct Merit Admission via Paramedical Board Karnataka (PMBK)",
+    "entranceExamKn": "ಪ್ಯಾರಾಮೆಡಿಕಲ್ ಬೋರ್ಡ್ ಕರ್ನಾಟಕ (PMBK) ಮೂಲಕ ಮೆರಿಟ್ ಪ್ರವೇಶ",
+    "entranceExams": "Direct Merit Admission via Paramedical Board Karnataka (PMBK)",
+    "entranceExamsKn": "ಪ್ಯಾರಾಮೆಡಿಕಲ್ ಬೋರ್ಡ್ ಕರ್ನಾಟಕ (PMBK) ಮೂಲಕ ಮೆರಿಟ್ ಪ್ರವೇಶ",
+    "demandTag": "popular",
+    "demandReason": "Hospitals, diagnostic laboratories, and government PHCs across all 31 districts of Karnataka continuously recruit paramedical technicians.",
+    "demandReasonKn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ೩೧ ಜಿಲ್ಲೆಗಳ ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆಗಳು ಮತ್ತು ಖಾಸಗಿ ಲ್ಯಾಬ್‌ಗಳಲ್ಲಿ ಲ್ಯಾಬ್ ಟೆಕ್ನಿಷಿಯನ್, ಎಕ್ಸ್‌ರೇ ತಜ್ಞರಿಗೆ ನಿರಂತರ ಬೇಡಿಕೆ.",
+    "overview": "Diagnostic medical laboratory technology (DMLT), medical imaging/X-Ray (DMXT), health inspector certification, and operation theatre technology (DOT).",
+    "overviewKn": "ವೈದ್ಯಕೀಯ ರಕ್ತ ಪರೀಕ್ಷೆ (DMLT), ಎಕ್ಸ್‌ರೇ ಮತ್ತು ಸ್ಕ್ಯಾನಿಂಗ್ (DMXT), ಆರೋಗ್ಯ ಪರಿವೀಕ್ಷಕ (Health Inspector) ಮತ್ತು ಆಪರೇಷನ್ ಥಿಯೇಟರ್ ತಂತ್ರಜ್ಞಾನ.",
+    "whatYouStudy": "Clinical Biochemistry, Pathology, Microbiology, Hematology, Blood Banking, Radiation Safety, Community Hygiene & Epidemic Prevention.",
+    "whatYouStudyKn": "ಕ್ಲಿನಿಕಲ್ ಬಯೋಕೆಮಿಸ್ಟ್ರಿ, ಮೈಕ್ರೋಬಯಾಲಜಿ, ರಕ್ತ ಪರೀಕ್ಷೆ, ಕ್ಷ-ಕಿರಣ (X-Ray) ಸುರಕ್ಷತೆ ಮತ್ತು ಸಾಂಕ್ರಾಮಿಕ ರೋಗ ನಿಯಂತ್ರಣ.",
+    "coreSubjects": "Pathology, Microbiology, Biochemistry, Diagnostic Techniques, Hospital Ethics",
+    "coreSubjectsKn": "ಪೆಥಾಲಜಿ, ಮೈಕ್ರೋಬಯಾಲಜಿ, ಬಯೋಕೆಮಿಸ್ಟ್ರಿ, ಡಯಾಗ್ನಾಸ್ಟಿಕ್ ತಂತ್ರಗಳು",
+    "jobsAfter": [
+      "Medical Laboratory Technician in Govt District Hospitals, Jayadeva, Victoria, Manipal, Anand Diagnostic",
+      "Health Inspector / Junior Health Assistant in BBMP, Health & Family Welfare Department, PHCs"
+    ],
+    "jobsAfterKn": [
+      "ಸರ್ಕಾರಿ ಜಿಲ್ಲಾ ಆಸ್ಪತ್ರೆಗಳು, ಜಯದೇವ, ವಿಕ್ಟೋರಿಯಾ ಮತ್ತು ಖಾಸಗಿ ಲ್ಯಾಬ್‌ಗಳಲ್ಲಿ ಮೆಡಿಕಲ್ ಲ್ಯಾಬ್ ಟೆಕ್ನಿಷಿಯನ್",
+      "ಬಿಬಿಎಂಪಿ ಮತ್ತು ಆರೋಗ್ಯ ಇಲಾಖೆಯಲ್ಲಿ ಹೆಲ್ತ್ ಇನ್ಸ್‌ಪೆಕ್ಟರ್ / ಕಿರಿಯ ಆರೋಗ್ಯ ಸಹಾಯಕ"
+    ],
+    "startingSalary": "₹2.4 - 4.5 LPA / Health Department Scale",
+    "startingSalaryKn": "ವಾರ್ಷಿಕ ₹೨.೪ - ೪.೫ ಲಕ್ಷ / ಆರೋಗ್ಯ ಇಲಾಖೆ ವೇತನ ಶ್ರೇಣಿ",
+    "higherStudies": "Lateral entry to 2nd year B.Sc Medical Laboratory Technology (B.Sc MLT) or B.Sc Imaging.",
+    "higherStudiesKn": "೨ನೇ ವರ್ಷದ ಬಿಎಸ್ಸಿ ಮೆಡಿಕಲ್ ಲ್ಯಾಬ್ ಟೆಕ್ನಾಲಜಿ (B.Sc MLT) ಪದವಿಗೆ ನೇರ ಪ್ರವೇಶ.",
+    "interestTags": [
+      "biology",
+      "helping-people"
+    ],
+    "image": "assets/images/nursing-healthcare.jpg",
+    "imageCredit": "Photo by Hush Naidoo Jade on Unsplash",
+    "imageAlt": "Healthcare medical laboratory microscope diagnostic tests",
+    "smallFeeNote": {
+      "govtText": "₹4,000 - ₹8,000/yr",
+      "govtTextKn": "₹೪,೦೦೦ - ₹೮,೦೦೦/ವರ್ಷ",
+      "privateText": "₹25,000 - ₹45,000/yr",
+      "privateTextKn": "₹೨೫,೦೦೦ - ₹೪೫,೦೦೦/ವರ್ಷ",
+      "note": "Centralized counselling under Karnataka Paramedical Board.",
+      "noteKn": "ಕರ್ನಾಟಕ ಪ್ಯಾರಾಮೆಡಿಕಲ್ ಮಂಡಳಿ ಕೌನ್ಸೆಲಿಂಗ್ ಮೂಲಕ ಪ್ರವೇಶ.",
+      "source": "Paramedical Board Karnataka (PMBK)",
+      "sourceUrl": "http://www.pmbkarnataka.org/"
+    },
+    "entrancePortal": {
+      "name": "Paramedical Board Karnataka (PMBK)",
+      "nameKn": "ಪ್ಯಾರಾಮೆಡಿಕಲ್ ಬೋರ್ಡ್ ಕರ್ನಾಟಕ",
+      "url": "http://www.pmbkarnataka.org/",
+      "note": "Centralized admission and examination board for all paramedical courses.",
+      "noteKn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ಪ್ಯಾರಾಮೆಡಿಕಲ್ ಕೋರ್ಸ್‌ಗಳ ಅಧಿಕೃತ ಮಂಡಳಿ."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass with Science.",
+        "descKn": "ವಿಜ್ಞಾನ ವಿಷಯಗಳೊಂದಿಗೆ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "PMBK Centralized Application",
+        "titleKn": "ಪಿಎಂಬಿಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಕೆ",
+        "desc": "Apply on Paramedical Board portal for district medical college quotas.",
+        "descKn": "ಪ್ಯಾರಾಮೆಡಿಕಲ್ ಬೋರ್ಡ್ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ."
+      },
+      {
+        "step": 3,
+        "title": "3-Year Paramedical Course",
+        "titleKn": "೩ ವರ್ಷಗಳ ಕೋರ್ಸ್",
+        "desc": "Theory, laboratory diagnostics, and clinical hospital rotations.",
+        "descKn": "ಆಸ್ಪತ್ರೆಗಳಲ್ಲಿ ಪ್ರಾಯೋಗಿಕ ತರಬೇತಿ ಮತ್ತು ಅಧ್ಯಯನ."
+      },
+      {
+        "step": 4,
+        "title": "Board Certification & Registration",
+        "titleKn": "ಮಂಡಳಿಯ ಪ್ರಮಾಣಪತ್ರ",
+        "desc": "Register as certified Paramedical Practitioner with Karnataka Board.",
+        "descKn": "ಕರ್ನಾಟಕ ಪ್ಯಾರಾಮೆಡಿಕಲ್ ಮಂಡಳಿಯಲ್ಲಿ ನೋಂದಾಯಿತರಾಗಿ."
+      },
+      {
+        "step": 5,
+        "title": "Hospital Diagnostic Career",
+        "titleKn": "ಆಸ್ಪತ್ರೆ / ಲ್ಯಾಬ್ ವೃತ್ತಿ",
+        "desc": "Laboratory Technologist, Health Inspector or start diagnostic collection center.",
+        "descKn": "ಲ್ಯಾಬ್ ಟೆಕ್ನಿಷಿಯನ್, ಹೆಲ್ತ್ ಇನ್ಸ್‌ಪೆಕ್ಟರ್ ಅಥವಾ ಸ್ವಂತ ಡಯಾಗ್ನಾಸ್ಟಿಕ್ ಕೇಂದ್ರ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Can open own diagnostic blood collection center or X-Ray clinic with radiologist tie-up.",
+      "Eligible for Junior Health Assistant (Male/Female) government recruitments."
+    ],
+    "alternativeRoutesKn": [
+      "ಸ್ವಂತ ರಕ್ತ ಪರೀಕ್ಷಾ ಸಂಗ್ರಹ ಕೇಂದ್ರ ಅಥವಾ ಡಯಾಗ್ನಾಸ್ಟಿಕ್ ಕ್ಲಿನಿಕ್ ಆರಂಭಿಸಬಹುದು.",
+      "ಸರ್ಕಾರಿ ಕಿರಿಯ ಆರೋಗ್ಯ ಸಹಾಯಕರ ನೇಮಕಾತಿ ಪರೀಕ್ಷೆಗಳಿಗೆ ನೇರ ಅರ್ಹತೆ."
+    ]
+  },
+  {
+    "id": "sainik-school-entry",
+    "name": "Sainik School & Military College Cadets (NDA Foundation)",
+    "nameKn": "ಸೈನಿಕ ಶಾಲೆ ಮತ್ತು ಮಿಲಿಟರಿ ಕಾಲೇಜು ಪ್ರವೇಶ (NDA ತಳಹದಿ)",
+    "level": "after_10th",
+    "category": "govt_defence",
+    "pathGroup": "govt_defence",
+    "pathGroupKn": "ಸರ್ಕಾರಿ ಮತ್ತು ರಕ್ಷಣಾ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Science",
+      "Mathematics"
+    ],
+    "requiresMaths": true,
+    "requiresBiology": false,
+    "duration": "2 Years (PU Science + Military Training)",
+    "durationKn": "೨ ವರ್ಷಗಳು (ಪಿಯು ವಿಜ್ಞಾನ + ಮಿಲಿಟರಿ ತರಬೇತಿ)",
+    "eligibility": "Class 10 pass with medical fitness standards prescribed by Armed Forces.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣತೆ ಮತ್ತು ರಕ್ಷಣಾ ಪಡೆಗಳ ದೈಹಿಕ ಫಿಟ್‌ನೆಸ್.",
+    "entranceExam": "All India Sainik School Entrance Examination (AISSEE / NTA) & Medical Board",
+    "entranceExamKn": "ಅಖಿಲ ಭಾರತ ಸೈನಿಕ ಶಾಲೆ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ (AISSEE) ಮತ್ತು ವೈದ್ಯಕೀಯ ಪರೀಕ್ಷೆ",
+    "entranceExams": "All India Sainik School Entrance Examination (AISSEE / NTA) & Medical Board",
+    "entranceExamsKn": "ಅಖಿಲ ಭಾರತ ಸೈನಿಕ ಶಾಲೆ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ (AISSEE) ಮತ್ತು ವೈದ್ಯಕೀಯ ಪರೀಕ್ಷೆ",
+    "demandTag": "high-demand",
+    "demandReason": "The premier disciplined pipeline for Karnataka boys and girls aiming to become commissioned officers in Indian Army, Navy and Air Force.",
+    "demandReasonKn": "ಭಾರತೀಯ ಸೇನೆ, ನೌಕಾಪಡೆ ಮತ್ತು ವಾಯುಪಡೆಯಲ್ಲಿ ಕಮಿಷನ್ಡ್ ಆಫೀಸರ್ ಆಗಲು ಕರ್ನಾಟಕದ ಬಾಲಕ-ಬಾಲಕಿಯರ ಹೆಮ್ಮೆಯ ಮಾರ್ಗ.",
+    "overview": "Rigorous residential 10+2 Science education coupled with military drill, physical obstacle training, leadership development and direct NDA mentoring.",
+    "overviewKn": "ಸೈನಿಕ ಶಾಲೆಗಳಲ್ಲಿ (ವಿಜಯಪುರ, ಕೊಡಗು) ಪಿಯು ವಿಜ್ಞಾನ ಶಿಕ್ಷಣದೊಂದಿಗೆ ಶಿಸ್ತು, ಕಮಾಂಡೋ ಡ್ರಿಲ್, ನಾಯಕತ್ವ ಮತ್ತು ಎನ್‌ಡಿಎ ತರಬೇತಿ.",
+    "whatYouStudy": "CBSE / State PU Science (Physics, Chemistry, Maths), Obstacle Courses, Military History, Cross-Country Running, Firing Training, SSB Interview Prep.",
+    "whatYouStudyKn": "ಪಿಯು ವಿಜ್ಞಾನ (ಗಣಿತ, ಭೌತಶಾಸ್ತ್ರ), ಕ್ರಾಸ್ ಕಂಟ್ರಿ ಓಟ, ಶೂಟಿಂಗ್ ತರಬೇತಿ, ರಕ್ಷಣಾ ಇತಿಹಾಸ ಮತ್ತು ಎಸ್‌ಎಸ್‌ಬಿ ಸಂದರ್ಶನ ತಯಾರಿ.",
+    "coreSubjects": "Physics, Mathematics, Chemistry, Physical Fitness, Officer Like Qualities (OLQ)",
+    "coreSubjectsKn": "ಭೌತಶಾಸ್ತ್ರ, ಗಣಿತ, ದೈಹಿಕ ಶಿಕ್ಷಣ, ನಾಯಕತ್ವ ಗುಣಗಳು",
+    "jobsAfter": [
+      "Lieutenant in Indian Army, Sub-Lieutenant in Indian Navy, Flying Officer in Indian Air Force",
+      "Short Service Commissioned Officer, NDA Cadet"
+    ],
+    "jobsAfterKn": [
+      "ಭಾರತೀಯ ಸೇನೆಯಲ್ಲಿ ಲೆಫ್ಟಿನೆಂಟ್, ನೌಕಾಪಡೆಯಲ್ಲಿ ಸಬ್-ಲೆಫ್ಟಿನೆಂಟ್, ವಾಯುಪಡೆಯಲ್ಲಿ ಫ್ಲೈಯಿಂಗ್ ಆಫೀಸರ್",
+      "ರಾಷ್ಟ್ರೀಯ ರಕ್ಷಣಾ ಅಕಾಡೆಮಿ (NDA) ಕೆಡೆಟ್"
+    ],
+    "startingSalary": "₹56,100/mo (Stipend during NDA/IMA training) + ₹1.0 - 1.8 LPA per month as Officer",
+    "startingSalaryKn": "ತರಬೇತಿ ಅವಧಿಯಲ್ಲಿ ₹೫೬,೧೦೦/ತಿಂಗಳಿಗೆ + ಕಮಿಷನ್ ಆದ ನಂತರ ₹೧.೦ - ೧.೮ ಲಕ್ಷ/ತಿಂಗಳು",
+    "higherStudies": "Degree from Jawaharlal Nehru University (JNU) via National Defence Academy (NDA Khadakwasla).",
+    "higherStudiesKn": "ರಾಷ್ಟ್ರೀಯ ರಕ್ಷಣಾ ಅಕಾಡೆಮಿ (NDA) ಮೂಲಕ ಜೆಎನ್‌ಯು (JNU) ಪದವಿ.",
+    "interestTags": [
+      "sports-defence",
+      "maths"
+    ],
+    "image": "assets/images/hero-students.jpg",
+    "imageCredit": "Photo by Alexis Brown on Unsplash",
+    "imageAlt": "Military cadet uniform training drill and leadership obstacle exercise",
+    "smallFeeNote": {
+      "govtText": "₹85,000 - ₹1,40,000/yr (heavily subsidized)",
+      "govtTextKn": "₹೮೫,೦೦೦ - ₹೧,೪೦,೦೦೦/ವರ್ಷ",
+      "privateText": "Residential Academy",
+      "privateTextKn": "ವಸತಿ ಶಾಲೆ",
+      "note": "Karnataka Govt provides substantial fee scholarship for domicile cadets based on parental income.",
+      "noteKn": "ಕರ್ನಾಟಕ ಸರ್ಕಾರವು ರಾಜ್ಯದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಆದಾಯ ಆಧಾರಿತ ಉದಾರ ಶುಲ್ಕ ವಿದ್ಯಾರ್ಥಿವೇತನ ನೀಡುತ್ತದೆ.",
+      "source": "Sainik School Society / Ministry of Defence",
+      "sourceUrl": "https://sainikschoolsociety.in/"
+    },
+    "entrancePortal": {
+      "name": "Sainik School Society & NTA",
+      "nameKn": "ಸೈನಿಕ ಸ್ಕೂಲ್ ಸೊಸೈಟಿ ಮತ್ತು ಎನ್‌ಟಿಎ",
+      "url": "https://exams.nta.ac.in/AISSEE/",
+      "note": "Official national admission testing portal.",
+      "noteKn": "ಅಖಿಲ ಭಾರತ ಸೈನಿಕ ಶಾಲೆ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass 10th with high physical fitness and medical standards.",
+        "descKn": "ಉತ್ತಮ ಅಂಕ ಮತ್ತು ದೈಹಿಕ ಅರ್ಹತೆಯೊಂದಿಗೆ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "AISSEE Class 11 Admission",
+        "titleKn": "ಪ್ರವೇಶ ಪರೀಕ್ಷೆ",
+        "desc": "Appear for national entrance test for Sainik School Bijapur / Kodagu.",
+        "descKn": "ವಿಜಯಪುರ ಅಥವಾ ಕೊಡಗು ಸೈನಿಕ ಶಾಲೆಗೆ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ ಬರೆಯಿರಿ."
+      },
+      {
+        "step": 3,
+        "title": "2 Years NDA Mentorship",
+        "titleKn": "೨ ವರ್ಷಗಳ ತರಬೇತಿ",
+        "desc": "PU Science with intensive SSB interview coaching and outdoor drill.",
+        "descKn": "ಪಿಯು ವಿಜ್ಞಾನ ಮತ್ತು ಸೇನಾ ಸಂದರ್ಶನದ ೨ ವರ್ಷಗಳ ವಸತಿ ತರಬೇತಿ."
+      },
+      {
+        "step": 4,
+        "title": "UPSC NDA Written Exam & SSB",
+        "titleKn": "ಯುಪಿಎಸ್‌ಸಿ ಎನ್‌ಡಿಎ ಪರೀಕ್ಷೆ",
+        "desc": "Clear national UPSC NDA examination and 5-day SSB interview board.",
+        "descKn": "ಯುಪಿಎಸ್‌ಸಿ ಎನ್‌ಡಿಎ ಪರೀಕ್ಷೆ ಮತ್ತು ೫ ದಿನಗಳ ಎಸ್‌ಎಸ್‌ಬಿ ಸಂದರ್ಶನ ಪಾಸು ಮಾಡಿ."
+      },
+      {
+        "step": 5,
+        "title": "National Defence Academy (NDA)",
+        "titleKn": "ರಾಷ್ಟ್ರೀಯ ರಕ್ಷಣಾ ಅಕಾಡೆಮಿ (NDA)",
+        "desc": "Join NDA Khadakwasla, Pune as Gentlemen/Lady Cadet to become Armed Forces Officer.",
+        "descKn": "ಪುಣೆಯ ಎನ್‌ಡಿಎ ಸೇರಿ ಭಾರತೀಯ ಸೇನೆಯಲ್ಲಿ ಉನ್ನತ ಅಧಿಕಾರಿಯಾಗಿ."
+      }
+    ],
+    "alternativeRoutes": [
+      "If not selected in NDA: eligible for technical entry schemes (TES) in Indian Army.",
+      "Eligible for KCET Engineering, Central Armed Police Forces (CAPF) and merchant navy."
+    ],
+    "alternativeRoutesKn": [
+      "ಎನ್‌ಡಿಎ ಸಿಗದಿದ್ದರೆ: ಸೇನಾ ತಾಂತ್ರಿಕ ಎಂಟ್ರಿ (TES) ಅಥವಾ ಕೆಸಿಇಟಿ ಇಂಜಿನಿಯರಿಂಗ್.",
+      "ಕೇಂದ್ರ ಸಶಸ್ತ್ರ ಮೀಸಲು ಪಡೆಗಳು (CAPF) ಮತ್ತು ಮರ್ಚೆಂಟ್ ನೇವಿ ಪ್ರವೇಶ."
+    ]
+  },
+  {
+    "id": "navodaya-kv-stream",
+    "name": "JNV & Kendriya Vidyalaya 10+2 Transition",
+    "nameKn": "ಜವಾಹರ್ ನವೋದಯ & ಕೇಂದ್ರೀಯ ವಿದ್ಯಾಲಯ ೧೦+೨ ಪ್ರವೇಶ",
+    "level": "after_10th",
+    "category": "study",
+    "pathGroup": "study",
+    "pathGroupKn": "ಅಧ್ಯಯನ ಮಾರ್ಗಗಳು",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Any 10th Pass"
+    ],
+    "requiresMaths": false,
+    "requiresBiology": false,
+    "duration": "2 Years (Class 11 & 12 CBSE)",
+    "durationKn": "೨ ವರ್ಷಗಳು (೧೧ & ೧೨ನೇ ಸಿಬಿಎಸ್‌ಇ)",
+    "eligibility": "Pass in 10th standard from rural schools (for JNV) or defence/central govt wards/merit (for KV).",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣತೆ (ಗ್ರಾಮೀಣ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ನವೋದಯದಲ್ಲಿ ಆದ್ಯತೆ).",
+    "entranceExam": "JNV Lateral Entry Selection Test (Class 11) / KV Merit Enrollment",
+    "entranceExamKn": "ಜೆಎನ್‌ವಿ ಲ್ಯಾಟರಲ್ ಎಂಟ್ರಿ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ / ಕೆವಿ ಮೆರಿಟ್ ಪ್ರವೇಶ",
+    "entranceExams": "JNV Lateral Entry Selection Test (Class 11) / KV Merit Enrollment",
+    "entranceExamsKn": "ಜೆಎನ್‌ವಿ ಲ್ಯಾಟರಲ್ ಎಂಟ್ರಿ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ / ಕೆವಿ ಮೆರಿಟ್ ಪ್ರವೇಶ",
+    "demandTag": "popular",
+    "demandReason": "100% free high-quality residential CBSE education for rural students in JNV, with unmatched track record in JEE and NEET.",
+    "demandReasonKn": "ಗ್ರಾಮೀಣ ಪ್ರತಿಭೆಗಳಿಗೆ ಸಂಪೂರ್ಣ ಉಚಿತ ವಸತಿ ಸಹಿತ ಅತ್ಯುನ್ನತ ಸಿಬಿಎಸ್‌ಇ ಶಿಕ್ಷಣ ಮತ್ತು ಜೆಇಇ/ನೀಟ್ ಉಚಿತ ತರಬೇತಿ.",
+    "overview": "Central government CBSE residential education in Jawahar Navodaya Vidyalayas (one in every Karnataka district) and Kendriya Vidyalayas.",
+    "overviewKn": "ಕರ್ನಾಟಕದ ಪ್ರತಿಯೊಂದು ಜಿಲ್ಲೆಯಲ್ಲಿರುವ ಜವಾಹರ್ ನವೋದಯ ವಿದ್ಯಾಲಯಗಳಲ್ಲಿ (JNV) ಉಚಿತ ಸಿಬಿಎಸ್‌ಇ ಶಿಕ್ಷಣ, ವಸತಿ ಮತ್ತು ಸ್ಪರ್ಧಾತ್ಮಕ ಪರೀಕ್ಷಾ ತಯಾರಿ.",
+    "whatYouStudy": "CBSE Class 11 & 12 Science (PCM/PCB) or Commerce, Advanced Labs, Smart Classroom Learning, Integrated JEE/NEET Foundation.",
+    "whatYouStudyKn": "ಸಿಬಿಎಸ್‌ಇ ೧೧ & ೧೨ನೇ ವಿಜ್ಞಾನ ಅಥವಾ ವಾಣಿಜ್ಯ, ಸ್ಮಾರ್ಟ್ ಕ್ಲಾಸ್‌ರೂಮ್ ಮತ್ತು ನೀಟ್/ಜೆಇಇ ತರಬೇತಿ.",
+    "coreSubjects": "CBSE Curriculum (Science / Commerce / Humanities), Sports, Co-curricular Activities",
+    "coreSubjectsKn": "ಸಿಬಿಎಸ್‌ಇ ಪಠ್ಯಕ್ರಮ, ಕ್ರೀಡೆ, ವ್ಯಕ್ತಿತ್ವ ವಿಕಸನ",
+    "jobsAfter": [
+      "Direct pathway to IITs, NITs, AIIMS, Central Universities via JEE/NEET/CUET",
+      "Eligible for all national competitive scholarships and civil services preparation"
+    ],
+    "jobsAfterKn": [
+      "ಐಐಟಿ, ಎನ್‌ಐಟಿ, ಏಮ್ಸ್ ಮತ್ತು ಕೇಂದ್ರ ವಿವಿಗಳಿಗೆ ಜೆಇಇ/ನೀಟ್ ಮೂಲಕ ಪ್ರವೇಶ",
+      "ರಾಷ್ಟ್ರೀಯ ಮಟ್ಟದ ಉನ್ನತ ಶಿಕ್ಷಣ ಸಂಸ್ಥೆಗಳಿಗೆ ನೇರ ಮುನ್ನಡೆ"
+    ],
+    "startingSalary": "Academic Foundation Stage",
+    "startingSalaryKn": "ಶೈಕ್ಷಣಿಕ ಅಡಿಪಾಯ ಹಂತ",
+    "higherStudies": "B.Tech (IIT/NIT), MBBS (AIIMS), B.Sc Research (IISc), Central University Honors via CUET.",
+    "higherStudiesKn": "ಐಐಟಿ/ಎನ್‌ಐಟಿಗಳಲ್ಲಿ ಬಿ.ಟೆಕ್, ಏಮ್ಸ್‌ನಲ್ಲಿ ಎಂಬಿಬಿಎಸ್, ಐಐಎಸ್ಸಿ ಸಂಶೋಧನೆ.",
+    "interestTags": [
+      "maths",
+      "biology",
+      "teaching"
+    ],
+    "image": "assets/images/hero-students.jpg",
+    "imageCredit": "Photo by Alexis Brown on Unsplash",
+    "imageAlt": "Students studying in residential school library with modern books",
+    "smallFeeNote": {
+      "govtText": "100% Free (JNV)",
+      "govtTextKn": "ಸಂಪೂರ್ಣ ಉಚಿತ (ನವೋದಯ)",
+      "privateText": "Nominal (KV ₹800/mo)",
+      "privateTextKn": "ಕಡಿಮೆ ಶುಲ್ಕ (ಕೆವಿ)",
+      "note": "Free boarding, lodging, uniforms and textbooks for all students in Navodaya Vidyalayas.",
+      "noteKn": "ನವೋದಯ ವಿದ್ಯಾಲಯಗಳಲ್ಲಿ ಊಟ, ವಸತಿ, ಯೂನಿಫಾರ್ಮ್ ಮತ್ತು ಪುಸ್ತಕಗಳು ಸಂಪೂರ್ಣ ಉಚಿತ.",
+      "source": "Navodaya Vidyalaya Samiti (NVS)",
+      "sourceUrl": "https://navodaya.gov.in/"
+    },
+    "entrancePortal": {
+      "name": "Navodaya Vidyalaya Samiti Portal",
+      "nameKn": "ನವೋದಯ ವಿದ್ಯಾಲಯ ಸಮಿತಿ ಪೋರ್ಟಲ್",
+      "url": "https://navodaya.gov.in/",
+      "note": "Class 11 lateral entry registration portal.",
+      "noteKn": "೧೧ನೇ ತರಗತಿ ಲ್ಯಾಟರಲ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass 10th from any rural or government school.",
+        "descKn": "ಉತ್ತಮ ಅಂಕಗಳೊಂದಿಗೆ ೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "JNV Class 11 Lateral Test",
+        "titleKn": "ನವೋದಯ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ",
+        "desc": "Appear for NVS lateral selection exam held in every district.",
+        "descKn": "ಜಿಲ್ಲಾವಾರು ನಡೆಯುವ ನವೋದಯ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ ಬರೆಯಿರಿ."
+      },
+      {
+        "step": 3,
+        "title": "2-Year Free Residential 10+2",
+        "titleKn": "೨ ವರ್ಷ ಉಚಿತ ವಸತಿ ಶಿಕ್ಷಣ",
+        "desc": "Enjoy 100% free food, stay, textbooks and digital learning.",
+        "descKn": "ಉಚಿತ ವಸತಿ, ಊಟ ಮತ್ತು ಅತ್ಯುತ್ತಮ ಸಿಬಿಎಸ್‌ಇ ಶಿಕ್ಷಣ."
+      },
+      {
+        "step": 4,
+        "title": "JEE / NEET / CUET Cracking",
+        "titleKn": "ಜೆಇಇ / ನೀಟ್ ಪರೀಕ್ಷೆಗಳು",
+        "desc": "Benefit from high-standard in-house coaching in JNV campuses.",
+        "descKn": "ಕ್ಯಾಂಪಸ್‌ನಲ್ಲಿಯೇ ಉಚಿತ ಜೆಇಇ/ನೀಟ್ ಸ್ಪರ್ಧಾತ್ಮಕ ಪರೀಕ್ಷಾ ತರಬೇತಿ."
+      },
+      {
+        "step": 5,
+        "title": "Premier Higher Education",
+        "titleKn": "ಉನ್ನತ ಶಿಕ್ಷಣ ಪ್ರವೇಶ",
+        "desc": "Join IITs, NIT Surathkal, AIIMS or Central Universities.",
+        "descKn": "ಐಐಟಿ, ಎನ್‌ಐಟಿ ಸುರತ್ಕಲ್, ಏಮ್ಸ್ ಅಥವಾ ಐಐಎಸ್ಸಿ ಸೇರಿ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Can choose Kendriya Vidyalaya (KV) in district headquarters if seats are available.",
+      "Eligible for Prime Minister's special scholarship programs."
+    ],
+    "alternativeRoutesKn": [
+      "ಜಿಲ್ಲಾ ಕೇಂದ್ರಗಳ ಕೇಂದ್ರೀಯ ವಿದ್ಯಾಲಯಗಳಲ್ಲಿಯೂ (KV) ಪ್ರವೇಶ ಪಡೆಯಬಹುದು.",
+      "ಪ್ರಧಾನಮಂತ್ರಿ ವಿಶೇಷ ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಸಂಪೂರ್ಣ ಅರ್ಹತೆ."
+    ]
+  },
+  {
+    "id": "apprenticeship-pmkvy",
+    "name": "National Apprenticeship (NAPS) & PMKVY Skill Certifications",
+    "nameKn": "ರಾಷ್ಟ್ರೀಯ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ (NAPS) & ಪಿಎಂಕೆವಿವೈ ಕೌಶಲ್ಯ ಕೋರ್ಸ್‌ಗಳು",
+    "level": "after_10th",
+    "category": "skill",
+    "pathGroup": "skill",
+    "pathGroupKn": "ಕೌಶಲ್ಯ ಮತ್ತು ಉದ್ಯೋಗ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Any 10th Pass"
+    ],
+    "requiresMaths": false,
+    "requiresBiology": false,
+    "duration": "6 Months to 1 Year (with Monthly Stipend)",
+    "durationKn": "೬ ತಿಂಗಳಿಂದ ೧ ವರ್ಷ (ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಸಹಿತ)",
+    "eligibility": "Pass in 10th standard (SSLC) with minimum 14 years age.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ (SSLC) ಉತ್ತೀರ್ಣತೆ ಮತ್ತು ಕನಿಷ್ಠ ೧೪ ವರ್ಷ ವಯಸ್ಸು.",
+    "entranceExam": "Direct Registration on Skill India Digital Portal & Apprenticeship Gateway",
+    "entranceExamKn": "ಸ್ಕಿಲ್ ಇಂಡಿಯಾ ಡಿಜಿಟಲ್ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೇರ ನೋಂದಣಿ",
+    "entranceExams": "Direct Registration on Skill India Digital Portal & Apprenticeship Gateway",
+    "entranceExamsKn": "ಸ್ಕಿಲ್ ಇಂಡಿಯಾ ಡಿಜಿಟಲ್ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೇರ ನೋಂದಣಿ",
+    "demandTag": "high-demand",
+    "demandReason": "Karnataka Yuva Nidhi and Central Government NAPS mandate monthly stipend (₹7,000 - ₹12,000) for on-the-job training in recognized industries.",
+    "demandReasonKn": "ಕಲಿಕೆಯ ಜೊತೆಗೆ ಮಾಸಿಕ ₹೭,೦೦೦ - ೧೨,೦೦೦ ಸರ್ಕಾರಿ ಸ್ಟೈಫಂಡ್ ನೀಡುವ ಆನ್-ದಿ-ಜಾಬ್ ತರಬೇತಿ ಯೋಜನೆ.",
+    "overview": "Direct on-the-job apprenticeship in industries under National Apprenticeship Promotion Scheme (NAPS) and NSDC certified short-term skill programs.",
+    "overviewKn": "ಕೈಗಾರಿಕೆಗಳಲ್ಲಿ ನೇರ ಪ್ರಾಯೋಗಿಕ ತರಬೇತಿ, ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ಕೌಶಲ್ಯ ಪ್ರಮಾಣಪತ್ರ ನೀಡುವ ಅಧಿಕೃತ ಕೇಂದ್ರ/ರಾಜ್ಯ ಯೋಜನೆ.",
+    "whatYouStudy": "On-the-job Shop Floor Skills, Industrial Safety, CNC Operations, Warehouse Logistics, Retail Operations, Solar Panel Installation, Quality Assurance.",
+    "whatYouStudyKn": "ಕೈಗಾರಿಕಾ ಪ್ರಾಯೋಗಿಕ ಕೆಲಸ, ಸುರಕ್ಷತಾ ನಿಯಮಗಳು, ಸಿಎನ್‌ಸಿ ಮಶಿನಿಂಗ್, ಲಾಜಿಸ್ಟಿಕ್ಸ್, ಸೋಲಾರ್ ಅಳವಡಿಕೆ ಮತ್ತು ಕ್ವಾಲಿಟಿ ಅಶ್ಯುರೆನ್ಸ್.",
+    "coreSubjects": "On-the-job Training, Workplace Safety, Basic Digital Literacy, Domain Specific Practical",
+    "coreSubjectsKn": "ಆನ್-ದಿ-ಜಾಬ್ ತರಬೇತಿ, ಸುರಕ್ಷತೆ, ಡಿಜಿಟಲ್ ಸಾಕ್ಷರತೆ, ಪ್ರಾಯೋಗಿಕ ಕೆಲಸ",
+    "jobsAfter": [
+      "Permanent Machine Operator, Quality Inspector, Certified Solar Technician in Toyota, Bosch, TVS",
+      "Logistics Associate, Warehouse Inventory Executive, E-Commerce Delivery Operations Lead"
+    ],
+    "jobsAfterKn": [
+      "ಟೊಯೋಟಾ, ಟಿವಿಎಸ್ ಮತ್ತು ಬಾಷ್‌ನಲ್ಲಿ ಕಾಯಂ ಮೆಷಿನ್ ಆಪರೇಟರ್, ಕ್ವಾಲಿಟಿ ಇನ್‌ಸ್ಪೆಕ್ಟರ್",
+      "ಲಾಜಿಸ್ಟಿಕ್ಸ್ ಅಸೋಸಿಯೇಟ್, ವೇರ್‌ಹೌಸ್ ಇನ್ವೆಂಟರಿ ನಿರ್ವಾಹಕ"
+    ],
+    "startingSalary": "₹7,000 - 12,000/mo (During Apprenticeship) / ₹2.2 - 3.8 LPA (Regular Job)",
+    "startingSalaryKn": "ತರಬೇತಿ ಅವಧಿಯಲ್ಲಿ ₹೭,೦೦೦ - ೧೨,೦೦೦/ತಿಂಗಳು / ಕಾಯಂ ನಂತರ ₹೨.೨ - ೩.೮ ಲಕ್ಷ",
+    "higherStudies": "National Apprenticeship Certificate (NAC) allows admission into technical certification and ITI diplomas.",
+    "higherStudiesKn": "ರಾಷ್ಟ್ರೀಯ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ಪ್ರಮಾಣಪತ್ರದೊಂದಿಗೆ ಮುಂದಿನ ಉನ್ನತ ಕೌಶಲ್ಯ ಶಿಕ್ಷಣಕ್ಕೆ ಮುಂದುವರಿಯಬಹುದು.",
+    "interestTags": [
+      "machines",
+      "business"
+    ],
+    "image": "assets/images/polytechnic-workshop.jpg",
+    "imageCredit": "Photo by Science in HD on Unsplash",
+    "imageAlt": "Industrial worker learning hands-on factory skills with safety helmet",
+    "smallFeeNote": {
+      "govtText": "100% Free + Paid Stipend",
+      "govtTextKn": "ಸಂಪೂರ್ಣ ಉಚಿತ + ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್",
+      "privateText": "No fees",
+      "privateTextKn": "ಯಾವುದೇ ಶುಲ್ಕವಿಲ್ಲ",
+      "note": "Government of India directly credits monthly stipend contribution into student's Aadhaar linked bank account.",
+      "noteKn": "ಕೇಂದ್ರ ಸರ್ಕಾರವು ವಿದ್ಯಾರ್ಥಿಯ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ನೇರವಾಗಿ ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಜಮೆ ಮಾಡುತ್ತದೆ.",
+      "source": "Ministry of Skill Development & Entrepreneurship",
+      "sourceUrl": "https://www.apprenticeshipindia.gov.in/"
+    },
+    "entrancePortal": {
+      "name": "Skill India Digital & Apprenticeship India Portal",
+      "nameKn": "ಸ್ಕಿಲ್ ಇಂಡಿಯಾ ಡಿಜಿಟಲ್ ಮತ್ತು ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ಪೋರ್ಟಲ್",
+      "url": "https://www.apprenticeshipindia.gov.in/",
+      "note": "Official national portal to find verified paid apprenticeships across Karnataka.",
+      "noteKn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ಕೈಗಾರಿಕೆಗಳಲ್ಲಿ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ಹುಡುಕುವ ಅಧಿಕೃತ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass 10th with minimum 14 years age.",
+        "descKn": "೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "Register on Apprenticeship India",
+        "titleKn": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ಪೋರ್ಟಲ್ ನೋಂದಣಿ",
+        "desc": "Complete e-KYC on apprenticeshipindia.gov.in with Aadhaar.",
+        "descKn": "ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಆಧಾರ್ ಇ-ಕೆವೈಸಿ ನೋಂದಣಿ ಪೂರ್ಣಗೊಳಿಸಿ."
+      },
+      {
+        "step": 3,
+        "title": "Apply to Karnataka Industries",
+        "titleKn": "ಕೈಗಾರಿಕೆಗಳಿಗೆ ಅರ್ಜಿ",
+        "desc": "Select opportunities in Bengaluru, Mysuru, Belagavi, Hubballi or coastal belt.",
+        "descKn": "ನಿಮ್ಮ ಜಿಲ್ಲೆಯ ಕೈಗಾರಿಕಾ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ಆಯ್ಕೆ ಮಾಡಿ."
+      },
+      {
+        "step": 4,
+        "title": "Earn While You Learn (1 Year)",
+        "titleKn": "ಕಲಿಯುತ್ತಾ ಸಂಪಾದನೆ",
+        "desc": "Receive hands-on technical skills with guaranteed monthly stipend.",
+        "descKn": "ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಪಡೆಯುತ್ತಾ ಪ್ರಾಯೋಗಿಕ ಕೌಶಲ್ಯ ಕಲಿಯಿರಿ."
+      },
+      {
+        "step": 5,
+        "title": "NAC Certificate & Employment",
+        "titleKn": "ಎನ್‌ಎಸಿ ಪ್ರಮಾಣಪತ್ರ & ಕಾಯಂ ಉದ್ಯೋಗ",
+        "desc": "Earn National Apprenticeship Certificate for permanent company placement.",
+        "descKn": "ರಾಷ್ಟ್ರೀಯ ಪ್ರಮಾಣಪತ್ರದೊಂದಿಗೆ ಕಂಪನಿಯಲ್ಲಿ ಕಾಯಂ ಉದ್ಯೋಗ ಪಡೆಯಿರಿ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Can transition to ITI trades or GTTC diploma programs.",
+      "Eligible for Karnataka Yuva Nidhi financial and skilling assistance."
+    ],
+    "alternativeRoutesKn": [
+      "ಐಟಿಐ ಅಥವಾ ಜಿಟಿಟಿಸಿ ತಾಂತ್ರಿಕ ಕೋರ್ಸ್‌ಗಳಿಗೆ ಮುಂದುವರಿಯಬಹುದು.",
+      "ಕರ್ನಾಟಕ ಯುವನಿಧಿ ಯೋಜನೆಯ ಸೌಲಭ್ಯಗಳಿಗೆ ಸಂಪೂರ್ಣ ಅರ್ಹತೆ."
+    ]
+  }
+]

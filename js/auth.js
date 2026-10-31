@@ -121,8 +121,11 @@
         phone: user.phoneNumber || '',
         email: user.email || '',
         authProvider: user.phoneNumber ? 'phone' : 'email',
-        level: '10th',
-        stream: 'science',
+        level: localStorage.getItem('nextstep_user_level') || 'after10',
+        stream: localStorage.getItem('nextstep_user_stream') || 'science',
+        combination: localStorage.getItem('nextstep_user_combination') || 'PCMB',
+        hasMaths: localStorage.getItem('nextstep_user_has_maths') !== 'false',
+        hasBiology: localStorage.getItem('nextstep_user_has_biology') !== 'false',
         district: 'Bengaluru Urban',
         taluk: 'Bengaluru North',
         pincode: '560001',
@@ -205,6 +208,9 @@
 
         if (answers.level) updates.level = answers.level;
         if (answers.stream) updates.stream = answers.stream;
+        if (answers.combination) updates.combination = answers.combination;
+        if (typeof answers.hasMaths === 'boolean') updates.hasMaths = answers.hasMaths;
+        if (typeof answers.hasBiology === 'boolean') updates.hasBiology = answers.hasBiology;
         if (Array.isArray(answers.interests) && answers.interests.length > 0) {
           updates.savedInterests = Array.from(new Set([...(userProfile?.savedInterests || []), ...answers.interests]));
         }

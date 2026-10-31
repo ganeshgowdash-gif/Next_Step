@@ -1,0 +1,286 @@
+[
+  {
+    "category": "admissions_exams",
+    "categoryTitle": "Admissions & Entrance Portals",
+    "categoryTitleKn": "ಪ್ರವೇಶ ಮತ್ತು ಪ್ರವೇಶ ಪರೀಕ್ಷಾ ಪೋರ್ಟಲ್‌ಗಳು",
+    "description": "Official portals for Karnataka and national entrance examinations, application forms, and seat counselling.",
+    "descriptionKn": "ಕರ್ನಾಟಕ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ಪ್ರವೇಶ ಪರೀಕ್ಷೆಗಳು, ಅರ್ಜಿ ಸಲ್ಲಿಕೆ ಮತ್ತು ಸೀಟು ಹಂಚಿಕೆಯ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ಗಳು.",
+    "platforms": [
+      {
+        "id": "kea-portal",
+        "name": "Karnataka Examinations Authority (KEA)",
+        "nameKn": "ಕರ್ನಾಟಕ ಪರೀಕ್ಷಾ ಪ್ರಾಧಿಕಾರ (KEA)",
+        "url": "https://cetonline.karnataka.gov.in/kea/",
+        "authority": "Government of Karnataka",
+        "badge": "State Admissions",
+        "purpose": "State entrance portal for KCET, DCET, PGCET, and counselling for Engineering, Medical, Agriculture, and Nursing seats.",
+        "purposeKn": "ಇಂಜಿನಿಯರಿಂಗ್, ಮೆಡಿಕಲ್, ಕೃಷಿ ವಿಜ್ಞಾನ ಮತ್ತು ನರ್ಸಿಂಗ್ ಸೀಟುಗಳ ಕೆಸಿಇಟಿ ಪರೀಕ್ಷೆ ಮತ್ತು ಕೌನ್ಸಿಲಿಂಗ್‌ನ ಅಧಿಕೃತ ತಾಣ."
+      },
+      {
+        "id": "dte-karnataka",
+        "name": "Department of Technical Education (DTE Karnataka)",
+        "nameKn": "ತಾಂತ್ರಿಕ ಶಿಕ್ಷಣ ನಿರ್ದೇಶನಾಲಯ (DTE)",
+        "url": "https://dte.karnataka.gov.in/",
+        "authority": "Higher Education Dept, Karnataka",
+        "badge": "Polytechnic Admissions",
+        "purpose": "Centralized admissions, curriculum, syllabus, and circulars for all government and aided polytechnics in Karnataka.",
+        "purposeKn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ಸರ್ಕಾರಿ ಮತ್ತು ಅನುದಾನಿತ ಪಾಲಿಟೆಕ್ನಿಕ್ ಕಾಲೇಜುಗಳ ಪ್ರವೇಶ ಮತ್ತು ಪಠ್ಯಕ್ರಮದ ಅಧಿಕೃತ ಪೋರ್ಟಲ್."
+      },
+      {
+        "id": "kseab-portal",
+        "name": "Karnataka School Examination and Assessment Board (KSEAB)",
+        "nameKn": "ಕರ್ನಾಟಕ ಶಾಲಾ ಪರೀಕ್ಷೆ ಮತ್ತು ಮೌಲ್ಯನಿರ್ಣಯ ಮಂಡಳಿ (KSEAB)",
+        "url": "https://kseab.karnataka.gov.in/",
+        "authority": "Govt of Karnataka",
+        "badge": "SSLC & PU Results",
+        "purpose": "Official portal for SSLC (10th) and 2nd PU board timetables, hall tickets, revaluation, and exam 1, 2, and 3 results.",
+        "purposeKn": "ಎಸ್ಸೆಸ್ಸೆಲ್ಸಿ ಮತ್ತು ದ್ವಿತೀಯ ಪಿಯು ಪರೀಕ್ಷಾ ವೇಳಾಪಟ್ಟಿ, ಹಾಲ್ ಟಿಕೆಟ್ ಮತ್ತು ಪರೀಕ್ಷೆ ೧, ೨, ೩ ಫಲಿತಾಂಶಗಳ ಅಧಿಕೃತ ಪೋರ್ಟಲ್."
+      },
+      {
+        "id": "dpue-portal",
+        "name": "Department of Pre-University Education (DPUE Karnataka)",
+        "nameKn": "ಪದವಿ ಪೂರ್ವ ಶಿಕ್ಷಣ ಇಲಾಖೆ (DPUE)",
+        "url": "https://pue.karnataka.gov.in/",
+        "authority": "Govt of Karnataka",
+        "badge": "PU Colleges & Syllabus",
+        "purpose": "Information on PU combinations (PCMB, PCMC, CEBA, HEPS), model question papers, and government college fee norms.",
+        "purposeKn": "ಪಿಯು ವಿಜ್ಞಾನ, ಕಾಮರ್ಸ್, ಆರ್ಟ್ಸ್ ಸಂಯೋಜನೆಗಳು, ಮಾದರಿ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳು ಮತ್ತು ಸರ್ಕಾರಿ ಕಾಲೇಜು ನಿಯಮಗಳ ತಾಣ."
+      },
+      {
+        "id": "nta-neet-jee",
+        "name": "National Testing Agency (NTA)",
+        "nameKn": "ನ್ಯಾಷನಲ್ ಟೆಸ್ಟಿಂಗ್ ಏಜೆನ್ಸಿ (NTA)",
+        "url": "https://neet.nta.nic.in/",
+        "authority": "Ministry of Education, Govt of India",
+        "badge": "National Entrance",
+        "purpose": "Conducts national entrance examinations including NEET-UG for MBBS/BDS/BAMS and JEE Main for NIT/IIT engineering admissions.",
+        "purposeKn": "ವೈದ್ಯಕೀಯ ಪ್ರವೇಶಕ್ಕೆ ನೀಟ್ (NEET) ಮತ್ತು ಎನ್‌ಐಟಿ ಇಂಜಿನಿಯರಿಂಗ್ ಪ್ರವೇಶಕ್ಕೆ ಜೆಇಇ (JEE) ನಡೆಸುವ ಅಧಿಕೃತ ಸಂಸ್ಥೆ."
+      },
+      {
+        "id": "comedk-portal",
+        "name": "COMEDK Consortium of Karnataka",
+        "nameKn": "ಕಾಮೆಡ್-ಕೆ (COMEDK) ಕರ್ನಾಟಕ",
+        "url": "https://www.comedk.org/",
+        "authority": "Karnataka Medical & Engineering Colleges",
+        "badge": "Private Quota",
+        "purpose": "Conducts the UGET entrance examination and single-window counselling for private engineering colleges across Karnataka.",
+        "purposeKn": "ಕರ್ನಾಟಕದ ಖಾಸಗಿ ಇಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜುಗಳ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ (UGET) ಮತ್ತು ಕೌನ್ಸಿಲಿಂಗ್ ಪೋರ್ಟಲ್."
+      }
+    ]
+  },
+  {
+    "category": "scholarships_funding",
+    "categoryTitle": "Scholarships & Financial Aid",
+    "categoryTitleKn": "ವಿದ್ಯಾರ್ಥಿವೇತನ ಮತ್ತು ಆರ್ಥಿಕ ನೆರವು",
+    "description": "Government scholarship portals to apply for tuition fee waivers, hostel food allowances, and merit incentives.",
+    "descriptionKn": "ಬೋಧನಾ ಶುಲ್ಕ ಮನ್ನಾ, ಹಾಸ್ಟೆಲ್ ಊಟದ ಭತ್ಯೆ ಮತ್ತು ಪ್ರತಿಭಾ ಪುರಸ್ಕಾರಗಳಿಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಅಧಿಕೃತ ಪೋರ್ಟಲ್‌ಗಳು.",
+    "platforms": [
+      {
+        "id": "ssp-portal",
+        "name": "State Scholarship Portal (SSP Karnataka)",
+        "nameKn": "ರಾಜ್ಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ (SSP ಕರ್ನಾಟಕ)",
+        "url": "https://ssp.postmatric.karnataka.gov.in/",
+        "authority": "Social Welfare & BCWD Depts",
+        "badge": "Post-Matric Scholarships",
+        "purpose": "The single application portal for Post-Matric scholarships for SC, ST, OBC (Cat-1, 2A, 2B, 3A, 3B), Minorities, and Brahmin Development Board.",
+        "purposeKn": "ಎಸ್‌ಸಿ, ಎಸ್‌ಟಿ, ಹಿಂದುಳಿದ ವರ್ಗಗಳು, ಅಲ್ಪಸಂಖ್ಯಾತರು ಮತ್ತು ಈಡಬ್ಲ್ಯೂಎಸ್ ವಿದ್ಯಾರ್ಥಿಗಳ ಮೆಟ್ರಿಕ್ ನಂತರದ ಸ್ಕಾಲರ್‌ಶಿಪ್‌ಗಳ ಏಕೈಕ ತಾಣ."
+      },
+      {
+        "id": "nsp-portal",
+        "name": "National Scholarship Portal (NSP India)",
+        "nameKn": "ರಾಷ್ಟ್ರೀಯ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪೋರ್ಟಲ್ (NSP ಭಾರತ)",
+        "url": "https://scholarships.gov.in/",
+        "authority": "Government of India",
+        "badge": "Central Schemes",
+        "purpose": "Central government scholarship portal for Central Sector Scheme, AICTE Pragati & Saksham, and Prime Minister's scholarship schemes.",
+        "purposeKn": "ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿದ್ಯಾರ್ಥಿವೇತನಗಳು, ಎಐಸಿಟಿಇ ಪ್ರಗತಿ ಯೋಜನೆ ಮತ್ತು ರಾಷ್ಟ್ರೀಯ ಪ್ರತಿಭಾ ಪುರಸ್ಕಾರಗಳ ಅಧಿಕೃತ ಪೋರ್ಟಲ್."
+      },
+      {
+        "id": "vidyasiri-portal",
+        "name": "Vidyasiri (Food & Accommodation - BCWD)",
+        "nameKn": "ವಿದ್ಯಾಸಿರಿ (ಊಟ ಮತ್ತು ವಸತಿ ಸಹಾಯ ಯೋಜನೆ)",
+        "url": "https://bcwd.karnataka.gov.in/",
+        "authority": "Backward Classes Welfare Department",
+        "badge": "Hostel Allowance",
+        "purpose": "Provides ₹1,500 monthly stipend for 10 months (₹15,000/year) to rural OBC students residing in rented rooms without government hostel accommodation.",
+        "purposeKn": "ಸರ್ಕಾರಿ ಹಾಸ್ಟೆಲ್ ಸಿಗದೆ ಬಾಡಿಗೆ ಕೋಣೆಗಳಲ್ಲಿ ಓದುತ್ತಿರುವ ಗ್ರಾಮೀಣ ಒಬಿಸಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮಾಸಿಕ ₹೧,೫೦೦ ಊಟ ಮತ್ತು ವಸತಿ ಭತ್ಯೆ."
+      },
+      {
+        "id": "raita-vidyanidhi-portal",
+        "name": "Chief Minister Raita Vidyanidhi",
+        "nameKn": "ಮುಖ್ಯಮಂತ್ರಿ ರೈತ ವಿದ್ಯಾನಿಧಿ ಯೋಜನೆ",
+        "url": "https://fruits.karnataka.gov.in/",
+        "authority": "Dept of Agriculture, Karnataka",
+        "badge": "Farmers' Children",
+        "purpose": "Direct annual financial support (₹2,500 to ₹11,000) credited to the bank accounts of all farmer children pursuing higher studies.",
+        "purposeKn": "ಉನ್ನತ ಶಿಕ್ಷಣ ಪಡೆಯುತ್ತಿರುವ ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ನೋಂದಾಯಿತ ರೈತರ ಮಕ್ಕಳಿಗೆ ವಾರ್ಷಿಕ ₹೨,೫೦೦ ರಿಂದ ₹೧೧,೦೦೦ ನೇರ ಬ್ಯಾಂಕ್ ಜಮೆ."
+      }
+    ]
+  },
+  {
+    "category": "skills_training",
+    "categoryTitle": "Skill Training & Apprenticeships",
+    "categoryTitleKn": "ಕೌಶಲ್ಯ ತರಬೇತಿ ಮತ್ತು ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್",
+    "description": "Government accredited skill certifications, technical workshops, and paid industry apprenticeships.",
+    "descriptionKn": "ಸರ್ಕಾರಿ ಮಾನ್ಯತೆಯ ಉಚಿತ ಕೌಶಲ್ಯ ತರಬೇತಿ, ಪ್ರಮಾಣಪತ್ರಗಳು ಮತ್ತು ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ತಾಣಗಳು.",
+    "platforms": [
+      {
+        "id": "skill-india-digital",
+        "name": "Skill India Digital Hub (SIDH)",
+        "nameKn": "ಸ್ಕಿಲ್ ಇಂಡಿಯಾ ಡಿಜಿಟಲ್ ಪೋರ್ಟಲ್",
+        "url": "https://www.skillindiadigital.gov.in/",
+        "authority": "Ministry of Skill Development & Entrepreneurship",
+        "badge": "Free National Certs",
+        "purpose": "Over 500+ free digital and vocational courses in AI, coding, electronics, green energy, healthcare, and retail with verified NSDC certificates.",
+        "purposeKn": "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ, ಕೋಡಿಂಗ್, ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಮತ್ತು ಆರೋಗ್ಯ ಕ್ಷೇತ್ರದಲ್ಲಿ ಉಚಿತ ರಾಷ್ಟ್ರೀಯ ಕೌಶಲ್ಯ ಕೋರ್ಸ್‌ಗಳು."
+      },
+      {
+        "id": "apprenticeship-portal",
+        "name": "National Apprenticeship Promotion Scheme (NAPS / NATS)",
+        "nameKn": "ರಾಷ್ಟ್ರೀಯ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ಪೋರ್ಟಲ್ (NAPS / NATS)",
+        "url": "https://www.apprenticeshipindia.gov.in/",
+        "authority": "Govt of India",
+        "badge": "Paid Training",
+        "purpose": "Official portal connecting 10th pass, ITI, Diploma, and Degree graduates with paid industry training and ₹8,000 - ₹15,000 monthly stipends.",
+        "purposeKn": "೧೦ನೇ ನಂತರ, ಐಟಿಐ ಮತ್ತು ಡಿಪ್ಲೊಮಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಕೈಗಾರಿಕೆಗಳಲ್ಲಿ ಮಾಸಿಕ ₹೮,೦೦೦ - ₹೧೫,೦೦೦ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ನೇರ ತರಬೇತಿ."
+      },
+      {
+        "id": "gttc-state",
+        "name": "Govt Tool Room & Training Centre (GTTC)",
+        "nameKn": "ಸರ್ಕಾರಿ ಉಪಕರಣಾಗಾರ ಮತ್ತು ತರಬೇತಿ ಕೇಂದ್ರ (GTTC)",
+        "url": "https://gttc.karnataka.gov.in/",
+        "authority": "Dept of Commerce & Industries, Karnataka",
+        "badge": "Precision Engineering",
+        "purpose": "High-tech vocational diplomas in Tool & Die Making, Precision CNC machining, Mechatronics, and Industrial Robotics.",
+        "purposeKn": "ಸಿಎನ್‌ಸಿ ಮಶೀನಿಂಗ್, ಟೂಲ್ & ಡೈ ಮೇಕಿಂಗ್ ಮತ್ತು ಇಂಡಸ್ಟ್ರಿಯಲ್ ರೋಬೋಟಿಕ್ಸ್‌ನಲ್ಲಿ ಉನ್ನತ ತಾಂತ್ರಿಕ ಡಿಪ್ಲೊಮಾ."
+      },
+      {
+        "id": "bharat-skills",
+        "name": "Bharat Skills (DGT Govt of India)",
+        "nameKn": "ಭಾರತ್ ಸ್ಕಿಲ್ಸ್ ಪೋರ್ಟಲ್",
+        "url": "https://bharatskills.gov.in/",
+        "authority": "Directorate General of Training",
+        "badge": "ITI Learning & Exams",
+        "purpose": "Free textbooks, instructional videos, question banks, and mock test papers for all ITI trades (Electrician, Fitter, Welder, COPA).",
+        "purposeKn": "ಎಲ್ಲಾ ಐಟಿಐ ಟ್ರೇಡ್‌ಗಳ ಪಠ್ಯಪುಸ್ತಕಗಳು, ಪ್ರಾಯೋಗಿಕ ವೀಡಿಯೊಗಳು ಮತ್ತು ಮಾದರಿ ಪರೀಕ್ಷಾ ಪತ್ರಿಕೆಗಳ ಉಚಿತ ಕಣಜ."
+      }
+    ]
+  },
+  {
+    "category": "online_learning",
+    "categoryTitle": "Free Online Learning & Academics",
+    "categoryTitleKn": "ಉಚಿತ ಆನ್‌ಲೈನ್ ಶಿಕ್ಷಣ ಮತ್ತು ವಿಶ್ವವಿದ್ಯಾಲಯ ಕೋರ್ಸ್‌ಗಳು",
+    "description": "High-quality academic courses from premier institutes (IITs, IIMs, IISc) with college credits and certificates.",
+    "descriptionKn": "ಐಐಟಿ, ಐಐಎಸ್ಸಿ ಮತ್ತು ಐಐಎಂ ಪ್ರಾಧ್ಯಾಪಕರಿಂದ ಉಚಿತ ಉನ್ನತ ಶಿಕ್ಷಣ ಮತ್ತು ಪರೀಕ್ಷಾ ಪ್ರಮಾಣಪತ್ರಗಳು.",
+    "platforms": [
+      {
+        "id": "swayam-portal",
+        "name": "SWAYAM (Govt of India)",
+        "nameKn": "ಸ್ವಯಂ (SWAYAM) ಪೋರ್ಟಲ್",
+        "url": "https://swayam.gov.in/",
+        "authority": "Ministry of Education & AICTE",
+        "badge": "University Credits",
+        "purpose": "Free online courses from Class 9 to Post-Graduation taught by top university professors. Exam marks count as transferrable college credits.",
+        "purposeKn": "೯ನೇ ತರಗತಿಯಿಂದ ಸ್ನಾತಕೋತ್ತರದವರೆಗೆ ದೇಶದ ಅಗ್ರ ಪ್ರಾಧ್ಯಾಪಕರಿಂದ ಉಚಿತ ಪಾಠಗಳು ಮತ್ತು ಕಾಲೇಜು ಕ್ರೆಡಿಟ್‌ಗಳು."
+      },
+      {
+        "id": "nptel-portal",
+        "name": "NPTEL (IITs & IISc)",
+        "nameKn": "ಎನ್‌ಪಿಟಿಇಎಲ್ (NPTEL - IITs & IISc)",
+        "url": "https://nptel.ac.in/",
+        "authority": "Seven IITs & IISc Bangalore",
+        "badge": "Engineering & Science",
+        "purpose": "Deep technical semester courses in Computer Science, AI, Mechanical, Civil, Electrical, and Sciences by premier Indian institutions.",
+        "purposeKn": "ಐಐಟಿಗಳು ಮತ್ತು ಐಐಎಸ್ಸಿ ಬೆಂಗಳೂರು ಸಂಸ್ಥೆಯಿಂದ ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್, ಇಂಜಿನಿಯರಿಂಗ್ ಮತ್ತು ವಿಜ್ಞಾನ ವಿಷಯಗಳ ಉಚಿತ ತರಬೇತಿ."
+      },
+      {
+        "id": "diksha-portal",
+        "name": "DIKSHA Karnataka",
+        "nameKn": "ದೀಕ್ಷಾ (DIKSHA) ಕರ್ನಾಟಕ",
+        "url": "https://diksha.gov.in/",
+        "authority": "Karnataka DSEL & NCERT",
+        "badge": "School Syllabus",
+        "purpose": "Interactive digital textbooks, lesson summaries, and practice quizzes mapped directly to Karnataka State Board and NCERT syllabus.",
+        "purposeKn": "ಕರ್ನಾಟಕ ರಾಜ್ಯ ಪಠ್ಯಕ್ರಮ ಮತ್ತು ಎನ್‌ಸಿಇಆರ್‌ಟಿಗೆ ಪೂರಕವಾದ ಡಿಜಿಟಲ್ ಪಠ್ಯಪುಸ್ತಕಗಳು ಮತ್ತು ಪಾಠ ವೀಡಿಯೊಗಳು."
+      }
+    ]
+  },
+  {
+    "category": "jobs_careers",
+    "categoryTitle": "Jobs, Employment & Public Services",
+    "categoryTitleKn": "ಉದ್ಯೋಗ, ವೃತ್ತಿ ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ಸರ್ಕಾರಿ ಸೇವೆಗಳು",
+    "description": "Official state and national employment exchanges, competitive examinations, and youth financial support.",
+    "descriptionKn": "ಸರ್ಕಾರಿ ಉದ್ಯೋಗ ವಿನಿಮಯ ಕೇಂದ್ರಗಳು, ಸ್ಪರ್ಧಾತ್ಮಕ ಪರೀಕ್ಷೆಗಳು ಮತ್ತು ಯುವ ನಿಧಿ ನೆರವು.",
+    "platforms": [
+      {
+        "id": "ncs-portal",
+        "name": "National Career Service (NCS Portal)",
+        "nameKn": "ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಸೇವೆ (NCS ಪೋರ್ಟಲ್)",
+        "url": "https://www.ncs.gov.in/",
+        "authority": "Ministry of Labour & Employment",
+        "badge": "Verified Job Listings",
+        "purpose": "Official portal for verified private and public job postings, job fairs, skill development camps, and career counselling across India.",
+        "purposeKn": "ವಿಶ್ವಾಸಾರ್ಹ ಖಾಸಗಿ ಮತ್ತು ಸರ್ಕಾರಿ ಉದ್ಯೋಗಾವಕಾಶಗಳು, ಉದ್ಯೋಗ ಮೇಳಗಳು ಮತ್ತು ವೃತ್ತಿ ಮಾರ್ಗದರ್ಶನದ ಅಧಿಕೃತ ವೇದಿಕೆ."
+      },
+      {
+        "id": "yuva-nidhi-portal",
+        "name": "Karnataka Yuva Nidhi Scheme",
+        "nameKn": "ಕರ್ನಾಟಕ ಯುವ ನಿಧಿ ಯೋಜನೆ",
+        "url": "https://sevasindhuservices.karnataka.gov.in/",
+        "authority": "Govt of Karnataka",
+        "badge": "Monthly Youth Support",
+        "purpose": "Provides monthly financial assistance of ₹3,000 for degree holders and ₹1,500 for diploma holders who completed studies in Karnataka during unemployment.",
+        "purposeKn": "ಕರ್ನಾಟಕದಲ್ಲಿ ಪದವಿ (ತಿಂಗಳಿಗೆ ₹೩,೦೦೦) ಮತ್ತು ಡಿಪ್ಲೊಮಾ (ತಿಂಗಳಿಗೆ ₹೧,೫೦೦) ಮುಗಿಸಿ ಉದ್ಯೋಗ ಹುಡುಕುತ್ತಿರುವ ಯುವಕರಿಗೆ ಮಾಸಿಕ ಸಹಾಯಧನ."
+      },
+      {
+        "id": "kpsc-portal",
+        "name": "Karnataka Public Service Commission (KPSC)",
+        "nameKn": "ಕರ್ನಾಟಕ ಲೋಕಸೇವಾ ಆಯೋಗ (KPSC)",
+        "url": "https://kpsc.kar.nic.in/",
+        "authority": "Constitutional Body, Karnataka",
+        "badge": "State Govt Jobs",
+        "purpose": "Conducts competitive examinations for state civil administration (KAS, Tahsildar), FDA, SDA, engineers, and municipal officers.",
+        "purposeKn": "ಕೆಎಎಸ್, ತಹಶೀಲ್ದಾರ್, ಎಫ್‌ಡಿಎ, ಎಸ್‌ಡಿಎ ಮತ್ತು ಇಂಜಿನಿಯರಿಂಗ್ ಸರ್ಕಾರಿ ಹುದ್ದೆಗಳ ನೇಮಕಾತಿ ಪೋರ್ಟಲ್."
+      },
+      {
+        "id": "upsc-portal",
+        "name": "Union Public Service Commission (UPSC)",
+        "nameKn": "ಕೇಂದ್ರ ಲೋಕಸೇವಾ ಆಯೋಗ (UPSC)",
+        "url": "https://upsc.gov.in/",
+        "authority": "Constitutional Body, India",
+        "badge": "National Services",
+        "purpose": "Conducts examinations for the National Defence Academy (NDA), Civil Services (IAS/IPS/IFS), Combined Defence Services (CDS), and Engineering Services.",
+        "purposeKn": "ಭಾರತೀಯ ರಕ್ಷಣಾ ಪಡೆಗಳ ಎನ್‌ಡಿಎ (NDA), ಐಎಎಸ್, ಐಪಿಎಸ್ ಮತ್ತು ಸಿಡಿಎಸ್ ಅಧಿಕಾರಿ ಪರೀಕ್ಷೆಗಳ ಅಧಿಕೃತ ಸಂಸ್ಥೆ."
+      }
+    ]
+  },
+  {
+    "category": "digital_identity",
+    "categoryTitle": "Digital Certificates & Verification",
+    "categoryTitleKn": "ಡಿಜಿಟಲ್ ಪ್ರಮಾಣಪತ್ರಗಳು ಮತ್ತು ಭದ್ರತೆ",
+    "description": "Secure government vaults to store, access, and share verified marksheets, caste certificates, and ration cards.",
+    "descriptionKn": "ಅಂಕಪಟ್ಟಿಗಳು, ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡಲು ಅಧಿಕೃತ ಡಿಜಿಟಲ್ ವಾಲ್ಟ್.",
+    "platforms": [
+      {
+        "id": "digilocker-portal",
+        "name": "DigiLocker India",
+        "nameKn": "ಡಿಜಿಲಾಕರ್ (DigiLocker ಭಾರತ)",
+        "url": "https://www.digilocker.gov.in/",
+        "authority": "Ministry of Electronics & IT",
+        "badge": "Legally Valid Vault",
+        "purpose": "Issue and store legally valid digital copies of SSLC marksheets, PU marksheets, Aadhaar, driving licence, and caste/income certificates.",
+        "purposeKn": "ಎಸ್ಸೆಸ್ಸೆಲ್ಸಿ, ಪಿಯುಸಿ ಅಂಕಪಟ್ಟಿಗಳು ಮತ್ತು ಜಾತಿ ಪ್ರಮಾಣಪತ್ರಗಳ ಕಾನೂನುಬದ್ಧ ಡಿಜಿಟಲ್ ಮೂಲ ಪ್ರತಿಗಳನ್ನು ಭದ್ರವಾಗಿಡುವ ಅಧಿಕೃತ ತಾಣ."
+      },
+      {
+        "id": "nad-portal",
+        "name": "National Academic Depository (NAD)",
+        "nameKn": "ರಾಷ್ಟ್ರೀಯ ಶೈಕ್ಷಣಿಕ ದಾಖಲಾತಿ (NAD)",
+        "url": "https://nad.gov.in/",
+        "authority": "Govt of India & UGC",
+        "badge": "Academic Verification",
+        "purpose": "Online storehouse of all academic awards, degree certificates, and diplomas issued by Karnataka and Indian universities.",
+        "purposeKn": "ಕರ್ನಾಟಕ ಮತ್ತು ಭಾರತದ ಎಲ್ಲಾ ವಿಶ್ವವಿದ್ಯಾಲಯಗಳ ಪದವಿ ಪ್ರಮಾಣಪತ್ರಗಳ ಅಧಿಕೃತ ಪರಿಶೀಲನಾ ಪೋರ್ಟಲ್."
+      }
+    ]
+  }
+]

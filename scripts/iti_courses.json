@@ -1,0 +1,1527 @@
+[
+  {
+    "id": "iti-electrician",
+    "name": "ITI Electrician Trade",
+    "nameKn": "ಐಟಿಐ ಎಲೆಕ್ಟ್ರಿಷಿಯನ್ ಟ್ರೇಡ್",
+    "level": "after_10th",
+    "category": "skill",
+    "pathGroup": "skill",
+    "pathGroupKn": "ಕೌಶಲ್ಯ ಮತ್ತು ಉದ್ಯೋಗ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Any 10th Pass"
+    ],
+    "requiresMaths": false,
+    "requiresBiology": false,
+    "duration": "2 Years (4 Semesters)",
+    "durationKn": "೨ ವರ್ಷಗಳು (೪ ಸೆಮಿಸ್ಟರ್‌ಗಳು)",
+    "eligibility": "Pass in 10th (SSLC) with Science and Mathematics.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ (SSLC) ವಿಜ್ಞಾನ ಮತ್ತು ಗಣಿತದೊಂದಿಗೆ ಉತ್ತೀರ್ಣತೆ.",
+    "entranceExam": "Direct 10th Merit Admission via Kaushalya Karnataka / DITE",
+    "entranceExamKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "entranceExams": "Direct 10th Merit Admission via Kaushalya Karnataka / DITE",
+    "entranceExamsKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "demandTag": "popular",
+    "demandReason": "The highest-employed ITI trade in Karnataka. KPTCL, BESCOM, Metro, and private construction hire electricians on priority.",
+    "demandReasonKn": "ಕರ್ನಾಟಕದ ಅತ್ಯಂತ ಜನಪ್ರಿಯ ಐಟಿಐ ಟ್ರೇಡ್; ಬೆಸ್ಕಾಂ, ಕೆಪಿಟಿಸಿಎಲ್ ಮತ್ತು ನಮ್ಮ ಮೆಟ್ರೋದಲ್ಲಿ ನಿರಂತರ ನೇಮಕಾತಿ.",
+    "overview": "Practical wiring, DC/AC machines, transformer maintenance, domestic/industrial electrical installations, circuit breakers, and electrical safety standards.",
+    "overviewKn": "ಮನೆ ಮತ್ತು ಕೈಗಾರಿಕಾ ವಿದ್ಯುತ್ ವೈರಿಂಗ್, ಮೋಟಾರ್ ರಿವೈಂಡಿಂಗ್, ಟ್ರಾನ್ಸ್‌ಫಾರ್ಮರ್ ನಿರ್ವಹಣೆ, ಸೌರ ಶಕ್ತಿ ಮತ್ತು ಸುರಕ್ಷತಾ ನಿಯಮಗಳ ತರಬೇತಿ.",
+    "whatYouStudy": "Trade Practical Wiring, Armature Rewinding, Electrical Measuring Instruments, AC Motors & Alternators, Power Generation, Transmission & Earthing.",
+    "whatYouStudyKn": "ವೈರಿಂಗ್ ಪ್ರಾಕ್ಟಿಕಲ್ಸ್, ಮೋಟಾರ್ ರಿವೈಂಡಿಂಗ್, ಎಲೆಕ್ಟ್ರಿಕಲ್ ಮೀಟರ್‌ಗಳು, ಆಲ್ಟರ್ನೇಟರ್ ಮತ್ತು ಅರ್ಥಿಂಗ್ ವಿಧಾನಗಳು.",
+    "coreSubjects": "Trade Theory, Trade Practical, Workshop Calculation & Science, Engineering Drawing, Employability Skills",
+    "coreSubjectsKn": "ಟ್ರೇಡ್ ಥಿಯರಿ, ಪ್ರಾಯೋಗಿಕ ವೈರಿಂಗ್, ವರ್ಕ್‌ಶಾಪ್ ಗಣಿತ, ಇಂಜಿನಿಯರಿಂಗ್ ಡ್ರಾಯಿಂಗ್",
+    "jobsAfter": [
+      "Lineman / Junior Station Operator (JSO) in BESCOM, MESCOM, HESCOM, GESCOM, KPTCL",
+      "Technician in Indian Railways (RRB ALP/Technician), BMRCL Metro, Licensed Independent Electrician"
+    ],
+    "jobsAfterKn": [
+      "ಬೆಸ್ಕಾಂ, ಮೆಸ್ಕಾಂ ಮತ್ತು ಕೆಪಿಟಿಸಿಎಲ್‌ನಲ್ಲಿ ಲೈನ್‌ಮನ್ / ಕಿರಿಯ ಸ್ಟೇಷನ್ ಆಪರೇಟರ್",
+      "ಭಾರತೀಯ ರೈಲ್ವೆ ಮತ್ತು ನಮ್ಮ ಮೆಟ್ರೋದಲ್ಲಿ ಟೆಕ್ನಿಷಿಯನ್, ಲೈಸೆನ್ಸ್‌ಡ್ ಗುತ್ತಿಗೆದಾರ"
+    ],
+    "startingSalary": "₹2.2 - 4.2 LPA / Govt Lineman Pay Scale",
+    "startingSalaryKn": "ವಾರ್ಷಿಕ ₹೨.೨ - ೪.೨ ಲಕ್ಷ / ಸರ್ಕಾರಿ ಲೈನ್‌ಮನ್ ವೇತನ ಶ್ರೇಣಿ",
+    "higherStudies": "Direct lateral entry to 2nd year Polytechnic Diploma in Electrical & Electronics Engineering (EEE).",
+    "higherStudiesKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷದ ಎಲೆಕ್ಟ್ರಿಕಲ್ ಇಂಜಿನಿಯರಿಂಗ್ (EEE) ಡಿಪ್ಲೊಮಾಗೆ ನೇರ ಪ್ರವೇಶ.",
+    "interestTags": [
+      "machines",
+      "maths"
+    ],
+    "image": "assets/images/polytechnic-workshop.jpg",
+    "imageCredit": "Photo by Science in HD on Unsplash",
+    "imageAlt": "Electrician wiring circuit breakers and electrical distribution panel",
+    "smallFeeNote": {
+      "govtText": "₹1,200 - ₹2,500/total",
+      "govtTextKn": "₹೧,೨೦೦ - ₹೨,೫೦೦/ಒಟ್ಟು",
+      "privateText": "₹18,000 - ₹35,000/yr",
+      "privateTextKn": "₹೧೮,೦೦೦ - ₹೩೫,೦೦೦/ವರ್ಷ",
+      "note": "Govt ITIs provide free tool kit, uniform allowance, and free bus pass in Karnataka.",
+      "noteKn": "ಸರ್ಕಾರಿ ಐಟಿಐಗಳಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಉಚಿತ ಬಸ್ ಪಾಸ್, ಯೂನಿಫಾರ್ಮ್ ಮತ್ತು ಟೂಲ್ ಕಿಟ್ ಭತ್ಯೆ ಇದೆ.",
+      "source": "Department of Industrial Training & Employment (DITE Karnataka)",
+      "sourceUrl": "https://kaushalya.karnataka.gov.in"
+    },
+    "entrancePortal": {
+      "name": "Kaushalya Karnataka (DITE Portal)",
+      "nameKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಪೋರ್ಟಲ್",
+      "url": "https://kaushalya.karnataka.gov.in/",
+      "note": "Centralized ITI admissions across Karnataka.",
+      "noteKn": "ಕರ್ನಾಟಕದ ಸರ್ಕಾರಿ ಮತ್ತು ಖಾಸಗಿ ಐಟಿಐಗಳ ಕೇಂದ್ರೀಕೃತ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass 10th standard from state or central board.",
+        "descKn": "೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "ITI Electrician Course",
+        "titleKn": "ಐಟಿಐ ಎಲೆಕ್ಟ್ರಿಷಿಯನ್ ಕೋರ್ಸ್",
+        "desc": "2 years structured practical workshop training under NCVT / DGT curriculum.",
+        "descKn": "ಎನ್‌ಸಿವಿಟಿ ಪಠ್ಯಕ್ರಮದಡಿ 2 ವರ್ಷಗಳ ಪ್ರಾಯೋಗಿಕ ವರ್ಕ್‌ಶಾಪ್ ತರಬೇತಿ."
+      },
+      {
+        "step": 3,
+        "title": "AITT & National Trade Certificate (NTC)",
+        "titleKn": "ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC)",
+        "desc": "Clear All India Trade Test (AITT) to earn recognized NTC qualification.",
+        "descKn": "ಎಐಟಿಟಿ ಪರೀಕ್ಷೆ ಪಾಸು ಮಾಡಿ ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC) ಪಡೆಯಿರಿ."
+      },
+      {
+        "step": 4,
+        "title": "National Apprenticeship (NAPS)",
+        "titleKn": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ತರಬೇತಿ (NAPS)",
+        "desc": "1-year industry apprenticeship with monthly stipend in BHEL, HAL, KSRTC, or Railways.",
+        "descKn": "ಬಿಎಚ್‌ಇಎಲ್, ಹೆಚ್‌ಎಎಲ್, ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಅಥವಾ ರೈಲ್ವೆಯಲ್ಲಿ ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್."
+      },
+      {
+        "step": 5,
+        "title": "Technician Career or Diploma Lateral Entry",
+        "titleKn": "ತಂತ್ರಜ್ಞ ವೃತ್ತಿ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಪ್ರವೇಶ",
+        "desc": "Join public/private sector as skilled Technician, or enter 2nd Year Polytechnic Diploma.",
+        "descKn": "ಸರ್ಕಾರಿ/ಖಾಸಗಿ ವಲಯದಲ್ಲಿ ನುರಿತ ತಂತ್ರಜ್ಞರಾಗಿ ಅಥವಾ ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷಕ್ಕೆ ನೇರ ಪ್ರವೇಶ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Can sit for Electrical Inspectorate 'Wireman Permit' for independent residential contracting.",
+      "Eligible for National Apprenticeship Certificate (NAC) with monthly stipend."
+    ],
+    "alternativeRoutesKn": [
+      "ವಿದ್ಯುತ್ ಇನ್ಸ್‌ಪೆಕ್ಟರೇಟ್ ವೈರ್‌ಮನ್ ಪರ್ಮಿಟ್ ಪಡೆದು ಸ್ವತಂತ್ರ ಗುತ್ತಿಗೆದಾರರಾಗಬಹುದು.",
+      "ರಾಷ್ಟ್ರೀಯ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ಪ್ರಮಾಣಪತ್ರದೊಂದಿಗೆ ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಉದ್ಯೋಗ."
+    ]
+  },
+  {
+    "id": "iti-fitter",
+    "name": "ITI Fitter Trade",
+    "nameKn": "ಐಟಿಐ ಫಿಟ್ಟರ್ ಟ್ರೇಡ್",
+    "level": "after_10th",
+    "category": "skill",
+    "pathGroup": "skill",
+    "pathGroupKn": "ಕೌಶಲ್ಯ ಮತ್ತು ಉದ್ಯೋಗ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Any 10th Pass"
+    ],
+    "requiresMaths": false,
+    "requiresBiology": false,
+    "duration": "2 Years (4 Semesters)",
+    "durationKn": "೨ ವರ್ಷಗಳು (೪ ಸೆಮಿಸ್ಟರ್‌ಗಳು)",
+    "eligibility": "Pass in 10th (SSLC) with Science and Mathematics.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ (SSLC) ವಿಜ್ಞಾನ ಮತ್ತು ಗಣಿತದೊಂದಿಗೆ ಉತ್ತೀರ್ಣತೆ.",
+    "entranceExam": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "entranceExams": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamsKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "demandTag": "popular",
+    "demandReason": "Top mechanical trade for heavy engineering, Indian Railways, HAL, BHEL and manufacturing workshops.",
+    "demandReasonKn": "ರೈಲ್ವೆ, ಹೆಚ್‌ಎಎಲ್, ಬಿಎಚ್‌ಇಎಲ್ ಮತ್ತು ಯಂತ್ರೋಪಕರಣ ಕೈಗಾರಿಕೆಗಳಲ್ಲಿ ಅತ್ಯಂತ ಬೇಡಿಕೆಯುಳ್ಳ ಮೆಕ್ಯಾನಿಕಲ್ ಟ್ರೇಡ್.",
+    "overview": "Precision bench fitting, metal filing, drilling, tapping, reaming, lathe operation, pipe fitting, and machine assembly.",
+    "overviewKn": "ಮೆಟಲ್ ಫಿಟ್ಟಿಂಗ್, ಡ್ರಿಲ್ಲಿಂಗ್, ಲ್ಯಾತ್ ಮಶಿನ್ ಕೆಲಸ, ಪೈಪ್ ಫಿಟ್ಟಿಂಗ್ ಮತ್ತು ಮೆಕ್ಯಾನಿಕಲ್ ಯಂತ್ರ ಜೋಡಣೆಯ ಸಮಗ್ರ ತರಬೇತಿ.",
+    "whatYouStudy": "Bench Work, Precision Measurement (Vernier/Micrometer), Drilling, Threading, Lathe Turning, Assembly, Hydraulics & Pneumatics basics.",
+    "whatYouStudyKn": "ಬೆಂಚ್ ಫಿಟ್ಟಿಂಗ್, ವರ್ನಿಯರ್ ಕ್ಯಾಲಿಪರ್ ಅಳತೆ, ಥ್ರೆಡ್ಡಿಂಗ್, ಲ್ಯಾತ್ ಟರ್ನಿಂಗ್ ಮತ್ತು ಯಂತ್ರ ಜೋಡಣೆ.",
+    "coreSubjects": "Fitter Theory, Workshop Practical, Engineering Drawing, Workshop Calculation",
+    "coreSubjectsKn": "ಫಿಟ್ಟರ್ ಥಿಯರಿ, ವರ್ಕ್‌ಶಾಪ್ ಪ್ರಾಕ್ಟಿಕಲ್, ಎಂಜಿನಿಯರಿಂಗ್ ಡ್ರಾಯಿಂಗ್, ಗಣಿತ",
+    "jobsAfter": [
+      "Technician in Indian Railways (Loco Workshop, Carriage & Wagon), HAL, BHEL, BEML",
+      "Machine Assembly Technician, Plant Maintenance Fitter, Ordnance Factory Worker"
+    ],
+    "jobsAfterKn": [
+      "ಭಾರತೀಯ ರೈಲ್ವೆ (ವರ್ಕ್‌ಶಾಪ್), ಹೆಚ್‌ಎಎಲ್, ಬಿಇಎಂಎಲ್ ಮತ್ತು ಬಿಎಚ್‌ಇಎಲ್‌ನಲ್ಲಿ ಟೆಕ್ನಿಷಿಯನ್",
+      "ಪ್ಲಾಂಟ್ ಮೆಂಟೆನೆನ್ಸ್ ಫಿಟ್ಟರ್, ಮೆಕ್ಯಾನಿಕಲ್ ಅಸೆಂಬ್ಲಿ ತಂತ್ರಜ್ಞ"
+    ],
+    "startingSalary": "₹2.2 - 4.2 LPA / Railway Technician Scale",
+    "startingSalaryKn": "ವಾರ್ಷಿಕ ₹೨.೨ - ೪.೨ ಲಕ್ಷ / ರೈಲ್ವೆ ಟೆಕ್ನಿಷಿಯನ್ ವೇತನ",
+    "higherStudies": "Lateral entry to 2nd year Polytechnic Diploma in Mechanical Engineering.",
+    "higherStudiesKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷದ ಮೆಕ್ಯಾನಿಕಲ್ ಇಂಜಿನಿಯರಿಂಗ್ ಡಿಪ್ಲೊಮಾಗೆ ನೇರ ಪ್ರವೇಶ.",
+    "interestTags": [
+      "machines",
+      "maths"
+    ],
+    "image": "assets/images/polytechnic-workshop.jpg",
+    "imageCredit": "Photo by Science in HD on Unsplash",
+    "imageAlt": "Metal bench filing, precision measurement and machinery fitting",
+    "smallFeeNote": {
+      "govtText": "₹1,200 - ₹2,500/total",
+      "govtTextKn": "₹೧,೨೦೦ - ₹೨,೫೦೦/ಒಟ್ಟು",
+      "privateText": "₹18,000 - ₹35,000/yr",
+      "privateTextKn": "₹೧೮,೦೦೦ - ₹೩೫,೦೦೦/ವರ್ಷ",
+      "note": "Govt ITI benefits include free training for eligible groups.",
+      "noteKn": "ಸರ್ಕಾರಿ ಐಟಿಐಗಳಲ್ಲಿ ಉಚಿತ ತರಬೇತಿ ಮತ್ತು ಸೌಲಭ್ಯಗಳು.",
+      "source": "Department of Industrial Training & Employment (DITE Karnataka)",
+      "sourceUrl": "https://kaushalya.karnataka.gov.in"
+    },
+    "entrancePortal": {
+      "name": "Kaushalya Karnataka Portal",
+      "nameKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಪೋರ್ಟಲ್",
+      "url": "https://kaushalya.karnataka.gov.in/",
+      "note": "Centralized ITI admissions.",
+      "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass 10th standard from state or central board.",
+        "descKn": "೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "ITI Fitter Course",
+        "titleKn": "ಐಟಿಐ ಫಿಟ್ಟರ್ ಕೋರ್ಸ್",
+        "desc": "2 years structured practical workshop training under NCVT / DGT curriculum.",
+        "descKn": "ಎನ್‌ಸಿವಿಟಿ ಪಠ್ಯಕ್ರಮದಡಿ 2 ವರ್ಷಗಳ ಪ್ರಾಯೋಗಿಕ ವರ್ಕ್‌ಶಾಪ್ ತರಬೇತಿ."
+      },
+      {
+        "step": 3,
+        "title": "AITT & National Trade Certificate (NTC)",
+        "titleKn": "ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC)",
+        "desc": "Clear All India Trade Test (AITT) to earn recognized NTC qualification.",
+        "descKn": "ಎಐಟಿಟಿ ಪರೀಕ್ಷೆ ಪಾಸು ಮಾಡಿ ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC) ಪಡೆಯಿರಿ."
+      },
+      {
+        "step": 4,
+        "title": "National Apprenticeship (NAPS)",
+        "titleKn": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ತರಬೇತಿ (NAPS)",
+        "desc": "1-year industry apprenticeship with monthly stipend in BHEL, HAL, KSRTC, or Railways.",
+        "descKn": "ಬಿಎಚ್‌ಇಎಲ್, ಹೆಚ್‌ಎಎಲ್, ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಅಥವಾ ರೈಲ್ವೆಯಲ್ಲಿ ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್."
+      },
+      {
+        "step": 5,
+        "title": "Technician Career or Diploma Lateral Entry",
+        "titleKn": "ತಂತ್ರಜ್ಞ ವೃತ್ತಿ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಪ್ರವೇಶ",
+        "desc": "Join public/private sector as skilled Technician, or enter 2nd Year Polytechnic Diploma.",
+        "descKn": "ಸರ್ಕಾರಿ/ಖಾಸಗಿ ವಲಯದಲ್ಲಿ ನುರಿತ ತಂತ್ರಜ್ಞರಾಗಿ ಅಥವಾ ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷಕ್ಕೆ ನೇರ ಪ್ರವೇಶ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Direct eligibility for Indian Railway ALP (Assistant Loco Pilot) recruitment.",
+      "Can transition to CNC Machine Operations or Tool & Die Making."
+    ],
+    "alternativeRoutesKn": [
+      "ಭಾರತೀಯ ರೈಲ್ವೆ ಅಸಿಸ್ಟೆಂಟ್ ಲೋಕೋ ಪೈಲಟ್ (ALP) ಹುದ್ದೆಗಳಿಗೆ ನೇರ ಅರ್ಹತೆ.",
+      "ಸಿಎನ್‌ಸಿ ಯಂತ್ರಗಳು ಅಥವಾ ಟೂಲ್ & ಡೈ ಮೇಕಿಂಗ್‌ಗೆ ಮುಂದುವರಿಯಬಹುದು."
+    ]
+  },
+  {
+    "id": "iti-welder",
+    "name": "ITI Welder Trade",
+    "nameKn": "ಐಟಿಐ ವೆಲ್ಡರ್ ಟ್ರೇಡ್",
+    "level": "after_10th",
+    "category": "skill",
+    "pathGroup": "skill",
+    "pathGroupKn": "ಕೌಶಲ್ಯ ಮತ್ತು ಉದ್ಯೋಗ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Any 10th Pass"
+    ],
+    "requiresMaths": false,
+    "requiresBiology": false,
+    "duration": "1 Year (2 Semesters)",
+    "durationKn": "೧ ವರ್ಷ (೨ ಸೆಮಿಸ್ಟರ್‌ಗಳು)",
+    "eligibility": "Pass in 10th (SSLC) or 8th standard in certain trades.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ (SSLC) ಉತ್ತೀರ್ಣತೆ.",
+    "entranceExam": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "entranceExams": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamsKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "demandTag": "high-demand",
+    "demandReason": "Shortest 1-year route to high-earning certified fabrication and pipeline welding roles in India and the Gulf region.",
+    "demandReasonKn": "ಕೇವಲ ೧ ವರ್ಷದಲ್ಲಿ ಉದ್ಯೋಗ ನೀಡುವ ಟ್ರೇಡ್; ಗಲ್ಫ್ ದೇಶಗಳು, ಪೈಪ್‌ಲೈನ್ ಮತ್ತು ಶಿಪ್‌ಯಾರ್ಡ್‌ಗಳಲ್ಲಿ ಅತಿ ಹೆಚ್ಚು ಆದಾಯ.",
+    "overview": "Shielded Metal Arc Welding (SMAW), Gas Metal Arc (MIG/MAG), Gas Tungsten Arc (TIG), plasma cutting, and pipeline pressure welding.",
+    "overviewKn": "ಆರ್ಕ್ ವೆಲ್ಡಿಂಗ್, ಮಿಗ್ (MIG) ವೆಲ್ಡಿಂಗ್, ಟಿಗ್ (TIG) ವೆಲ್ಡಿಂಗ್, ಗ್ಯಾಸ್ ಕಟಿಂಗ್ ಮತ್ತು ಪೈಪ್‌ಲೈನ್ ವೆಲ್ಡಿಂಗ್ ಪ್ರಾಯೋಗಿಕ ತರಬೇತಿ.",
+    "whatYouStudy": "Oxy-Acetylene Welding, Electric Arc Welding, TIG/MIG Welding of Steel & Aluminium, Plasma Cutting, Weld Inspection & Testing.",
+    "whatYouStudyKn": "ಆರ್ಕ್ ವೆಲ್ಡಿಂಗ್, ಸ್ಟೀಲ್ ಮತ್ತು ಅಲ್ಯೂಮಿನಿಯಂ ಟಿಗ್ ವೆಲ್ಡಿಂಗ್, ಪ್ಲಾಸ್ಮಾ ಕಟಿಂಗ್ ಮತ್ತು ವೆಲ್ಡಿಂಗ್ ಗುಣಮಟ್ಟ ಪರೀಕ್ಷೆ.",
+    "coreSubjects": "Welding Theory, Welding Practical, Workshop Calculation, Safety Regulations",
+    "coreSubjectsKn": "ವೆಲ್ಡಿಂಗ್ ಥಿಯರಿ, ಪ್ರಾಯೋಗಿಕ ವೆಲ್ಡಿಂಗ್, ಸುರಕ್ಷತಾ ನಿಯಮಗಳು",
+    "jobsAfter": [
+      "Certified Pressure Vessel Welder, TIG/MIG Welder in L&T, BEML, Indian Railways",
+      "High-paying Pipeline Welder in Gulf Oil & Gas (Saudi, UAE, Qatar, Kuwait)"
+    ],
+    "jobsAfterKn": [
+      "ಎಲ್‌ಅಂಡ್‌ಟಿ, ಬಿಇಎಂಎಲ್ ಮತ್ತು ರೈಲ್ವೆಯಲ್ಲಿ ಪ್ರಮಾಣೀಕೃತ ವೆಲ್ಡರ್",
+      "ಗಲ್ಫ್ ದೇಶಗಳ ತೈಲ ಮತ್ತು ಅನಿಲ ಪೈಪ್‌ಲೈನ್ ಯೋಜನೆಗಳಲ್ಲಿ ವೆಲ್ಡರ್ (ತಿಂಗಳಿಗೆ ₹೬೦,೦೦೦ - ೧,೨೦,೦೦೦)"
+    ],
+    "startingSalary": "₹2.2 - 4.0 LPA in India / ₹6.0 - 12.0 LPA in Middle East",
+    "startingSalaryKn": "ವಾರ್ಷಿಕ ₹೨.೨ - ೪.೦ ಲಕ್ಷ (ಭಾರತ) / ₹೬.೦ - ೧೨.೦ ಲಕ್ಷ (ಗಲ್ಫ್ ದೇಶಗಳು)",
+    "higherStudies": "Advanced CWB / AWS 6G Welder Certification or Diploma lateral entry.",
+    "higherStudiesKn": "ಅಂತಾರಾಷ್ಟ್ರೀಯ 6G ವೆಲ್ಡರ್ ಪ್ರಮಾಣಪತ್ರ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಪ್ರವೇಶ.",
+    "interestTags": [
+      "machines",
+      "drawing-design"
+    ],
+    "image": "assets/images/polytechnic-workshop.jpg",
+    "imageCredit": "Photo by Science in HD on Unsplash",
+    "imageAlt": "Industrial sparks from high temperature TIG precision arc welding",
+    "smallFeeNote": {
+      "govtText": "₹800 - ₹1,800/total",
+      "govtTextKn": "₹೮೦೦ - ₹೧,೮೦೦/ಒಟ್ಟು",
+      "privateText": "₹15,000 - ₹28,000/yr",
+      "privateTextKn": "₹೧೫,೦೦೦ - ₹೨೮,೦೦೦/ವರ್ಷ",
+      "note": "Govt ITIs provide free protective gear.",
+      "noteKn": "ಸರ್ಕಾರಿ ಐಟಿಐಗಳಲ್ಲಿ ಉಚಿತ ತರಬೇತಿ ಮತ್ತು ರಕ್ಷಣಾ ಸಾಧನಗಳು.",
+      "source": "Department of Industrial Training & Employment (DITE Karnataka)",
+      "sourceUrl": "https://kaushalya.karnataka.gov.in"
+    },
+    "entrancePortal": {
+      "name": "Kaushalya Karnataka Portal",
+      "nameKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಪೋರ್ಟಲ್",
+      "url": "https://kaushalya.karnataka.gov.in/",
+      "note": "Centralized ITI admissions.",
+      "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass 10th standard from state or central board.",
+        "descKn": "೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "ITI Welder Course",
+        "titleKn": "ಐಟಿಐ ವೆಲ್ಡರ್ ಕೋರ್ಸ್",
+        "desc": "1 years structured practical workshop training under NCVT / DGT curriculum.",
+        "descKn": "ಎನ್‌ಸಿವಿಟಿ ಪಠ್ಯಕ್ರಮದಡಿ 1 ವರ್ಷಗಳ ಪ್ರಾಯೋಗಿಕ ವರ್ಕ್‌ಶಾಪ್ ತರಬೇತಿ."
+      },
+      {
+        "step": 3,
+        "title": "AITT & National Trade Certificate (NTC)",
+        "titleKn": "ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC)",
+        "desc": "Clear All India Trade Test (AITT) to earn recognized NTC qualification.",
+        "descKn": "ಎಐಟಿಟಿ ಪರೀಕ್ಷೆ ಪಾಸು ಮಾಡಿ ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC) ಪಡೆಯಿರಿ."
+      },
+      {
+        "step": 4,
+        "title": "National Apprenticeship (NAPS)",
+        "titleKn": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ತರಬೇತಿ (NAPS)",
+        "desc": "1-year industry apprenticeship with monthly stipend in BHEL, HAL, KSRTC, or Railways.",
+        "descKn": "ಬಿಎಚ್‌ಇಎಲ್, ಹೆಚ್‌ಎಎಲ್, ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಅಥವಾ ರೈಲ್ವೆಯಲ್ಲಿ ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್."
+      },
+      {
+        "step": 5,
+        "title": "Technician Career or Diploma Lateral Entry",
+        "titleKn": "ತಂತ್ರಜ್ಞ ವೃತ್ತಿ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಪ್ರವೇಶ",
+        "desc": "Join public/private sector as skilled Technician, or enter 2nd Year Polytechnic Diploma.",
+        "descKn": "ಸರ್ಕಾರಿ/ಖಾಸಗಿ ವಲಯದಲ್ಲಿ ನುರಿತ ತಂತ್ರಜ್ಞರಾಗಿ ಅಥವಾ ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷಕ್ಕೆ ನೇರ ಪ್ರವೇಶ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Obtain AWS (American Welding Society) 6G certification for overseas offshore oil rigs.",
+      "Can open custom metal fabrication and structural gate fabrication enterprise."
+    ],
+    "alternativeRoutesKn": [
+      "ಅಂತರರಾಷ್ಟ್ರೀಯ 6G ವೆಲ್ಡಿಂಗ್ ಸರ್ಟಿಫಿಕೇಶನ್ ಮೂಲಕ ಸಮುದ್ರ ತೈಲ ರಿಗ್‌ಗಳಲ್ಲಿ ಕೆಲಸ.",
+      "ಸ್ವಂತ ಮೆಟಲ್ ಫ್ಯಾಬ್ರಿಕೇಶನ್ ಮತ್ತು ಗ್ರಿಲ್ ನಿರ್ಮಾಣ ಸಂಸ್ಥೆ ಆರಂಭಿಸಬಹುದು."
+    ]
+  },
+  {
+    "id": "iti-copa",
+    "name": "ITI Computer Operator & Programming Assistant (COPA)",
+    "nameKn": "ಐಟಿಐ ಕಂಪ್ಯೂಟರ್ ಆಪರೇಟರ್ & ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಅಸಿಸ್ಟೆಂಟ್ (COPA)",
+    "level": "after_10th",
+    "category": "skill",
+    "pathGroup": "skill",
+    "pathGroupKn": "ಕೌಶಲ್ಯ ಮತ್ತು ಉದ್ಯೋಗ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Any 10th Pass"
+    ],
+    "requiresMaths": false,
+    "requiresBiology": false,
+    "duration": "1 Year (2 Semesters)",
+    "durationKn": "೧ ವರ್ಷ (೨ ಸೆಮಿಸ್ಟರ್‌ಗಳು)",
+    "eligibility": "Pass in 10th (SSLC) from any recognized board.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ (SSLC) ಯಾವುದೇ ಮಾನ್ಯತೆ ಪಡೆದ ಮಂಡಳಿಯಿಂದ ಉತ್ತೀರ್ಣತೆ.",
+    "entranceExam": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "entranceExams": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamsKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "demandTag": "popular",
+    "demandReason": "The fastest 1-year IT qualification in Karnataka for government office data entry, accounting operations and computer center management.",
+    "demandReasonKn": "ಸರ್ಕಾರಿ ಕಚೇರಿಗಳು, ಬ್ಯಾಂಕುಗಳು ಮತ್ತು ಗ್ರಾಮ ಪಂಚಾಯಿತಿಗಳಲ್ಲಿ ಕಂಪ್ಯೂಟರ್ ಆಪರೇಟರ್ ಉದ್ಯೋಗಕ್ಕೆ ೧ ವರ್ಷದ ಸೂಕ್ತ ಕೋರ್ಸ್.",
+    "overview": "Computer hardware assembly, OS installation, MS Office advanced, internet cyber security, database management (MySQL), Python/JavaScript, and Tally accounting.",
+    "overviewKn": "ಕಂಪ್ಯೂಟರ್ ಹಾರ್ಡ್‌ವೇರ್, ಎಂಎಸ್ ಆಫೀಸ್, ಟ್ಯಾಲಿ ಜಿಎಸ್‌ಟಿ, ಇಂಟರ್ನೆಟ್ ಸೈಬರ್ ಸುರಕ್ಷತೆ, ಪೈಥಾನ್ ಮತ್ತು ವೆಬ್ ಡಿಸೈನ್ ತರಬೇತಿ.",
+    "whatYouStudy": "Computer Fundamentals, Hardware Maintenance, Windows & Linux, MS Office, Tally Prime, Web Design (HTML/CSS), Python Programming, Cyber Security basics.",
+    "whatYouStudyKn": "ಕಂಪ್ಯೂಟರ್ ಫಂಡಮೆಂಟಲ್ಸ್, ಎಂಎಸ್ ಆಫೀಸ್, ಟ್ಯಾಲಿ ಜಿಎಸ್‌ಟಿ, ವೆಬ್ ಡಿಸೈನ್, ಪೈಥಾನ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಮತ್ತು ಸೈಬರ್ ಸೆಕ್ಯುರಿಟಿ.",
+    "coreSubjects": "COPA Theory, Computer Practical, Employability Skills, Office Accounting",
+    "coreSubjectsKn": "ಕೋಪಾ ಥಿಯರಿ, ಕಂಪ್ಯೂಟರ್ ಲ್ಯಾಬ್ ಪ್ರಾಕ್ಟಿಕಲ್, ಎಂಪ್ಲಾಯಬಿಲಿಟಿ ಸ್ಕಿಲ್ಸ್",
+    "jobsAfter": [
+      "Data Entry Operator in Karnataka Govt Departments (K-GIS, Seva Sindhu, Grama One)",
+      "Computer Assistant in Commercial Banks, Office Computer Operator, BPO Technical Executive"
+    ],
+    "jobsAfterKn": [
+      "ಸೇವಾ ಸಿಂಧು, ಗ್ರಾಮ ಒನ್ ಮತ್ತು ಕರ್ನಾಟಕ ಸರ್ಕಾರಿ ಇಲಾಖೆಗಳಲ್ಲಿ ಡೇಟಾ ಎಂಟ್ರಿ ಆಪರೇಟರ್",
+      "ಬ್ಯಾಂಕ್ ಕಂಪ್ಯೂಟರ್ ಅಸಿಸ್ಟೆಂಟ್, ಕಚೇರಿ ಕಂಪ್ಯೂಟರ್ ನಿರ್ವಾಹಕ, ಬಿಪಿಒ ಎಕ್ಸಿಕ್ಯೂಟಿವ್"
+    ],
+    "startingSalary": "₹1.8 - 3.2 LPA / Fixed Contractual Scale",
+    "startingSalaryKn": "ವಾರ್ಷಿಕ ₹೧.೮ - ೩.೨ ಲಕ್ಷ / ಮಾಸಿಕ ₹೧೫,೦೦೦ - ೨೫,೦೦೦",
+    "higherStudies": "Direct lateral entry to 2nd year Polytechnic Diploma in Computer Science (CSE).",
+    "higherStudiesKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷದ ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್ (CSE) ಡಿಪ್ಲೊಮಾಗೆ ನೇರ ಪ್ರವೇಶ.",
+    "interestTags": [
+      "computers",
+      "business"
+    ],
+    "image": "assets/images/engineering-tech.jpg",
+    "imageCredit": "Photo by Clément H on Unsplash",
+    "imageAlt": "Computer operator entering data and developing software web applications",
+    "smallFeeNote": {
+      "govtText": "₹800 - ₹1,800/total",
+      "govtTextKn": "₹೮೦೦ - ₹೧,೮೦೦/ಒಟ್ಟು",
+      "privateText": "₹12,000 - ₹25,000/yr",
+      "privateTextKn": "₹೧೨,೦೦೦ - ₹೨೫,೦೦೦/ವರ್ಷ",
+      "note": "Available in all Govt ITIs across Karnataka.",
+      "noteKn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ಸರ್ಕಾರಿ ಐಟಿಐಗಳಲ್ಲಿ ಲಭ್ಯ.",
+      "source": "Department of Industrial Training & Employment (DITE Karnataka)",
+      "sourceUrl": "https://kaushalya.karnataka.gov.in"
+    },
+    "entrancePortal": {
+      "name": "Kaushalya Karnataka Portal",
+      "nameKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಪೋರ್ಟಲ್",
+      "url": "https://kaushalya.karnataka.gov.in/",
+      "note": "Centralized ITI admissions.",
+      "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass 10th standard from state or central board.",
+        "descKn": "೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "ITI COPA Course",
+        "titleKn": "ಐಟಿಐ ಕೋಪಾ ಕೋರ್ಸ್",
+        "desc": "1 years structured practical workshop training under NCVT / DGT curriculum.",
+        "descKn": "ಎನ್‌ಸಿವಿಟಿ ಪಠ್ಯಕ್ರಮದಡಿ 1 ವರ್ಷಗಳ ಪ್ರಾಯೋಗಿಕ ವರ್ಕ್‌ಶಾಪ್ ತರಬೇತಿ."
+      },
+      {
+        "step": 3,
+        "title": "AITT & National Trade Certificate (NTC)",
+        "titleKn": "ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC)",
+        "desc": "Clear All India Trade Test (AITT) to earn recognized NTC qualification.",
+        "descKn": "ಎಐಟಿಟಿ ಪರೀಕ್ಷೆ ಪಾಸು ಮಾಡಿ ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC) ಪಡೆಯಿರಿ."
+      },
+      {
+        "step": 4,
+        "title": "National Apprenticeship (NAPS)",
+        "titleKn": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ತರಬೇತಿ (NAPS)",
+        "desc": "1-year industry apprenticeship with monthly stipend in BHEL, HAL, KSRTC, or Railways.",
+        "descKn": "ಬಿಎಚ್‌ಇಎಲ್, ಹೆಚ್‌ಎಎಲ್, ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಅಥವಾ ರೈಲ್ವೆಯಲ್ಲಿ ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್."
+      },
+      {
+        "step": 5,
+        "title": "Technician Career or Diploma Lateral Entry",
+        "titleKn": "ತಂತ್ರಜ್ಞ ವೃತ್ತಿ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಪ್ರವೇಶ",
+        "desc": "Join public/private sector as skilled Technician, or enter 2nd Year Polytechnic Diploma.",
+        "descKn": "ಸರ್ಕಾರಿ/ಖಾಸಗಿ ವಲಯದಲ್ಲಿ ನುರಿತ ತಂತ್ರಜ್ಞರಾಗಿ ಅಥವಾ ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷಕ್ಕೆ ನೇರ ಪ್ರವೇಶ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Can open independent CSC (Common Services Center) / Grama One citizen center.",
+      "Can pursue BCA or Diploma in CSE via lateral entry."
+    ],
+    "alternativeRoutesKn": [
+      "ಸ್ವಂತ ಗ್ರಾಮ ಒನ್ / ಸಿಎಸ್‌ಸಿ ಆನ್‌ಲೈನ್ ನಾಗರಿಕ ಸೇವಾ ಕೇಂದ್ರ ಸ್ಥಾಪಿಸಬಹುದು.",
+      "ಬಿಸಿಎ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಸಿಎಸ್‌ಇಗೆ ಮುಂದುವರಿಯಬಹುದು."
+    ]
+  },
+  {
+    "id": "iti-mechanic-motor-vehicle",
+    "name": "ITI Mechanic Motor Vehicle (MMV)",
+    "nameKn": "ಐಟಿಐ ಮೆಕ್ಯಾನಿಕ್ ಮೋಟಾರ್ ವೆಹಿಕಲ್ (MMV)",
+    "level": "after_10th",
+    "category": "skill",
+    "pathGroup": "skill",
+    "pathGroupKn": "ಕೌಶಲ್ಯ ಮತ್ತು ಉದ್ಯೋಗ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Science",
+      "Mathematics"
+    ],
+    "requiresMaths": false,
+    "requiresBiology": false,
+    "duration": "2 Years (4 Semesters)",
+    "durationKn": "೨ ವರ್ಷಗಳು (೪ ಸೆಮಿಸ್ಟರ್‌ಗಳು)",
+    "eligibility": "Pass in 10th (SSLC) with Science and Mathematics.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ (SSLC) ವಿಜ್ಞಾನ ಮತ್ತು ಗಣಿತದೊಂದಿಗೆ ಉತ್ತೀರ್ಣತೆ.",
+    "entranceExam": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "entranceExams": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamsKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "demandTag": "popular",
+    "demandReason": "KSRTC, BMTC, NWKRTC, KKRTC and authorized car dealerships (Maruti, Hyundai, Tata) conduct massive recruitment drives for MMV technicians.",
+    "demandReasonKn": "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ, ಬಿಎಂಟಿಸಿ ಮತ್ತು ಆಟೋಮೊಬೈಲ್ ಡೀಲರ್‌ಶಿಪ್‌ಗಳಲ್ಲಿ ಮೋಟಾರ್ ವೆಹಿಕಲ್ ಮೆಕ್ಯಾನಿಕ್‌ಗಳಿಗೆ ನಿರಂತರ ಸರ್ಕಾರಿ ಮತ್ತು ಖಾಸಗಿ ಉದ್ಯೋಗ.",
+    "overview": "Overhauling of petrol and diesel engines, computerized MPFi/CRDi diagnostics, steering, transmission, ABS brakes, and vehicle road testing.",
+    "overviewKn": "ಪೆಟ್ರೋಲ್ ಮತ್ತು ಡೀಸೆಲ್ ಎಂಜಿನ್‌ಗಳು, ಸಿಆರ್‌ಡಿಐ ಇಂಜೆಕ್ಷನ್, ಗೇರ್‌ಬಾಕ್ಸ್, ಎಬಿಎಸ್ ಬ್ರೇಕ್ ಮತ್ತು ಕಂಪ್ಯೂಟರೀಕೃತ ಸ್ಕ್ಯಾನಿಂಗ್ ಪ್ರಾಯೋಗಿಕ ತರಬೇತಿ.",
+    "whatYouStudy": "Engine Overhauling, Fuel Injection Systems, Automotive Electrical, Suspension & Steering, Wheel Alignment, Airbag & ABS safety systems.",
+    "whatYouStudyKn": "ಎಂಜಿನ್ ಓವರ್‌ಹಾಲಿಂಗ್, ಫ್ಯೂಯಲ್ ಇಂಜೆಕ್ಷನ್, ಆಟೋ ಎಲೆಕ್ಟ್ರಿಕಲ್, ವೀಲ್ ಅಲೈನ್‌ಮೆಂಟ್ ಮತ್ತು ಬ್ರೇಕ್ ಸಿಸ್ಟಮ್ಸ್.",
+    "coreSubjects": "MMV Theory, Trade Practical, Automotive Workshop Science, Engineering Drawing",
+    "coreSubjectsKn": "ಎಂಎಂವಿ ಥಿಯರಿ, ಪ್ರಾಯೋಗಿಕ ಎಂಜಿನ್ ಕೆಲಸ, ಆಟೋಮೊಬೈಲ್ ಡ್ರಾಯಿಂಗ್",
+    "jobsAfter": [
+      "Mechanic / Artisan in KSRTC, BMTC, NWKRTC, KKRTC State Transport Corporations",
+      "Automotive Service Technician in Maruti Suzuki, Tata Motors, Toyota, Hyundai Service Centers"
+    ],
+    "jobsAfterKn": [
+      "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ, ಬಿಎಂಟಿಸಿ ಸಾರಿಗೆ ಸಂಸ್ಥೆಗಳಲ್ಲಿ ಮೆಕ್ಯಾನಿಕ್ / ಆರ್ಟಿಸನ್",
+      "ಮಾರುತಿ ಸುಜುಕಿ, ಟೊಯೋಟಾ, ಹ್ಯುಂಡೈ ಶೋರೂಂಗಳಲ್ಲಿ ಸರ್ವಿಸ್ ಟೆಕ್ನಿಷಿಯನ್"
+    ],
+    "startingSalary": "₹2.2 - 4.2 LPA / State Transport Pay Scale",
+    "startingSalaryKn": "ವಾರ್ಷಿಕ ₹೨.೨ - ೪.೨ ಲಕ್ಷ / ಸಾರಿಗೆ ನಿಗಮದ ವೇತನ ಶ್ರೇಣಿ",
+    "higherStudies": "Direct lateral entry to 2nd year Polytechnic Diploma in Automobile / Mechanical Engineering.",
+    "higherStudiesKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷದ ಆಟೋಮೊಬೈಲ್ / ಮೆಕ್ಯಾನಿಕಲ್ ಇಂಜಿನಿಯರಿಂಗ್ ಡಿಪ್ಲೊಮಾಗೆ ನೇರ ಪ್ರವೇಶ.",
+    "interestTags": [
+      "machines"
+    ],
+    "image": "assets/images/polytechnic-workshop.jpg",
+    "imageCredit": "Photo by Science in HD on Unsplash",
+    "imageAlt": "Vehicle mechanic working under car chassis with socket wrench tools",
+    "smallFeeNote": {
+      "govtText": "₹1,200 - ₹2,500/total",
+      "govtTextKn": "₹೧,೨೦೦ - ₹೨,೫೦೦/ಒಟ್ಟು",
+      "privateText": "₹18,000 - ₹35,000/yr",
+      "privateTextKn": "₹೧೮,೦೦೦ - ₹೩೫,೦೦೦/ವರ್ಷ",
+      "note": "Govt ITI benefits apply.",
+      "noteKn": "ಸರ್ಕಾರಿ ಐಟಿಐಗಳಲ್ಲಿ ರಿಯಾಯಿತಿ ಶುಲ್ಕ.",
+      "source": "Department of Industrial Training & Employment (DITE Karnataka)",
+      "sourceUrl": "https://kaushalya.karnataka.gov.in"
+    },
+    "entrancePortal": {
+      "name": "Kaushalya Karnataka Portal",
+      "nameKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಪೋರ್ಟಲ್",
+      "url": "https://kaushalya.karnataka.gov.in/",
+      "note": "Centralized ITI admissions.",
+      "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass 10th standard from state or central board.",
+        "descKn": "೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "ITI Mechanic Motor Vehicle Course",
+        "titleKn": "ಐಟಿಐ ಮೋಟಾರ್ ವೆಹಿಕಲ್ ಮೆಕ್ಯಾನಿಕ್ ಕೋರ್ಸ್",
+        "desc": "2 years structured practical workshop training under NCVT / DGT curriculum.",
+        "descKn": "ಎನ್‌ಸಿವಿಟಿ ಪಠ್ಯಕ್ರಮದಡಿ 2 ವರ್ಷಗಳ ಪ್ರಾಯೋಗಿಕ ವರ್ಕ್‌ಶಾಪ್ ತರಬೇತಿ."
+      },
+      {
+        "step": 3,
+        "title": "AITT & National Trade Certificate (NTC)",
+        "titleKn": "ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC)",
+        "desc": "Clear All India Trade Test (AITT) to earn recognized NTC qualification.",
+        "descKn": "ಎಐಟಿಟಿ ಪರೀಕ್ಷೆ ಪಾಸು ಮಾಡಿ ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC) ಪಡೆಯಿರಿ."
+      },
+      {
+        "step": 4,
+        "title": "National Apprenticeship (NAPS)",
+        "titleKn": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ತರಬೇತಿ (NAPS)",
+        "desc": "1-year industry apprenticeship with monthly stipend in BHEL, HAL, KSRTC, or Railways.",
+        "descKn": "ಬಿಎಚ್‌ಇಎಲ್, ಹೆಚ್‌ಎಎಲ್, ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಅಥವಾ ರೈಲ್ವೆಯಲ್ಲಿ ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್."
+      },
+      {
+        "step": 5,
+        "title": "Technician Career or Diploma Lateral Entry",
+        "titleKn": "ತಂತ್ರಜ್ಞ ವೃತ್ತಿ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಪ್ರವೇಶ",
+        "desc": "Join public/private sector as skilled Technician, or enter 2nd Year Polytechnic Diploma.",
+        "descKn": "ಸರ್ಕಾರಿ/ಖಾಸಗಿ ವಲಯದಲ್ಲಿ ನುರಿತ ತಂತ್ರಜ್ಞರಾಗಿ ಅಥವಾ ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷಕ್ಕೆ ನೇರ ಪ್ರವೇಶ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Can establish independent multi-brand four-wheeler garage.",
+      "Eligible for driving instructor certification and KSRTC driver-cum-mechanic posts."
+    ],
+    "alternativeRoutesKn": [
+      "ಸ್ವಂತ ಮಲ್ಟಿಬ್ರಾಂಡ್ ಕಾರ್ ಗ್ಯಾರೇಜ್ ಆರಂಭಿಸಬಹುದು.",
+      "ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಚಾಲಕ-ಕಮ್-ಮೆಕ್ಯಾನಿಕ್ ಹುದ್ದೆಗಳಿಗೆ ಆದ್ಯತೆ."
+    ]
+  },
+  {
+    "id": "iti-mechanic-diesel",
+    "name": "ITI Mechanic Diesel Trade",
+    "nameKn": "ಐಟಿಐ ಮೆಕ್ಯಾನಿಕ್ ಡೀಸೆಲ್ ಟ್ರೇಡ್",
+    "level": "after_10th",
+    "category": "skill",
+    "pathGroup": "skill",
+    "pathGroupKn": "ಕೌಶಲ್ಯ ಮತ್ತು ಉದ್ಯೋಗ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Science",
+      "Mathematics"
+    ],
+    "requiresMaths": false,
+    "requiresBiology": false,
+    "duration": "1 Year (2 Semesters)",
+    "durationKn": "೧ ವರ್ಷ (೨ ಸೆಮಿಸ್ಟರ್‌ಗಳು)",
+    "eligibility": "Pass in 10th (SSLC) with Science and Mathematics.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ (SSLC) ವಿಜ್ಞಾನ ಮತ್ತು ಗಣಿತದೊಂದಿಗೆ ಉತ್ತೀರ್ಣತೆ.",
+    "entranceExam": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "entranceExams": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamsKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "demandTag": "popular",
+    "demandReason": "Fast 1-year trade with high recruitment in Indian Railways (Diesel Loco Sheds), heavy mining trucks, and marine diesel engines.",
+    "demandReasonKn": "ಕೇವಲ ೧ ವರ್ಷದಲ್ಲಿ ರೈಲ್ವೆ ಡೀಸೆಲ್ ಶೆಡ್‌ಗಳು ಮತ್ತು ಗಣಿ ಲಾರಿಗಳ ನಿರ್ವಹಣೆಯಲ್ಲಿ ಉದ್ಯೋಗಾವಕಾಶ.",
+    "overview": "Heavy diesel engines, turbochargers, common rail diesel injection (CRDi), heavy generator sets, and earthmoving machinery maintenance.",
+    "overviewKn": "ಭಾರೀ ಡೀಸೆಲ್ ಎಂಜಿನ್‌ಗಳು, ಟರ್ಬೋಚಾರ್ಜರ್‌ಗಳು, ಜನರೇಟರ್ ಸೆಟ್‌ಗಳು ಮತ್ತು ಲಾರಿ/ಬಸ್‌ಗಳ ಡೀಸೆಲ್ ವ್ಯವಸ್ಥೆಗಳ ೧ ವರ್ಷದ ತರಬೇತಿ.",
+    "whatYouStudy": "Diesel Engine Components, Fuel Feed System, Turbocharger & Intercooler, Lubrication & Cooling Systems, Emission Control (BS-VI).",
+    "whatYouStudyKn": "ಡೀಸೆಲ್ ಎಂಜಿನ್ ಬಿಡಿಭಾಗಗಳು, ಫ್ಯೂಯಲ್ ಇಂಜೆಕ್ಟರ್‌ಗಳು, ಟರ್ಬೋಚಾರ್ಜರ್ ಮತ್ತು ಬಿಎಸ್-೬ ನಿಯಮಾವಳಿಗಳು.",
+    "coreSubjects": "Diesel Engine Theory, Engine Practical, Workshop Calculation, Safety Standards",
+    "coreSubjectsKn": "ಡೀಸೆಲ್ ಎಂಜಿನ್ ಥಿಯರಿ, ಪ್ರಾಯೋಗಿಕ ಕಾರ್ಯಾಗಾರ, ಸುರಕ್ಷತಾ ತತ್ವಗಳು",
+    "jobsAfter": [
+      "Technician in Indian Railways (Diesel Loco Sheds at KJM Krishnarajapuram, Hubballi)",
+      "Heavy Earthmover Mechanic in BEML, Coal Mines, Caterpillar, JCB Service Centers"
+    ],
+    "jobsAfterKn": [
+      "ಭಾರತೀಯ ರೈಲ್ವೆ (ಕೃಷ್ಣರಾಜಪುರಂ ಮತ್ತು ಹುಬ್ಬಳ್ಳಿ ಡೀಸೆಲ್ ಶೆಡ್) ಟೆಕ್ನಿಷಿಯನ್",
+      "ಬಿಇಎಂಎಲ್, ಜೆಸಿಬಿ ಮತ್ತು ಗಣಿ ಸಂಸ್ಥೆಗಳಲ್ಲಿ ಹೆವಿ ವೆಹಿಕಲ್ ಮೆಕ್ಯಾನಿಕ್"
+    ],
+    "startingSalary": "₹2.2 - 4.0 LPA / Railway Technician Scale",
+    "startingSalaryKn": "ವಾರ್ಷಿಕ ₹೨.೨ - ೪.೦ ಲಕ್ಷ / ರೈಲ್ವೆ ವೇತನ ಶ್ರೇಣಿ",
+    "higherStudies": "Apprenticeship in Indian Railways or Diploma lateral entry.",
+    "higherStudiesKn": "ರೈಲ್ವೆಯಲ್ಲಿ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ಅಥವಾ ಡಿಪ್ಲೊಮಾಗೆ ಮುಂದುವರಿಕೆ.",
+    "interestTags": [
+      "machines"
+    ],
+    "image": "assets/images/polytechnic-workshop.jpg",
+    "imageCredit": "Photo by Science in HD on Unsplash",
+    "imageAlt": "Heavy diesel engine fuel injection system and workshop tools",
+    "smallFeeNote": {
+      "govtText": "₹800 - ₹1,800/total",
+      "govtTextKn": "₹೮೦೦ - ₹೧,೮೦೦/ಒಟ್ಟು",
+      "privateText": "₹15,000 - ₹28,000/yr",
+      "privateTextKn": "₹೧೫,೦೦೦ - ₹೨೮,೦೦೦/ವರ್ಷ",
+      "note": "Govt ITI benefits apply.",
+      "noteKn": "ಸರ್ಕಾರಿ ಐಟಿಐ ನಿಯಮಿತ ಶುಲ್ಕ.",
+      "source": "Department of Industrial Training & Employment (DITE Karnataka)",
+      "sourceUrl": "https://kaushalya.karnataka.gov.in"
+    },
+    "entrancePortal": {
+      "name": "Kaushalya Karnataka Portal",
+      "nameKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಪೋರ್ಟಲ್",
+      "url": "https://kaushalya.karnataka.gov.in/",
+      "note": "Centralized ITI admissions.",
+      "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass 10th standard from state or central board.",
+        "descKn": "೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "ITI Mechanic Diesel Course",
+        "titleKn": "ಐಟಿಐ ಡೀಸೆಲ್ ಮೆಕ್ಯಾನಿಕ್ ಕೋರ್ಸ್",
+        "desc": "1 years structured practical workshop training under NCVT / DGT curriculum.",
+        "descKn": "ಎನ್‌ಸಿವಿಟಿ ಪಠ್ಯಕ್ರಮದಡಿ 1 ವರ್ಷಗಳ ಪ್ರಾಯೋಗಿಕ ವರ್ಕ್‌ಶಾಪ್ ತರಬೇತಿ."
+      },
+      {
+        "step": 3,
+        "title": "AITT & National Trade Certificate (NTC)",
+        "titleKn": "ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC)",
+        "desc": "Clear All India Trade Test (AITT) to earn recognized NTC qualification.",
+        "descKn": "ಎಐಟಿಟಿ ಪರೀಕ್ಷೆ ಪಾಸು ಮಾಡಿ ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC) ಪಡೆಯಿರಿ."
+      },
+      {
+        "step": 4,
+        "title": "National Apprenticeship (NAPS)",
+        "titleKn": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ತರಬೇತಿ (NAPS)",
+        "desc": "1-year industry apprenticeship with monthly stipend in BHEL, HAL, KSRTC, or Railways.",
+        "descKn": "ಬಿಎಚ್‌ಇಎಲ್, ಹೆಚ್‌ಎಎಲ್, ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಅಥವಾ ರೈಲ್ವೆಯಲ್ಲಿ ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್."
+      },
+      {
+        "step": 5,
+        "title": "Technician Career or Diploma Lateral Entry",
+        "titleKn": "ತಂತ್ರಜ್ಞ ವೃತ್ತಿ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಪ್ರವೇಶ",
+        "desc": "Join public/private sector as skilled Technician, or enter 2nd Year Polytechnic Diploma.",
+        "descKn": "ಸರ್ಕಾರಿ/ಖಾಸಗಿ ವಲಯದಲ್ಲಿ ನುರಿತ ತಂತ್ರಜ್ಞರಾಗಿ ಅಥವಾ ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷಕ್ಕೆ ನೇರ ಪ್ರವೇಶ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Direct pathway to Indian Railways RRB Assistant Loco Pilot / Technician examinations.",
+      "Can work on marine boats in Karwar / Mangaluru ports."
+    ],
+    "alternativeRoutesKn": [
+      "ರೈಲ್ವೆ ಎಎಲ್‌ಪಿ (ALP) ಪರೀಕ್ಷೆಗಳಿಗೆ ನೇರ ಪ್ರವೇಶ.",
+      "ಮಂಗಳೂರು ಮತ್ತು ಕಾರವಾರ ಬಂದರುಗಳಲ್ಲಿ ಬೋಟ್ ಮೆಕ್ಯಾನಿಕ್ ಕೆಲಸ."
+    ]
+  },
+  {
+    "id": "iti-refrigeration-ac",
+    "name": "ITI Mechanic Refrigeration & Air Conditioning (RAC)",
+    "nameKn": "ಐಟಿಐ ರೆಫ್ರಿಜರೇಷನ್ & ಏರ್ ಕಂಡೀಷನಿಂಗ್ (RAC)",
+    "level": "after_10th",
+    "category": "skill",
+    "pathGroup": "skill",
+    "pathGroupKn": "ಕೌಶಲ್ಯ ಮತ್ತು ಉದ್ಯೋಗ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Science",
+      "Mathematics"
+    ],
+    "requiresMaths": false,
+    "requiresBiology": false,
+    "duration": "2 Years (4 Semesters)",
+    "durationKn": "೨ ವರ್ಷಗಳು (೪ ಸೆಮಿಸ್ಟರ್‌ಗಳು)",
+    "eligibility": "Pass in 10th (SSLC) with Science and Mathematics.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ (SSLC) ವಿಜ್ಞಾನ ಮತ್ತು ಗಣಿತದೊಂದಿಗೆ ಉತ್ತೀರ್ಣತೆ.",
+    "entranceExam": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "entranceExams": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamsKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "demandTag": "high-demand",
+    "demandReason": "Huge expansion in IT tech parks, data centers (server cooling), cold storage warehouses, and commercial malls across Karnataka.",
+    "demandReasonKn": "ಐಟಿ ಪಾರ್ಕ್‌ಗಳು, ಡೇಟಾ ಸೆಂಟರ್‌ಗಳು, ಮಾಲ್‌ಗಳು ಮತ್ತು ಕೋಲ್ಡ್ ಸ್ಟೋರೇಜ್‌ಗಳಲ್ಲಿ ಎಸಿ ಹಾಗೂ ಚಿಲ್ಲರ್ ಪ್ಲಾಂಟ್ ತಂತ್ರಜ್ಞರಿಗೆ ನಿರಂತರ ಬೇಡಿಕೆ.",
+    "overview": "Vapor compression cycle, domestic refrigerators, split/inverter ACs, centralized chillers, ducting, refrigerant recovery, and HVAC maintenance.",
+    "overviewKn": "ರೆಫ್ರಿಜರೇಟರ್‌ಗಳು, ಸ್ಪ್ಲಿಟ್/ಇನ್ವರ್ಟರ್ ಎಸಿ, ಕೇಂದ್ರೀಕೃತ ಚಿಲ್ಲರ್ ಪ್ಲಾಂಟ್‌ಗಳು, ಕೋಲ್ಡ್ ಸ್ಟೋರೇಜ್ ಮತ್ತು ಹೆಚ್‌ವಿಎಸಿ (HVAC) ವ್ಯವಸ್ಥೆಗಳ ತರಬೇತಿ.",
+    "whatYouStudy": "Refrigeration Principles, Compressors & Condensers, Inverter AC Technology, Chilled Water Plants, HVAC Ducting, Refrigerant Gas Charging & Leak Detection.",
+    "whatYouStudyKn": "ಶೀತಲೀಕರಣ ತತ್ವಗಳು, ಕಂಪ್ರೆಸರ್‌ಗಳು, ಇನ್ವರ್ಟರ್ ಎಸಿ, ಗ್ಯಾಸ್ ಚಾರ್ಜಿಂಗ್ ಮತ್ತು ಸೆಂಟ್ರಲ್ ಎಸಿ ಡಕ್ಟಿಂಗ್.",
+    "coreSubjects": "RAC Theory, Practical Workshop, Brazing & Piping, Electrical Wiring of ACs",
+    "coreSubjectsKn": "ಆರ್‌ಎಸಿ ಥಿಯರಿ, ಪ್ರಾಯೋಗಿಕ ವೈರಿಂಗ್ ಮತ್ತು ಪೈಪಿಂಗ್, ಗ್ಯಾಸ್ ಚಾರ್ಜಿಂಗ್",
+    "jobsAfter": [
+      "HVAC Maintenance Technician in IT Tech Parks, Hospitals, Airport, Metro Rail",
+      "Authorized Service Technician in Daikin, Voltas, Blue Star, Carrier, LG, Samsung"
+    ],
+    "jobsAfterKn": [
+      "ಐಟಿ ಪಾರ್ಕ್‌ಗಳು, ಆಸ್ಪತ್ರೆಗಳು ಮತ್ತು ವಿಮಾನ ನಿಲ್ದಾಣಗಳಲ್ಲಿ ಹೆಚ್‌ವಿಎಸಿ (HVAC) ತಂತ್ರಜ್ಞ",
+      "ಡೈಕಿನ್, ಬ್ಲೂಸ್ಟಾರ್ ಮತ್ತು ವೋಲ್ಟಾಸ್ ಕಂಪನಿಗಳಲ್ಲಿ ಎಸಿ ಸರ್ವಿಸ್ ಇಂಜಿನಿಯರ್"
+    ],
+    "startingSalary": "₹2.4 - 4.5 LPA / High Gulf Recruitment ($500 - $1,200/mo)",
+    "startingSalaryKn": "ವಾರ್ಷಿಕ ₹೨.೪ - ೪.೫ ಲಕ್ಷ / ಗಲ್ಫ್ ದೇಶಗಳಲ್ಲಿ ತಿಂಗಳಿಗೆ ₹೪೫,೦೦೦ - ೧,೦೦,೦೦೦",
+    "higherStudies": "Lateral entry to 2nd year Polytechnic Diploma in Mechanical / EEE.",
+    "higherStudiesKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷದ ಮೆಕ್ಯಾನಿಕಲ್ / ಇಇಇ ಡಿಪ್ಲೊಮಾಗೆ ನೇರ ಪ್ರವೇಶ.",
+    "interestTags": [
+      "machines"
+    ],
+    "image": "assets/images/polytechnic-workshop.jpg",
+    "imageCredit": "Photo by Science in HD on Unsplash",
+    "imageAlt": "Air conditioning compressor HVAC refrigerant gauges and cooling pipes",
+    "smallFeeNote": {
+      "govtText": "₹1,200 - ₹2,500/total",
+      "govtTextKn": "₹೧,೨೦೦ - ₹೨,೫೦೦/ಒಟ್ಟು",
+      "privateText": "₹18,000 - ₹35,000/yr",
+      "privateTextKn": "₹೧೮,೦೦೦ - ₹೩೫,೦೦೦/ವರ್ಷ",
+      "note": "Govt ITI benefits apply.",
+      "noteKn": "ಸರ್ಕಾರಿ ಐಟಿಐಗಳಲ್ಲಿ ರಿಯಾಯಿತಿ ಶುಲ್ಕ.",
+      "source": "Department of Industrial Training & Employment (DITE Karnataka)",
+      "sourceUrl": "https://kaushalya.karnataka.gov.in"
+    },
+    "entrancePortal": {
+      "name": "Kaushalya Karnataka Portal",
+      "nameKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಪೋರ್ಟಲ್",
+      "url": "https://kaushalya.karnataka.gov.in/",
+      "note": "Centralized ITI admissions.",
+      "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass 10th standard from state or central board.",
+        "descKn": "೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "ITI Mechanic RAC Course",
+        "titleKn": "ಐಟಿಐ ರೆಫ್ರಿಜರೇಷನ್ & ಎಸಿ ಕೋರ್ಸ್",
+        "desc": "2 years structured practical workshop training under NCVT / DGT curriculum.",
+        "descKn": "ಎನ್‌ಸಿವಿಟಿ ಪಠ್ಯಕ್ರಮದಡಿ 2 ವರ್ಷಗಳ ಪ್ರಾಯೋಗಿಕ ವರ್ಕ್‌ಶಾಪ್ ತರಬೇತಿ."
+      },
+      {
+        "step": 3,
+        "title": "AITT & National Trade Certificate (NTC)",
+        "titleKn": "ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC)",
+        "desc": "Clear All India Trade Test (AITT) to earn recognized NTC qualification.",
+        "descKn": "ಎಐಟಿಟಿ ಪರೀಕ್ಷೆ ಪಾಸು ಮಾಡಿ ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC) ಪಡೆಯಿರಿ."
+      },
+      {
+        "step": 4,
+        "title": "National Apprenticeship (NAPS)",
+        "titleKn": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ತರಬೇತಿ (NAPS)",
+        "desc": "1-year industry apprenticeship with monthly stipend in BHEL, HAL, KSRTC, or Railways.",
+        "descKn": "ಬಿಎಚ್‌ಇಎಲ್, ಹೆಚ್‌ಎಎಲ್, ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಅಥವಾ ರೈಲ್ವೆಯಲ್ಲಿ ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್."
+      },
+      {
+        "step": 5,
+        "title": "Technician Career or Diploma Lateral Entry",
+        "titleKn": "ತಂತ್ರಜ್ಞ ವೃತ್ತಿ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಪ್ರವೇಶ",
+        "desc": "Join public/private sector as skilled Technician, or enter 2nd Year Polytechnic Diploma.",
+        "descKn": "ಸರ್ಕಾರಿ/ಖಾಸಗಿ ವಲಯದಲ್ಲಿ ನುರಿತ ತಂತ್ರಜ್ಞರಾಗಿ ಅಥವಾ ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷಕ್ಕೆ ನೇರ ಪ್ರವೇಶ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Can set up independent AC installation, service and maintenance enterprise.",
+      "High demand for certified HVAC technicians in Dubai, Qatar and Saudi Arabia."
+    ],
+    "alternativeRoutesKn": [
+      "ಸ್ವಂತ ಎಸಿ ಇನ್‌ಸ್ಟಾಲೇಷನ್ ಮತ್ತು ಸರ್ವಿಸ್ ಕೇಂದ್ರ ಆರಂಭಿಸಬಹುದು.",
+      "ಗಲ್ಫ್ ದೇಶಗಳಲ್ಲಿ ಹೆಚ್‌ವಿಎಸಿ ತಂತ್ರಜ್ಞರಿಗೆ ಅಪಾರ ಬೇಡಿಕೆ."
+    ]
+  },
+  {
+    "id": "iti-plumber",
+    "name": "ITI Plumber Trade",
+    "nameKn": "ಐಟಿಐ ಪ್ಲಂಬರ್ ಟ್ರೇಡ್",
+    "level": "after_10th",
+    "category": "skill",
+    "pathGroup": "skill",
+    "pathGroupKn": "ಕೌಶಲ್ಯ ಮತ್ತು ಉದ್ಯೋಗ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Any 10th Pass"
+    ],
+    "requiresMaths": false,
+    "requiresBiology": false,
+    "duration": "1 Year (2 Semesters)",
+    "durationKn": "೧ ವರ್ಷ (೨ ಸೆಮಿಸ್ಟರ್‌ಗಳು)",
+    "eligibility": "Pass in 10th (SSLC) or 8th standard.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ (SSLC) ಉತ್ತೀರ್ಣತೆ.",
+    "entranceExam": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "entranceExams": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamsKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "demandTag": "high-demand",
+    "demandReason": "BWSSB municipal water boards, high-rise apartment construction, and commercial plumbing projects face severe shortages of certified plumbers.",
+    "demandReasonKn": "ಬಿಡಬ್ಲ್ಯೂಎಸ್‌ಎಸ್‌ಬಿ, ಬಹುಮಹಡಿ ಅಪಾರ್ಟ್‌ಮೆಂಟ್‌ಗಳು ಮತ್ತು ನಿರ್ಮಾಣ ಕ್ಷೇತ್ರದಲ್ಲಿ ಪರವಾನಗಿ ಪಡೆದ ಪ್ಲಂಬರ್‌ಗಳಿಗೆ ಭಾರಿ ಬೇಡಿಕೆ.",
+    "overview": "Water supply systems, sanitary drainage, CPVC/GI pipe fitting, rainwater harvesting, pumps and valves installation, and firefighting pipeline laying.",
+    "overviewKn": "ನೀರು ಸರಬರಾಜು, ಒಳಚರಂಡಿ ಪೈಪ್‌ಲೈನ್, ಸಿಪಿವಿಸಿ ಮತ್ತು ಜಿಐ ಪೈಪ್ ಜೋಡಣೆ, ಮಳೆನೀರು ಕೊಯ್ಲು ಮತ್ತು ಪಂಪ್ ಅಳವಡಿಕೆಯ ೧ ವರ್ಷದ ತರಬೇತಿ.",
+    "whatYouStudy": "Plumbing Tools, Pipe Joints (GI/PVC/CPVC), Drainage Systems, Water Tanks, Sanitary Fixtures, Solar Water Heater Plumbing, Firefighting Piping.",
+    "whatYouStudyKn": "ಪೈಪ್ ಜಾಯಿಂಟ್‌ಗಳು, ಒಳಚರಂಡಿ ವ್ಯವಸ್ಥೆ, ಸ್ಯಾನಿಟರಿ ಫಿಟ್ಟಿಂಗ್, ಸೋಲಾರ್ ವಾಟರ್ ಹೀಟರ್ ಪೈಪಿಂಗ್ ಮತ್ತು ವಾಟರ್ ಪಂಪ್‌ಗಳು.",
+    "coreSubjects": "Plumbing Theory, Trade Practical, Basic Drawing, Safety at Heights",
+    "coreSubjectsKn": "ಪ್ಲಂಬಿಂಗ್ ಥಿಯರಿ, ಪ್ರಾಯೋಗಿಕ ಪೈಪ್ ಫಿಟ್ಟಿಂಗ್, ಸುರಕ್ಷತಾ ನಿಯಮಗಳು",
+    "jobsAfter": [
+      "Plumber / Pipe Fitter in Bangalore Water Supply & Sewerage Board (BWSSB), City Municipalities",
+      "Plumbing Contractor in Sobha, Prestige, Brigade Projects, Independent Plumbing Business"
+    ],
+    "jobsAfterKn": [
+      "ಬಿಡಬ್ಲ್ಯೂಎಸ್‌ಎಸ್‌ಬಿ (BWSSB) ಮತ್ತು ನಗರ ಪಾಲಿಕೆಗಳಲ್ಲಿ ಪ್ಲಂಬಿಂಗ್ ತಂತ್ರಜ್ಞ",
+      "ಪ್ರಮುಖ ರಿಯಲ್ ಎಸ್ಟೇಟ್ ಪ್ರಾಜೆಕ್ಟ್‌ಗಳಲ್ಲಿ ಪ್ಲಂಬಿಂಗ್ ಗುತ್ತಿಗೆದಾರ, ಸ್ವತಂತ್ರ ವೃತ್ತಿಪರ"
+    ],
+    "startingSalary": "₹2.2 - 4.5 LPA / High daily contractor earnings (₹1,000 - ₹2,000/day)",
+    "startingSalaryKn": "ವಾರ್ಷಿಕ ₹೨.೨ - ೪.೫ ಲಕ್ಷ / ದಿನಕ್ಕೆ ₹೧,೦೦೦ - ೨,೦೦೦ ಸಂಪಾದನೆ",
+    "higherStudies": "Advanced Firefighting Plumbing certification or lateral entry to Civil Diploma.",
+    "higherStudiesKn": "ಅಡ್ವಾನ್ಸ್‌ಡ್ ಫೈರ್ ಫೈಟಿಂಗ್ ಪ್ಲಂಬಿಂಗ್ ಅಥವಾ ಸಿವಿಲ್ ಇಂಜಿನಿಯರಿಂಗ್ ಡಿಪ್ಲೊಮಾಗೆ ಮುಂದುವರಿಕೆ.",
+    "interestTags": [
+      "machines"
+    ],
+    "image": "assets/images/polytechnic-workshop.jpg",
+    "imageCredit": "Photo by Science in HD on Unsplash",
+    "imageAlt": "Plumbing pipe joints, valves and sanitary water distribution fittings",
+    "smallFeeNote": {
+      "govtText": "₹800 - ₹1,800/total",
+      "govtTextKn": "₹೮೦೦ - ₹೧,೮೦೦/ಒಟ್ಟು",
+      "privateText": "₹12,000 - ₹22,000/yr",
+      "privateTextKn": "₹೧೨,೦೦೦ - ₹೨೨,೦೦೦/ವರ್ಷ",
+      "note": "Govt ITI benefits apply.",
+      "noteKn": "ಸರ್ಕಾರಿ ಐಟಿಐಗಳಲ್ಲಿ ರಿಯಾಯಿತಿ ಶುಲ್ಕ.",
+      "source": "Department of Industrial Training & Employment (DITE Karnataka)",
+      "sourceUrl": "https://kaushalya.karnataka.gov.in"
+    },
+    "entrancePortal": {
+      "name": "Kaushalya Karnataka Portal & BWSSB",
+      "nameKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮತ್ತು ಬಿಡಬ್ಲ್ಯೂಎಸ್‌ಎಸ್‌ಬಿ",
+      "url": "https://kaushalya.karnataka.gov.in/",
+      "note": "Centralized ITI admissions.",
+      "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass 10th standard from state or central board.",
+        "descKn": "೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "ITI Plumber Course",
+        "titleKn": "ಐಟಿಐ ಪ್ಲಂಬರ್ ಕೋರ್ಸ್",
+        "desc": "1 years structured practical workshop training under NCVT / DGT curriculum.",
+        "descKn": "ಎನ್‌ಸಿವಿಟಿ ಪಠ್ಯಕ್ರಮದಡಿ 1 ವರ್ಷಗಳ ಪ್ರಾಯೋಗಿಕ ವರ್ಕ್‌ಶಾಪ್ ತರಬೇತಿ."
+      },
+      {
+        "step": 3,
+        "title": "AITT & National Trade Certificate (NTC)",
+        "titleKn": "ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC)",
+        "desc": "Clear All India Trade Test (AITT) to earn recognized NTC qualification.",
+        "descKn": "ಎಐಟಿಟಿ ಪರೀಕ್ಷೆ ಪಾಸು ಮಾಡಿ ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC) ಪಡೆಯಿರಿ."
+      },
+      {
+        "step": 4,
+        "title": "National Apprenticeship (NAPS)",
+        "titleKn": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ತರಬೇತಿ (NAPS)",
+        "desc": "1-year industry apprenticeship with monthly stipend in BHEL, HAL, KSRTC, or Railways.",
+        "descKn": "ಬಿಎಚ್‌ಇಎಲ್, ಹೆಚ್‌ಎಎಲ್, ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಅಥವಾ ರೈಲ್ವೆಯಲ್ಲಿ ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್."
+      },
+      {
+        "step": 5,
+        "title": "Technician Career or Diploma Lateral Entry",
+        "titleKn": "ತಂತ್ರಜ್ಞ ವೃತ್ತಿ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಪ್ರವೇಶ",
+        "desc": "Join public/private sector as skilled Technician, or enter 2nd Year Polytechnic Diploma.",
+        "descKn": "ಸರ್ಕಾರಿ/ಖಾಸಗಿ ವಲಯದಲ್ಲಿ ನುರಿತ ತಂತ್ರಜ್ಞರಾಗಿ ಅಥವಾ ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷಕ್ಕೆ ನೇರ ಪ್ರವೇಶ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Can obtain BWSSB Licensed Plumber certificate to sign municipal connection drawings.",
+      "Can set up sanitary hardware and plumbing installation firm."
+    ],
+    "alternativeRoutesKn": [
+      "ಬಿಡಬ್ಲ್ಯೂಎಸ್‌ಎಸ್‌ಬಿ ಅಧಿಕೃತ ಪ್ಲಂಬರ್ ಲೈಸೆನ್ಸ್ ಪಡೆದು ಅಧಿಕೃತ ಸಂಪರ್ಕ ನೀಡುವ ಅಧಿಕಾರ.",
+      "ಸ್ವಂತ ಸ್ಯಾನಿಟರಿ ಮತ್ತು ಪ್ಲಂಬಿಂಗ್ ಗುತ್ತಿಗೆ ಸಂಸ್ಥೆ ಸ್ಥಾಪನೆ."
+    ]
+  },
+  {
+    "id": "iti-turner",
+    "name": "ITI Turner Trade",
+    "nameKn": "ಐಟಿಐ ಟರ್ನರ್ ಟ್ರೇಡ್",
+    "level": "after_10th",
+    "category": "skill",
+    "pathGroup": "skill",
+    "pathGroupKn": "ಕೌಶಲ್ಯ ಮತ್ತು ಉದ್ಯೋಗ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Science",
+      "Mathematics"
+    ],
+    "requiresMaths": false,
+    "requiresBiology": false,
+    "duration": "2 Years (4 Semesters)",
+    "durationKn": "೨ ವರ್ಷಗಳು (೪ ಸೆಮಿಸ್ಟರ್‌ಗಳು)",
+    "eligibility": "Pass in 10th (SSLC) with Science and Mathematics.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ (SSLC) ವಿಜ್ಞಾನ ಮತ್ತು ಗಣಿತದೊಂದಿಗೆ ಉತ್ತೀರ್ಣತೆ.",
+    "entranceExam": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "entranceExams": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamsKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "demandTag": "none",
+    "demandReason": "Precision machining on center lathes, capstan lathes and CNC turning centers forms the backbone of aerospace and auto-parts fabrication.",
+    "demandReasonKn": "ಏರೋಸ್ಪೇಸ್ ಮತ್ತು ಆಟೋ ಬಿಡಿಭಾಗಗಳ ತಯಾರಿಕೆಯಲ್ಲಿ ಲ್ಯಾತ್ ಮತ್ತು ಸಿಎನ್‌ಸಿ ಯಂತ್ರ ನಿರ್ವಾಹಕರಿಗೆ ಅಗತ್ಯ ತರಬೇತಿ.",
+    "overview": "Centre lathe operations, thread cutting, eccentric turning, boring, taper turning, knurling, and CNC turning machine operations.",
+    "overviewKn": "ಸೆಂಟರ್ ಲ್ಯಾತ್, ಥ್ರೆಡ್ ಕಟಿಂಗ್, ಟೇಪರ್ ಟರ್ನಿಂಗ್, ಬೋರಿಂಗ್ ಮತ್ತು ಸಿಎನ್‌ಸಿ ಟರ್ನಿಂಗ್ ಯಂತ್ರಗಳ ನಿಖರ ಮೆಟಲ್ ಕಟಿಂಗ್ ತರಬೇತಿ.",
+    "whatYouStudy": "Lathe Operations, Cutting Tool Geometry, Thread Cutting (Metric/BSW/Acme), CNC Turning Programming, Tolerance & Fits, Surface Finish.",
+    "whatYouStudyKn": "ಲ್ಯಾತ್ ಆಪರೇಷನ್ಸ್, ಕಟಿಂಗ್ ಟೂಲ್ಸ್, ಥ್ರೆಡ್ ಕಟಿಂಗ್, ಸಿಎನ್‌ಸಿ ಪ್ರೋಗ್ರಾಮಿಂಗ್ ಮತ್ತು ನಿಖರ ಅಳತೆಗಳು.",
+    "coreSubjects": "Turner Theory, Trade Practical, Workshop Calculation, Engineering Drawing",
+    "coreSubjectsKn": "ಟರ್ನರ್ ಥಿಯರಿ, ಪ್ರಾಯೋಗಿಕ ಲ್ಯಾತ್ ಕೆಲಸ, ವರ್ಕ್‌ಶಾಪ್ ಗಣಿತ",
+    "jobsAfter": [
+      "Turner / Lathe Operator in HAL, ISRO, BEML, Indian Railways, Automotive Component Units",
+      "CNC Turning Machine Operator, Precision Tool Maker"
+    ],
+    "jobsAfterKn": [
+      "ಹೆಚ್‌ಎಎಲ್, ಇಸ್ರೋ, ಬಿಇಎಂಎಲ್ ಮತ್ತು ರೈಲ್ವೆ ಕಾರ್ಖಾನೆಗಳಲ್ಲಿ ಟರ್ನರ್",
+      "ಸಿಎನ್‌ಸಿ ಟರ್ನಿಂಗ್ ಯಂತ್ರ ನಿರ್ವಾಹಕ, ನಿಖರ ಮೆಟಲ್ ಪಾರ್ಟ್ಸ್ ತಯಾರಕ"
+    ],
+    "startingSalary": "₹2.2 - 4.2 LPA / Public Sector Technician Scale",
+    "startingSalaryKn": "ವಾರ್ಷಿಕ ₹೨.೨ - ೪.೨ ಲಕ್ಷ / ಪಿಎಸ್‌ಯು ವೇತನ ಶ್ರೇಣಿ",
+    "higherStudies": "Lateral entry to 2nd year Polytechnic Diploma in Mechanical Engineering.",
+    "higherStudiesKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷದ ಮೆಕ್ಯಾನಿಕಲ್ ಇಂಜಿನಿಯರಿಂಗ್ ಡಿಪ್ಲೊಮಾಗೆ ನೇರ ಪ್ರವೇಶ.",
+    "interestTags": [
+      "machines",
+      "maths"
+    ],
+    "image": "assets/images/polytechnic-workshop.jpg",
+    "imageCredit": "Photo by Science in HD on Unsplash",
+    "imageAlt": "Metal cutting lathe chuck and precision spindle turning component",
+    "smallFeeNote": {
+      "govtText": "₹1,200 - ₹2,500/total",
+      "govtTextKn": "₹೧,೨೦೦ - ₹೨,೫೦೦/ಒಟ್ಟು",
+      "privateText": "₹18,000 - ₹35,000/yr",
+      "privateTextKn": "₹೧೮,೦೦೦ - ₹೩೫,೦೦೦/ವರ್ಷ",
+      "note": "Govt ITI benefits apply.",
+      "noteKn": "ಸರ್ಕಾರಿ ಐಟಿಐಗಳಲ್ಲಿ ರಿಯಾಯಿತಿ ಶುಲ್ಕ.",
+      "source": "Department of Industrial Training & Employment (DITE Karnataka)",
+      "sourceUrl": "https://kaushalya.karnataka.gov.in"
+    },
+    "entrancePortal": {
+      "name": "Kaushalya Karnataka Portal",
+      "nameKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಪೋರ್ಟಲ್",
+      "url": "https://kaushalya.karnataka.gov.in/",
+      "note": "Centralized ITI admissions.",
+      "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass 10th standard from state or central board.",
+        "descKn": "೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "ITI Turner Course",
+        "titleKn": "ಐಟಿಐ ಟರ್ನರ್ ಕೋರ್ಸ್",
+        "desc": "2 years structured practical workshop training under NCVT / DGT curriculum.",
+        "descKn": "ಎನ್‌ಸಿವಿಟಿ ಪಠ್ಯಕ್ರಮದಡಿ 2 ವರ್ಷಗಳ ಪ್ರಾಯೋಗಿಕ ವರ್ಕ್‌ಶಾಪ್ ತರಬೇತಿ."
+      },
+      {
+        "step": 3,
+        "title": "AITT & National Trade Certificate (NTC)",
+        "titleKn": "ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC)",
+        "desc": "Clear All India Trade Test (AITT) to earn recognized NTC qualification.",
+        "descKn": "ಎಐಟಿಟಿ ಪರೀಕ್ಷೆ ಪಾಸು ಮಾಡಿ ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC) ಪಡೆಯಿರಿ."
+      },
+      {
+        "step": 4,
+        "title": "National Apprenticeship (NAPS)",
+        "titleKn": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ತರಬೇತಿ (NAPS)",
+        "desc": "1-year industry apprenticeship with monthly stipend in BHEL, HAL, KSRTC, or Railways.",
+        "descKn": "ಬಿಎಚ್‌ಇಎಲ್, ಹೆಚ್‌ಎಎಲ್, ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಅಥವಾ ರೈಲ್ವೆಯಲ್ಲಿ ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್."
+      },
+      {
+        "step": 5,
+        "title": "Technician Career or Diploma Lateral Entry",
+        "titleKn": "ತಂತ್ರಜ್ಞ ವೃತ್ತಿ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಪ್ರವೇಶ",
+        "desc": "Join public/private sector as skilled Technician, or enter 2nd Year Polytechnic Diploma.",
+        "descKn": "ಸರ್ಕಾರಿ/ಖಾಸಗಿ ವಲಯದಲ್ಲಿ ನುರಿತ ತಂತ್ರಜ್ಞರಾಗಿ ಅಥವಾ ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷಕ್ಕೆ ನೇರ ಪ್ರವೇಶ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Can specialize in CNC Fanuc / Siemens multi-axis programming.",
+      "Eligible for Apprenticeship in defence aerospace production."
+    ],
+    "alternativeRoutesKn": [
+      "ಸಿಎನ್‌ಸಿ ಫ್ಯಾನುಕ್ / ಸೀಮೆನ್ಸ್ ಪ್ರೋಗ್ರಾಮಿಂಗ್‌ನಲ್ಲಿ ಪರಿಣತಿ.",
+      "ರಕ್ಷಣಾ ಏರೋಸ್ಪೇಸ್ ಉತ್ಪಾದನೆಯಲ್ಲಿ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್."
+    ]
+  },
+  {
+    "id": "iti-machinist",
+    "name": "ITI Machinist Trade",
+    "nameKn": "ಐಟಿಐ ಮಶಿನಿಸ್ಟ್ ಟ್ರೇಡ್",
+    "level": "after_10th",
+    "category": "skill",
+    "pathGroup": "skill",
+    "pathGroupKn": "ಕೌಶಲ್ಯ ಮತ್ತು ಉದ್ಯೋಗ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Science",
+      "Mathematics"
+    ],
+    "requiresMaths": false,
+    "requiresBiology": false,
+    "duration": "2 Years (4 Semesters)",
+    "durationKn": "೨ ವರ್ಷಗಳು (೪ ಸೆಮಿಸ್ಟರ್‌ಗಳು)",
+    "eligibility": "Pass in 10th (SSLC) with Science and Mathematics.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ (SSLC) ವಿಜ್ಞಾನ ಮತ್ತು ಗಣಿತದೊಂದಿಗೆ ಉತ್ತೀರ್ಣತೆ.",
+    "entranceExam": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "entranceExams": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamsKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "demandTag": "none",
+    "demandReason": "Machinists operate milling machines, shapers, slotters and precision surface grinders required in Peenya and Bommasandra industrial estates.",
+    "demandReasonKn": "ಪೀಣ್ಯ ಮತ್ತು ಬೊಮ್ಮಸಂದ್ರ ಕೈಗಾರಿಕಾ ಪ್ರದೇಶಗಳಲ್ಲಿ ಮಿಲ್ಲಿಂಗ್ ಮತ್ತು ಗ್ರೈಂಡಿಂಗ್ ಯಂತ್ರ ತಂತ್ರಜ್ಞರಿಗೆ ಸದಾ ಅವಕಾಶ.",
+    "overview": "Milling machines, shapers, slotters, planers, surface grinders, cylindrical grinders, gear cutting, and CNC machining centers.",
+    "overviewKn": "ಮಿಲ್ಲಿಂಗ್ ಮಶಿನ್‌ಗಳು, ಶೇಪರ್, ಗ್ರೈಂಡರ್, ಗೇರ್ ಕಟಿಂಗ್ ಮತ್ತು ಸಿಎನ್‌ಸಿ ವರ್ಟಿಕಲ್ ಮಶಿನಿಂಗ್ ಸೆಂಟರ್‌ಗಳ (VMC) ಪ್ರಾಯೋಗಿಕ ತರಬೇತಿ.",
+    "whatYouStudy": "Shaping & Slotting, Milling (Spur/Helical Gear cutting), Precision Grinding, CNC Milling (VMC) Programming, Coordinate Measuring Machine (CMM).",
+    "whatYouStudyKn": "ಮಿಲ್ಲಿಂಗ್ ಪ್ರಕ್ರಿಯೆಗಳು, ಗೇರ್ ತಯಾರಿಕೆ, ಸಿಲಿಂಡ್ರಿಕಲ್ ಗ್ರೈಂಡಿಂಗ್ ಮತ್ತು ವಿಎಂಸಿ (VMC) ಸಿಎನ್‌ಸಿ ಪ್ರೋಗ್ರಾಮಿಂಗ್.",
+    "coreSubjects": "Machinist Theory, Machine Tool Practical, Workshop Calculation, Engineering Drawing",
+    "coreSubjectsKn": "ಮಶಿನಿಸ್ಟ್ ಥಿಯರಿ, ಮಶಿನ್ ಟೂಲ್ ಪ್ರಾಕ್ಟಿಕಲ್, ವರ್ಕ್‌ಶಾಪ್ ಗಣಿತ",
+    "jobsAfter": [
+      "Machinist in HAL, ISRO, Titan Precision Engineering, Bosch, Indian Railways",
+      "VMC / CNC Machine Operator, Tool Room Specialist"
+    ],
+    "jobsAfterKn": [
+      "ಹೆಚ್‌ಎಎಲ್, ಇಸ್ರೋ, ಟೈಟಾನ್ ಪ್ರಿಸಿಷನ್ ಮತ್ತು ಬಾಷ್ ಸಂಸ್ಥೆಗಳಲ್ಲಿ ಮಶಿನಿಸ್ಟ್",
+      "ಸಿಎನ್‌ಸಿ ವಿಎಂಸಿ ಆಪರೇಟರ್, ಟೂಲ್ ರೂಂ ತಂತ್ರಜ್ಞ"
+    ],
+    "startingSalary": "₹2.2 - 4.2 LPA / PSU Technician Scale",
+    "startingSalaryKn": "ವಾರ್ಷಿಕ ₹೨.೨ - ೪.೨ ಲಕ್ಷ / ಪಿಎಸ್‌ಯು ವೇತನ ಶ್ರೇಣಿ",
+    "higherStudies": "Lateral entry to 2nd year Polytechnic Diploma in Mechanical / Tool & Die Engineering.",
+    "higherStudiesKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷದ ಮೆಕ್ಯಾನಿಕಲ್ / ಟೂಲ್ & ಡೈ ಡಿಪ್ಲೊಮಾಗೆ ನೇರ ಪ್ರವೇಶ.",
+    "interestTags": [
+      "machines",
+      "maths"
+    ],
+    "image": "assets/images/polytechnic-workshop.jpg",
+    "imageCredit": "Photo by Science in HD on Unsplash",
+    "imageAlt": "Milling machine cutting metal gear teeth with coolant spray",
+    "smallFeeNote": {
+      "govtText": "₹1,200 - ₹2,500/total",
+      "govtTextKn": "₹೧,೨೦೦ - ₹೨,೫೦೦/ಒಟ್ಟು",
+      "privateText": "₹18,000 - ₹35,000/yr",
+      "privateTextKn": "₹೧೮,೦೦೦ - ₹೩೫,೦೦೦/ವರ್ಷ",
+      "note": "Govt ITI benefits apply.",
+      "noteKn": "ಸರ್ಕಾರಿ ಐಟಿಐಗಳಲ್ಲಿ ರಿಯಾಯಿತಿ ಶುಲ್ಕ.",
+      "source": "Department of Industrial Training & Employment (DITE Karnataka)",
+      "sourceUrl": "https://kaushalya.karnataka.gov.in"
+    },
+    "entrancePortal": {
+      "name": "Kaushalya Karnataka Portal",
+      "nameKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಪೋರ್ಟಲ್",
+      "url": "https://kaushalya.karnataka.gov.in/",
+      "note": "Centralized ITI admissions.",
+      "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass 10th standard from state or central board.",
+        "descKn": "೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "ITI Machinist Course",
+        "titleKn": "ಐಟಿಐ ಮಶಿನಿಸ್ಟ್ ಕೋರ್ಸ್",
+        "desc": "2 years structured practical workshop training under NCVT / DGT curriculum.",
+        "descKn": "ಎನ್‌ಸಿವಿಟಿ ಪಠ್ಯಕ್ರಮದಡಿ 2 ವರ್ಷಗಳ ಪ್ರಾಯೋಗಿಕ ವರ್ಕ್‌ಶಾಪ್ ತರಬೇತಿ."
+      },
+      {
+        "step": 3,
+        "title": "AITT & National Trade Certificate (NTC)",
+        "titleKn": "ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC)",
+        "desc": "Clear All India Trade Test (AITT) to earn recognized NTC qualification.",
+        "descKn": "ಎಐಟಿಟಿ ಪರೀಕ್ಷೆ ಪಾಸು ಮಾಡಿ ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC) ಪಡೆಯಿರಿ."
+      },
+      {
+        "step": 4,
+        "title": "National Apprenticeship (NAPS)",
+        "titleKn": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ತರಬೇತಿ (NAPS)",
+        "desc": "1-year industry apprenticeship with monthly stipend in BHEL, HAL, KSRTC, or Railways.",
+        "descKn": "ಬಿಎಚ್‌ಇಎಲ್, ಹೆಚ್‌ಎಎಲ್, ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಅಥವಾ ರೈಲ್ವೆಯಲ್ಲಿ ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್."
+      },
+      {
+        "step": 5,
+        "title": "Technician Career or Diploma Lateral Entry",
+        "titleKn": "ತಂತ್ರಜ್ಞ ವೃತ್ತಿ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಪ್ರವೇಶ",
+        "desc": "Join public/private sector as skilled Technician, or enter 2nd Year Polytechnic Diploma.",
+        "descKn": "ಸರ್ಕಾರಿ/ಖಾಸಗಿ ವಲಯದಲ್ಲಿ ನುರಿತ ತಂತ್ರಜ್ಞರಾಗಿ ಅಥವಾ ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷಕ್ಕೆ ನೇರ ಪ್ರವೇಶ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Can transition to GTTC Tool & Die Making or advanced CAD/CAM Mastercam certification.",
+      "Eligible for Railway ALP and DRDO technician examinations."
+    ],
+    "alternativeRoutesKn": [
+      "ಜಿಟಿಟಿಸಿ ಅಥವಾ ಮಾಸ್ಟರ್‌ಕ್ಯಾಮ್ (Mastercam) ಸಿಎನ್‌ಸಿ ಸರ್ಟಿಫಿಕೇಶನ್‌ಗೆ ಮುಂದುವರಿಕೆ.",
+      "ರೈಲ್ವೆ ಎಎಲ್‌ಪಿ ಮತ್ತು ಡಿಆರ್‌ಡಿಒ ಪರೀಕ್ಷೆಗಳಿಗೆ ಅರ್ಹತೆ."
+    ]
+  },
+  {
+    "id": "iti-draughtsman-civil",
+    "name": "ITI Draughtsman (Civil)",
+    "nameKn": "ಐಟಿಐ ಡ್ರಾಫ್ಟ್ಸ್‌ಮನ್ (ಸಿವಿಲ್)",
+    "level": "after_10th",
+    "category": "skill",
+    "pathGroup": "skill",
+    "pathGroupKn": "ಕೌಶಲ್ಯ ಮತ್ತು ಉದ್ಯೋಗ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Science",
+      "Mathematics"
+    ],
+    "requiresMaths": false,
+    "requiresBiology": false,
+    "duration": "2 Years (4 Semesters)",
+    "durationKn": "೨ ವರ್ಷಗಳು (೪ ಸೆಮಿಸ್ಟರ್‌ಗಳು)",
+    "eligibility": "Pass in 10th (SSLC) with Science and Mathematics.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ (SSLC) ವಿಜ್ಞಾನ ಮತ್ತು ಗಣಿತದೊಂದಿಗೆ ಉತ್ತೀರ್ಣತೆ.",
+    "entranceExam": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "entranceExams": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamsKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "demandTag": "none",
+    "demandReason": "PWD, Irrigation, Town Planning authorities and private builders hire certified AutoCAD draftsmen for municipal approval plans.",
+    "demandReasonKn": "ಪಿಡಬ್ಲ್ಯೂಡಿ, ನೀರಾವರಿ, ನಗರಾಭಿವೃದ್ಧಿ ಮತ್ತು ಬಿಲ್ಡರ್ಸ್‌ಗಳಲ್ಲಿ ಆಟೋಕ್ಯಾಡ್ ಸಿವಿಲ್ ನಕ್ಷೆ ತಯಾರಕರಿಗೆ ನಿರಂತರ ಬೇಡಿಕೆ.",
+    "overview": "Architectural and civil engineering drawing, site surveying, building plan approval drawings, 2D/3D AutoCAD, structural detailing, and building estimation.",
+    "overviewKn": "ಕಟ್ಟಡಗಳ ಸಿವಿಲ್ ನಕ್ಷೆ ತಯಾರಿಕೆ, ಆಟೋಕ್ಯಾಡ್ 2D/3D, ಸರ್ವೆ, ಸ್ಟ್ರಕ್ಚರಲ್ ಡೀಟೇಲಿಂಗ್ ಮತ್ತು ಅಂದಾಜು ಪಟ್ಟಿ ತಯಾರಿಕೆಯ ತರಬೇತಿ.",
+    "whatYouStudy": "Building Drawing, Surveying with Chain/Compass/Theodolite, RCC Detailing, Road & Bridge Drawing, AutoCAD, Building Bye-Laws, Quantity Estimation.",
+    "whatYouStudyKn": "ಕಟ್ಟಡ ರೇಖಾಚಿತ್ರ, ಸರ್ವೆ, ಆರ್‌ಸಿಸಿ ಡೀಟೇಲಿಂಗ್, ರಸ್ತೆ/ಸೇತುವೆ ನಕ್ಷೆ, ಆಟೋಕ್ಯಾಡ್ ಮತ್ತು ಅಂದಾಜು ವೆಚ್ಚ ಲೆಕ್ಕಾಚಾರ.",
+    "coreSubjects": "Draughtsman Civil Theory, AutoCAD Practical, Surveying, Workshop Calculation",
+    "coreSubjectsKn": "ಡ್ರಾಫ್ಟ್ಸ್‌ಮನ್ ಸಿವಿಲ್ ಥಿಯರಿ, ಆಟೋಕ್ಯಾಡ್ ಲ್ಯಾಬ್, ಸರ್ವೆ, ಗಣಿತ",
+    "jobsAfter": [
+      "Draughtsman Grade-III / Tracer in PWD, RDPR, Irrigation, BBMP, BDA",
+      "CAD Technician in Architectural Firms, Survey Assistant, Building Plan Consultant"
+    ],
+    "jobsAfterKn": [
+      "ಪಿಡಬ್ಲ್ಯೂಡಿ, ನೀರಾವರಿ ಮತ್ತು ಬಿಬಿಎಂಪಿಯಲ್ಲಿ ಡ್ರಾಫ್ಟ್ಸ್‌ಮನ್ / ಟ್ರೇಸರ್",
+      "ಆರ್ಕಿಟೆಕ್ಚರ್ ಸಂಸ್ಥೆಗಳಲ್ಲಿ ಸಿಎಡಿ ಟೆಕ್ನಿಷಿಯನ್, ಲೈಸೆನ್ಸ್‌ಡ್ ಬಿಲ್ಡಿಂಗ್ ಪ್ಲಾನರ್"
+    ],
+    "startingSalary": "₹2.2 - 3.8 LPA / Govt Draughtsman Pay Scale",
+    "startingSalaryKn": "ವಾರ್ಷಿಕ ₹೨.೨ - ೩.೮ ಲಕ್ಷ / ಸರ್ಕಾರಿ ವೇತನ ಶ್ರೇಣಿ",
+    "higherStudies": "Direct lateral entry to 2nd year Polytechnic Diploma in Civil Engineering.",
+    "higherStudiesKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷದ ಸಿವಿಲ್ ಇಂಜಿನಿಯರಿಂಗ್ ಡಿಪ್ಲೊಮಾಗೆ ನೇರ ಪ್ರವೇಶ.",
+    "interestTags": [
+      "drawing-design",
+      "maths"
+    ],
+    "image": "assets/images/design-creative.jpg",
+    "imageCredit": "Photo by Med Badr Chemmaoui on Unsplash",
+    "imageAlt": "Architectural CAD civil construction structural blueprint drafting",
+    "smallFeeNote": {
+      "govtText": "₹1,200 - ₹2,500/total",
+      "govtTextKn": "₹೧,೨೦೦ - ₹೨,೫೦೦/ಒಟ್ಟು",
+      "privateText": "₹15,000 - ₹30,000/yr",
+      "privateTextKn": "₹೧೫,೦೦೦ - ₹೩೦,೦೦೦/ವರ್ಷ",
+      "note": "Govt ITI benefits apply.",
+      "noteKn": "ಸರ್ಕಾರಿ ಐಟಿಐಗಳಲ್ಲಿ ರಿಯಾಯಿತಿ ಶುಲ್ಕ.",
+      "source": "Department of Industrial Training & Employment (DITE Karnataka)",
+      "sourceUrl": "https://kaushalya.karnataka.gov.in"
+    },
+    "entrancePortal": {
+      "name": "Kaushalya Karnataka Portal",
+      "nameKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಪೋರ್ಟಲ್",
+      "url": "https://kaushalya.karnataka.gov.in/",
+      "note": "Centralized ITI admissions.",
+      "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass 10th standard from state or central board.",
+        "descKn": "೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "ITI Draughtsman Civil Course",
+        "titleKn": "ಐಟಿಐ ಡ್ರಾಫ್ಟ್ಸ್‌ಮನ್ ಸಿವಿಲ್ ಕೋರ್ಸ್",
+        "desc": "2 years structured practical workshop training under NCVT / DGT curriculum.",
+        "descKn": "ಎನ್‌ಸಿವಿಟಿ ಪಠ್ಯಕ್ರಮದಡಿ 2 ವರ್ಷಗಳ ಪ್ರಾಯೋಗಿಕ ವರ್ಕ್‌ಶಾಪ್ ತರಬೇತಿ."
+      },
+      {
+        "step": 3,
+        "title": "AITT & National Trade Certificate (NTC)",
+        "titleKn": "ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC)",
+        "desc": "Clear All India Trade Test (AITT) to earn recognized NTC qualification.",
+        "descKn": "ಎಐಟಿಟಿ ಪರೀಕ್ಷೆ ಪಾಸು ಮಾಡಿ ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC) ಪಡೆಯಿರಿ."
+      },
+      {
+        "step": 4,
+        "title": "National Apprenticeship (NAPS)",
+        "titleKn": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ತರಬೇತಿ (NAPS)",
+        "desc": "1-year industry apprenticeship with monthly stipend in BHEL, HAL, KSRTC, or Railways.",
+        "descKn": "ಬಿಎಚ್‌ಇಎಲ್, ಹೆಚ್‌ಎಎಲ್, ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಅಥವಾ ರೈಲ್ವೆಯಲ್ಲಿ ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್."
+      },
+      {
+        "step": 5,
+        "title": "Technician Career or Diploma Lateral Entry",
+        "titleKn": "ತಂತ್ರಜ್ಞ ವೃತ್ತಿ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಪ್ರವೇಶ",
+        "desc": "Join public/private sector as skilled Technician, or enter 2nd Year Polytechnic Diploma.",
+        "descKn": "ಸರ್ಕಾರಿ/ಖಾಸಗಿ ವಲಯದಲ್ಲಿ ನುರಿತ ತಂತ್ರಜ್ಞರಾಗಿ ಅಥವಾ ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷಕ್ಕೆ ನೇರ ಪ್ರವೇಶ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Can apply for Municipal Building Licensee permission to sign residential building plans.",
+      "Can transition to GIS Mapping or Architecture Assistantship."
+    ],
+    "alternativeRoutesKn": [
+      "ಪಾಲಿಕೆಗಳಲ್ಲಿ ಕಟ್ಟಡ ನಕ್ಷೆ ಅನುಮೋದನೆಗೆ ಲೈಸೆನ್ಸ್‌ಡ್ ಪ್ಲಾನರ್ ಆಗಿ ನೋಂದಣಿ.",
+      "ಜಿಐಎಸ್ ಮ್ಯಾಪಿಂಗ್ ಅಥವಾ ಆರ್ಕಿಟೆಕ್ಚರ್‌ಗೆ ಮುಂದುವರಿಯಬಹುದು."
+    ]
+  },
+  {
+    "id": "iti-draughtsman-mechanical",
+    "name": "ITI Draughtsman (Mechanical)",
+    "nameKn": "ಐಟಿಐ ಡ್ರಾಫ್ಟ್ಸ್‌ಮನ್ (ಮೆಕ್ಯಾನಿಕಲ್)",
+    "level": "after_10th",
+    "category": "skill",
+    "pathGroup": "skill",
+    "pathGroupKn": "ಕೌಶಲ್ಯ ಮತ್ತು ಉದ್ಯೋಗ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Science",
+      "Mathematics"
+    ],
+    "requiresMaths": false,
+    "requiresBiology": false,
+    "duration": "2 Years (4 Semesters)",
+    "durationKn": "೨ ವರ್ಷಗಳು (೪ ಸೆಮಿಸ್ಟರ್‌ಗಳು)",
+    "eligibility": "Pass in 10th (SSLC) with Science and Mathematics.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ (SSLC) ವಿಜ್ಞಾನ ಮತ್ತು ಗಣಿತದೊಂದಿಗೆ ಉತ್ತೀರ್ಣತೆ.",
+    "entranceExam": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "entranceExams": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamsKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "demandTag": "none",
+    "demandReason": "Mechanical drafting, 3D solid modeling (SolidWorks/Inventor) and machine assembly drawings for manufacturing enterprises.",
+    "demandReasonKn": "ಉತ್ಪಾದನಾ ಸಂಸ್ಥೆಗಳಲ್ಲಿ ಯಂತ್ರೋಪಕರಣಗಳ 3D ಮಾಡೆಲಿಂಗ್ (ಸಾಲಿಡ್‌ವರ್ಕ್ಸ್) ಮತ್ತು ನಕ್ಷೆ ತಯಾರಿಕೆಗೆ ಬೇಡಿಕೆ.",
+    "overview": "Machine component drawing, assembly and disassembly drawings, limits, fits and tolerances, SolidWorks / AutoCAD 3D modeling.",
+    "overviewKn": "ಯಂತ್ರಗಳ ಬಿಡಿಭಾಗಗಳ ರೇಖಾಚಿತ್ರ, 3D ಸಾಲಿಡ್ ಮಾಡೆಲಿಂಗ್, ಅಸೆಂಬ್ಲಿ ಡ್ರಾಯಿಂಗ್ ಮತ್ತು ಮೆಕ್ಯಾನಿಕಲ್ ಡ್ರಾಫ್ಟಿಂಗ್ ತರಬೇತಿ.",
+    "whatYouStudy": "Machine Drawing, Fasteners, Gears, Bearings, Couplings, Assembly Drawing, 2D AutoCAD, 3D CAD Modeling (SolidWorks/Catia).",
+    "whatYouStudyKn": "ಮಶಿನ್ ಡ್ರಾಯಿಂಗ್, ಗೇರ್‌ಗಳು, ಬೇರಿಂಗ್‌ಗಳು, ಆಟೋಕ್ಯಾಡ್ ಮತ್ತು 3D ಸಾಲಿಡ್‌ವರ್ಕ್ಸ್ ಮಾಡೆಲಿಂಗ್.",
+    "coreSubjects": "Mechanical Drafting Theory, CAD Lab Practical, Machine Design basics, Workshop Math",
+    "coreSubjectsKn": "ಮೆಕ್ಯಾನಿಕಲ್ ಡ್ರಾಫ್ಟಿಂಗ್, ಸಿಎಡಿ ಲ್ಯಾಬ್, ಯಂತ್ರ ವಿನ್ಯಾಸ, ವರ್ಕ್‌ಶಾಪ್ ಗಣಿತ",
+    "jobsAfter": [
+      "Mechanical CAD Draftsman in HAL, ISRO, DRDO, Automotive Ancillary Units",
+      "3D CAD Modeler, Design Assistant in tooling and machine manufacturing firms"
+    ],
+    "jobsAfterKn": [
+      "ಹೆಚ್‌ಎಎಲ್, ಇಸ್ರೋ ಮತ್ತು ಆಟೋಮೊಬೈಲ್ ಸಂಸ್ಥೆಗಳಲ್ಲಿ ಮೆಕ್ಯಾನಿಕಲ್ ಸಿಎಡಿ ಡ್ರಾಫ್ಟ್ಸ್‌ಮನ್",
+      "3D ಸಿಎಡಿ ಮಾಡೆಲರ್, ಯಂತ್ರ ವಿನ್ಯಾಸ ಸಹಾಯಕ"
+    ],
+    "startingSalary": "₹2.2 - 4.0 LPA / Technical Scale",
+    "startingSalaryKn": "ವಾರ್ಷಿಕ ₹೨.೨ - ೪.೦ ಲಕ್ಷ / ತಾಂತ್ರಿಕ ವೇತನ ಶ್ರೇಣಿ",
+    "higherStudies": "Direct lateral entry to 2nd year Polytechnic Diploma in Mechanical Engineering.",
+    "higherStudiesKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷದ ಮೆಕ್ಯಾನಿಕಲ್ ಇಂಜಿನಿಯರಿಂಗ್ ಡಿಪ್ಲೊಮಾಗೆ ನೇರ ಪ್ರವೇಶ.",
+    "interestTags": [
+      "drawing-design",
+      "machines"
+    ],
+    "image": "assets/images/polytechnic-workshop.jpg",
+    "imageCredit": "Photo by Science in HD on Unsplash",
+    "imageAlt": "Mechanical CAD gear mechanism 3D modeling blueprint on workstation",
+    "smallFeeNote": {
+      "govtText": "₹1,200 - ₹2,500/total",
+      "govtTextKn": "₹೧,೨೦೦ - ₹೨,೫೦೦/ಒಟ್ಟು",
+      "privateText": "₹15,000 - ₹30,000/yr",
+      "privateTextKn": "₹೧೫,೦೦೦ - ₹೩೦,೦೦೦/ವರ್ಷ",
+      "note": "Govt ITI benefits apply.",
+      "noteKn": "ಸರ್ಕಾರಿ ಐಟಿಐಗಳಲ್ಲಿ ರಿಯಾಯಿತಿ ಶುಲ್ಕ.",
+      "source": "Department of Industrial Training & Employment (DITE Karnataka)",
+      "sourceUrl": "https://kaushalya.karnataka.gov.in"
+    },
+    "entrancePortal": {
+      "name": "Kaushalya Karnataka Portal",
+      "nameKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಪೋರ್ಟಲ್",
+      "url": "https://kaushalya.karnataka.gov.in/",
+      "note": "Centralized ITI admissions.",
+      "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass 10th standard from state or central board.",
+        "descKn": "೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "ITI Draughtsman Mechanical Course",
+        "titleKn": "ಐಟಿಐ ಡ್ರಾಫ್ಟ್ಸ್‌ಮನ್ ಮೆಕ್ಯಾನಿಕಲ್ ಕೋರ್ಸ್",
+        "desc": "2 years structured practical workshop training under NCVT / DGT curriculum.",
+        "descKn": "ಎನ್‌ಸಿವಿಟಿ ಪಠ್ಯಕ್ರಮದಡಿ 2 ವರ್ಷಗಳ ಪ್ರಾಯೋಗಿಕ ವರ್ಕ್‌ಶಾಪ್ ತರಬೇತಿ."
+      },
+      {
+        "step": 3,
+        "title": "AITT & National Trade Certificate (NTC)",
+        "titleKn": "ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC)",
+        "desc": "Clear All India Trade Test (AITT) to earn recognized NTC qualification.",
+        "descKn": "ಎಐಟಿಟಿ ಪರೀಕ್ಷೆ ಪಾಸು ಮಾಡಿ ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC) ಪಡೆಯಿರಿ."
+      },
+      {
+        "step": 4,
+        "title": "National Apprenticeship (NAPS)",
+        "titleKn": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ತರಬೇತಿ (NAPS)",
+        "desc": "1-year industry apprenticeship with monthly stipend in BHEL, HAL, KSRTC, or Railways.",
+        "descKn": "ಬಿಎಚ್‌ಇಎಲ್, ಹೆಚ್‌ಎಎಲ್, ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಅಥವಾ ರೈಲ್ವೆಯಲ್ಲಿ ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್."
+      },
+      {
+        "step": 5,
+        "title": "Technician Career or Diploma Lateral Entry",
+        "titleKn": "ತಂತ್ರಜ್ಞ ವೃತ್ತಿ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಪ್ರವೇಶ",
+        "desc": "Join public/private sector as skilled Technician, or enter 2nd Year Polytechnic Diploma.",
+        "descKn": "ಸರ್ಕಾರಿ/ಖಾಸಗಿ ವಲಯದಲ್ಲಿ ನುರಿತ ತಂತ್ರಜ್ಞರಾಗಿ ಅಥವಾ ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷಕ್ಕೆ ನೇರ ಪ್ರವೇಶ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Can progress to 3D Product Design, Tool Design, or Reverse Engineering.",
+      "Eligible for Railway Carriage & Wagon technician roles."
+    ],
+    "alternativeRoutesKn": [
+      "3D ಪ್ರಾಡಕ್ಟ್ ಡಿಸೈನ್ ಅಥವಾ ಟೂಲ್ ಡಿಸೈನ್‌ಗೆ ಮುಂದುವರಿಕೆ.",
+      "ರೈಲ್ವೆ ಕ್ಯಾರೇಜ್ & ವ್ಯಾಗನ್ ತಂತ್ರಜ್ಞ ಹುದ್ದೆಗಳಿಗೆ ಅರ್ಹತೆ."
+    ]
+  },
+  {
+    "id": "iti-electronic-mechanic",
+    "name": "ITI Electronic Mechanic Trade",
+    "nameKn": "ಐಟಿಐ ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಮೆಕ್ಯಾನಿಕ್ ಟ್ರೇಡ್",
+    "level": "after_10th",
+    "category": "skill",
+    "pathGroup": "skill",
+    "pathGroupKn": "ಕೌಶಲ್ಯ ಮತ್ತು ಉದ್ಯೋಗ",
+    "allowedStreams": [
+      "science",
+      "commerce",
+      "arts"
+    ],
+    "requiredSubjects": [
+      "Science",
+      "Mathematics"
+    ],
+    "requiresMaths": false,
+    "requiresBiology": false,
+    "duration": "2 Years (4 Semesters)",
+    "durationKn": "೨ ವರ್ಷಗಳು (೪ ಸೆಮಿಸ್ಟರ್‌ಗಳು)",
+    "eligibility": "Pass in 10th (SSLC) with Science and Mathematics.",
+    "eligibilityKn": "೧೦ನೇ ತರಗತಿ (SSLC) ವಿಜ್ಞಾನ ಮತ್ತು ಗಣಿತದೊಂದಿಗೆ ಉತ್ತೀರ್ಣತೆ.",
+    "entranceExam": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "entranceExams": "Direct 10th Merit Admission via Kaushalya Karnataka",
+    "entranceExamsKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮೂಲಕ ೧೦ನೇ ಮೆರಿಟ್ ನೇರ ಪ್ರವೇಶ",
+    "demandTag": "popular",
+    "demandReason": "Huge recruitment in BEL, ISRO, defense electronics production, and electronic consumer goods manufacturing.",
+    "demandReasonKn": "ಬಿಇಎಲ್, ಇಸ್ರೋ ಮತ್ತು ಗ್ರಾಹಕ ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಉತ್ಪಾದನಾ ಸಂಸ್ಥೆಗಳಲ್ಲಿ ಸರ್ಕ್ಯೂಟ್ ಟೆಕ್ನಿಷಿಯನ್‌ಗಳಿಗೆ ಹೆಚ್ಚಿನ ಉದ್ಯೋಗಾವಕಾಶ.",
+    "overview": "Soldering, SMD rework, PCB assembly, testing of audio/video systems, power supplies (SMPS/UPS), microcontrollers, and communication equipment.",
+    "overviewKn": "ಪಿಸಿಬಿ ಅಸೆಂಬ್ಲಿ, ಸಾಲ್ಡರಿಂಗ್, ಎಸ್‌ಎಂಡಿ (SMD) ಕಾಂಪೊನೆಂಟ್ಸ್, ಎಸ್‌ಎಂಪಿಸಿ ಪವರ್ ಸಪ್ಲೈ, ಮೈಕ್ರೋಕಂಟ್ರೋಲರ್ ಮತ್ತು ಕಮ್ಯುನಿಕೇಷನ್ ಸಾಧನಗಳ ರಿಪೇರಿ ತರಬೇತಿ.",
+    "whatYouStudy": "Active & Passive Components, Soldering & De-soldering, Power Supplies, Digital Electronics, Microcontrollers, Fiber Optics, CCTV & Security Systems.",
+    "whatYouStudyKn": "ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಕಾಂಪೊನೆಂಟ್ಸ್, ಸಾಲ್ಡರಿಂಗ್, ಡಿಜಿಟಲ್ ಸರ್ಕ್ಯೂಟ್‌ಗಳು, ಸಿಸಿಟಿವಿ ಅಳವಡಿಕೆ ಮತ್ತು ಆಪ್ಟಿಕಲ್ ಫೈಬರ್ ತಂತ್ರಜ್ಞಾನ.",
+    "coreSubjects": "Electronic Theory, Trade Practical, Digital Circuits Lab, Safety Regulations",
+    "coreSubjectsKn": "ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಥಿಯರಿ, ಪ್ರಾಕ್ಟಿಕಲ್ ಲ್ಯಾಬ್, ಡಿಜಿಟಲ್ ಸರ್ಕ್ಯೂಟ್ಸ್, ಸುರಕ್ಷತಾ ಕ್ರಮಗಳು",
+    "jobsAfter": [
+      "Electronic Technician in BEL, ISRO, DRDO, BSNL, Indian Railways (Signal & Telecom)",
+      "SMD Assembly Line Operator, CCTV & Security System Engineer, Medical Equipment Technician"
+    ],
+    "jobsAfterKn": [
+      "ಬಿಇಎಲ್, ಇಸ್ರೋ ಮತ್ತು ಭಾರತೀಯ ರೈಲ್ವೆ (ಸಿಗ್ನಲ್ & ಟೆಲಿಕಾಂ) ನಲ್ಲಿ ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಟೆಕ್ನಿಷಿಯನ್",
+      "ಸಿಸಿಟಿವಿ ಮತ್ತು ಭದ್ರತಾ ವ್ಯವಸ್ಥೆಗಳ ಇಂಜಿನಿಯರ್, ವೈದ್ಯಕೀಯ ಉಪಕರಣಗಳ ತಂತ್ರಜ್ಞ"
+    ],
+    "startingSalary": "₹2.2 - 4.2 LPA / Defense PSU Technical Scale",
+    "startingSalaryKn": "ವಾರ್ಷಿಕ ₹೨.೨ - ೪.೨ ಲಕ್ಷ / ಪಿಎಸ್‌ಯು ವೇತನ ಶ್ರೇಣಿ",
+    "higherStudies": "Direct lateral entry to 2nd year Polytechnic Diploma in Electronics & Communication (ECE).",
+    "higherStudiesKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷದ ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ & ಕಮ್ಯುನಿಕೇಷನ್ (ECE) ಡಿಪ್ಲೊಮಾಗೆ ನೇರ ಪ್ರವೇಶ.",
+    "interestTags": [
+      "computers",
+      "machines"
+    ],
+    "image": "assets/images/engineering-tech.jpg",
+    "imageCredit": "Photo by Clément H on Unsplash",
+    "imageAlt": "Soldering electronic circuit board components with precision iron",
+    "smallFeeNote": {
+      "govtText": "₹1,200 - ₹2,500/total",
+      "govtTextKn": "₹೧,೨೦೦ - ₹೨,೫೦೦/ಒಟ್ಟು",
+      "privateText": "₹18,000 - ₹35,000/yr",
+      "privateTextKn": "₹೧೮,೦೦೦ - ₹೩೫,೦೦೦/ವರ್ಷ",
+      "note": "Govt ITI benefits apply.",
+      "noteKn": "ಸರ್ಕಾರಿ ಐಟಿಐಗಳಲ್ಲಿ ರಿಯಾಯಿತಿ ಶುಲ್ಕ.",
+      "source": "Department of Industrial Training & Employment (DITE Karnataka)",
+      "sourceUrl": "https://kaushalya.karnataka.gov.in"
+    },
+    "entrancePortal": {
+      "name": "Kaushalya Karnataka Portal & BEL",
+      "nameKn": "ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ ಮತ್ತು ಬಿಇಎಲ್",
+      "url": "https://kaushalya.karnataka.gov.in/",
+      "note": "Centralized ITI admissions.",
+      "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
+    },
+    "roadmap": [
+      {
+        "step": 1,
+        "title": "10th Standard (SSLC)",
+        "titleKn": "೧೦ನೇ ತರಗತಿ (SSLC)",
+        "desc": "Pass 10th standard from state or central board.",
+        "descKn": "೧೦ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣರಾಗಿ."
+      },
+      {
+        "step": 2,
+        "title": "ITI Electronic Mechanic Course",
+        "titleKn": "ಐಟಿಐ ಎಲೆಕ್ಟ್ರಾನಿಕ್ ಮೆಕ್ಯಾನಿಕ್ ಕೋರ್ಸ್",
+        "desc": "2 years structured practical workshop training under NCVT / DGT curriculum.",
+        "descKn": "ಎನ್‌ಸಿವಿಟಿ ಪಠ್ಯಕ್ರಮದಡಿ 2 ವರ್ಷಗಳ ಪ್ರಾಯೋಗಿಕ ವರ್ಕ್‌ಶಾಪ್ ತರಬೇತಿ."
+      },
+      {
+        "step": 3,
+        "title": "AITT & National Trade Certificate (NTC)",
+        "titleKn": "ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC)",
+        "desc": "Clear All India Trade Test (AITT) to earn recognized NTC qualification.",
+        "descKn": "ಎಐಟಿಟಿ ಪರೀಕ್ಷೆ ಪಾಸು ಮಾಡಿ ರಾಷ್ಟ್ರೀಯ ವೃತ್ತಿ ಪ್ರಮಾಣಪತ್ರ (NTC) ಪಡೆಯಿರಿ."
+      },
+      {
+        "step": 4,
+        "title": "National Apprenticeship (NAPS)",
+        "titleKn": "ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ತರಬೇತಿ (NAPS)",
+        "desc": "1-year industry apprenticeship with monthly stipend in BHEL, HAL, KSRTC, or Railways.",
+        "descKn": "ಬಿಎಚ್‌ಇಎಲ್, ಹೆಚ್‌ಎಎಲ್, ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಅಥವಾ ರೈಲ್ವೆಯಲ್ಲಿ ಮಾಸಿಕ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್."
+      },
+      {
+        "step": 5,
+        "title": "Technician Career or Diploma Lateral Entry",
+        "titleKn": "ತಂತ್ರಜ್ಞ ವೃತ್ತಿ ಅಥವಾ ಡಿಪ್ಲೊಮಾ ಪ್ರವೇಶ",
+        "desc": "Join public/private sector as skilled Technician, or enter 2nd Year Polytechnic Diploma.",
+        "descKn": "ಸರ್ಕಾರಿ/ಖಾಸಗಿ ವಲಯದಲ್ಲಿ ನುರಿತ ತಂತ್ರಜ್ಞರಾಗಿ ಅಥವಾ ಪಾಲಿಟೆಕ್ನಿಕ್ ೨ನೇ ವರ್ಷಕ್ಕೆ ನೇರ ಪ್ರವೇಶ."
+      }
+    ],
+    "alternativeRoutes": [
+      "Direct pathway to Indian Railway Signal & Telecommunication maintainer posts.",
+      "Can set up independent electronics repair, home automation and CCTV consultancy."
+    ],
+    "alternativeRoutesKn": [
+      "ರೈಲ್ವೆ ಸಿಗ್ನಲ್ & ಟೆಲಿಕಾಂ ಮೇಂಟೆನರ್ ಹುದ್ದೆಗಳಿಗೆ ನೇರ ಪ್ರವೇಶ.",
+      "ಸ್ವಂತ ಸಿಸಿಟಿವಿ ಅಳವಡಿಕೆ ಮತ್ತು ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ ಸರ್ವಿಸ್ ಸಂಸ್ಥೆ ಆರಂಭಿಸಬಹುದು."
+    ]
+  }
+]
