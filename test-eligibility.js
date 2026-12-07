@@ -5,78 +5,12 @@
 
 const fs = require('fs');
 const path = require('path');
+const PathwayEngine = require('./js/engine.js');
 
 const courses = JSON.parse(fs.readFileSync(path.resolve(__dirname, 'data/courses.json'), 'utf8'));
 
 function getEligibleCourses(level, stream, subjects, customList) {
-  const allCourses = customList || courses;
-
-  const is10th = (level === 'after10' || level === 'after_10th' || level === '10th' || level === 'sslc');
-  const is12th = (level === 'after12' || level === 'after_12th' || level === '12th' || level === 'pu');
-
-  if (is10th) {
-    return allCourses.filter(c => c.level === 'after_10th' || c.level === 'after10');
-  }
-
-  const normStream = (stream || 'science').toLowerCase().trim();
-
-  let hasMaths = false;
-  let hasBiology = false;
-  let combination = '';
-
-  if (Array.isArray(subjects)) {
-    hasMaths = subjects.some(s => typeof s === 'string' && /math/i.test(s));
-    hasBiology = subjects.some(s => typeof s === 'string' && /bio/i.test(s));
-  } else if (subjects && typeof subjects === 'object') {
-    combination = (subjects.combination || '').toUpperCase().trim();
-    if (typeof subjects.hasMaths === 'boolean') {
-      hasMaths = subjects.hasMaths;
-    }
-    if (typeof subjects.hasBiology === 'boolean') {
-      hasBiology = subjects.hasBiology;
-    }
-
-    if (combination) {
-      if (combination === 'PCMB') {
-        if (typeof subjects.hasMaths !== 'boolean') hasMaths = true;
-        if (typeof subjects.hasBiology !== 'boolean') hasBiology = true;
-      } else if (['PCMC', 'PCME', 'PCMS'].includes(combination)) {
-        if (typeof subjects.hasMaths !== 'boolean') hasMaths = true;
-        if (typeof subjects.hasBiology !== 'boolean') hasBiology = false;
-      } else if (combination === 'PCB') {
-        if (typeof subjects.hasMaths !== 'boolean') hasMaths = false;
-        if (typeof subjects.hasBiology !== 'boolean') hasBiology = true;
-      }
-    }
-  }
-
-  const after12Courses = allCourses.filter(c => c.level === 'after_12th' || c.level === 'after12');
-
-  return after12Courses.filter(course => {
-    const allowed = course.allowedStreams || ['science', 'commerce', 'arts'];
-
-    if (normStream !== 'any') {
-      if (!allowed.includes(normStream) && !allowed.includes('all')) {
-        return false;
-      }
-    }
-
-    if (course.requiresBiology && !hasBiology) {
-      return false;
-    }
-
-    if (course.requiresMaths && !hasMaths) {
-      return false;
-    }
-
-    if (normStream === 'commerce' || normStream === 'arts') {
-      if ((course.requiresBiology || course.requiresMaths) && !allowed.includes(normStream)) {
-        return false;
-      }
-    }
-
-    return true;
-  });
+  return PathwayEngine.getNextOptions(level, stream, subjects, '', [], customList || courses).eligibleCourses;
 }
 
 // ==========================================

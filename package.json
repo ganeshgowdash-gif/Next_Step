@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js",
-    "test": "node test-pathway-engine.js && node test-eligibility.js",
+    "test": "node test-pathway-engine.js && node test-eligibility.js && node test-required-pathways.js",
     "bundle-data": "node -e \"const fs=require('fs'); const courses=JSON.parse(fs.readFileSync('./data/courses.json')); const colleges=JSON.parse(fs.readFileSync('./data/colleges.json')); const scholarships=JSON.parse(fs.readFileSync('./data/scholarships.json')); const timeline=JSON.parse(fs.readFileSync('./data/timeline.json')); const quiz=JSON.parse(fs.readFileSync('./data/quiz.json')); const faqs=JSON.parse(fs.readFileSync('./data/faqs.json')); const platforms=JSON.parse(fs.readFileSync('./data/platforms.json')); fs.writeFileSync('./js/fallback-data.js', 'window.FALLBACK_DATA = ' + JSON.stringify({courses, colleges, scholarships, timeline, quiz, faqs, platforms}, null, 2) + ';'); console.log('Data bundled successfully!');\""
   },
   "keywords": [

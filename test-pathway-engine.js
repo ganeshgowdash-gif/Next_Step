@@ -50,8 +50,8 @@ assert(commEligibleIds.includes('law-ba-llb'), 'PUC Commerce: Law (BA LLB) is el
 
 // No MBA as an immediate option
 assert(!commEligibleIds.includes('mba-postgraduate'), 'PUC Commerce: MBA is NOT an immediate option');
-const hasMbaInFuture = commRes.futureSteps.some(c => c.id === 'mba-postgraduate');
-assert(hasMbaInFuture, 'PUC Commerce: MBA is present in Future Steps');
+assert(!commRes.futureSteps.some(c => c.educationLevel === 'postgraduate'), 'PUC Commerce: postgraduate courses are not shown as next options');
+assert(!commEligibleIds.some(id => id.startsWith('pu-') || id.startsWith('diploma-') || id === 'polytechnic-lateral-12th'), 'PUC Commerce: no post-10th or Diploma route is recommended');
 
 console.log(`  -> Commerce eligible options: ${commRes.totalEligible}, Future steps: ${commRes.futureSteps.length}\n`);
 
@@ -68,6 +68,7 @@ assert(artsEligibleIds.includes('ba-liberal-arts'), 'PUC Arts: BA Liberal Arts i
 assert(artsEligibleIds.includes('law-ba-llb'), 'PUC Arts: Law (BA LLB) is eligible');
 assert(artsEligibleIds.includes('ba-journalism-media'), 'PUC Arts: Journalism is eligible');
 assert(!artsEligibleIds.includes('mba-postgraduate'), 'PUC Arts: MBA is NOT an immediate option');
+assert(!artsEligibleIds.some(id => id.startsWith('pu-') || id.startsWith('diploma-') || id === 'polytechnic-lateral-12th'), 'PUC Arts: no post-10th or Diploma route is recommended');
 
 console.log(`  -> Arts eligible options: ${artsRes.totalEligible}\n`);
 
@@ -84,6 +85,7 @@ assert(!pcmEligibleIds.includes('mbbs-medicine'), 'PUC Science PCM: MBBS NOT sho
 assert(!pcmEligibleIds.includes('bds-dental'), 'PUC Science PCM: BDS NOT shown');
 assert(!pcmEligibleIds.includes('bsc-nursing'), 'PUC Science PCM: B.Sc Nursing NOT shown');
 assert(!pcmEligibleIds.includes('bsc-biotechnology'), 'PUC Science PCM: B.Sc Biotech NOT shown without Biology');
+assert(!pcmEligibleIds.some(id => id.startsWith('pu-') || id.startsWith('diploma-') || id === 'polytechnic-lateral-12th'), 'PUC Science PCMC: no post-10th or Diploma route is recommended');
 
 console.log(`  -> PCM eligible options: ${pcmRes.totalEligible}\n`);
 

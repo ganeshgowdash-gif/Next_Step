@@ -142,7 +142,17 @@ window.FALLBACK_DATA = {
         "url": "https://pue.karnataka.gov.in",
         "note": "Direct 10th merit admission for PU; leads to KCET & NEET.",
         "noteKn": "೧೦ನೇ ಮೆರಿಟ್ ಆಧಾರದ ನೇರ ಪ್ರವೇಶ; ನಂತರ ಕೆಸಿಇಟಿ ಮತ್ತು ನೀಟ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "higher_secondary",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Bachelor's degree or eligible professional qualification",
+      "eligibilityConditions": "Pass in 10th (SSLC / CBSE / ICSE) with Science and Mathematics."
     },
     {
       "id": "pu-science-pcmc",
@@ -284,7 +294,17 @@ window.FALLBACK_DATA = {
         "url": "https://pue.karnataka.gov.in",
         "note": "Admission is based on 10th marks; leads to KCET & JEE.",
         "noteKn": "೧೦ನೇ ಅಂಕಗಳ ಆಧಾರದಲ್ಲಿ ಪ್ರವೇಶ; ನಂತರ ಕೆಸಿಇಟಿ ಮತ್ತು ಜೆಇಇ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "higher_secondary",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Bachelor's degree or eligible professional qualification",
+      "eligibilityConditions": "Pass in 10th (SSLC / CBSE / ICSE) with Science and Mathematics."
     },
     {
       "id": "pu-science-pcme",
@@ -424,7 +444,17 @@ window.FALLBACK_DATA = {
         "url": "https://pue.karnataka.gov.in",
         "note": "Direct 10th merit admission for PU; leads to KCET.",
         "noteKn": "೧೦ನೇ ಮೆರಿಟ್ ಆಧಾರದ ನೇರ ಪ್ರವೇಶ; ನಂತರ ಕೆಸಿಇಟಿ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "higher_secondary",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Bachelor's degree or eligible professional qualification",
+      "eligibilityConditions": "Pass in 10th (SSLC / CBSE / ICSE) with Science and Mathematics."
     },
     {
       "id": "pu-science-pcms",
@@ -564,7 +594,17 @@ window.FALLBACK_DATA = {
         "url": "https://www.isibang.ac.in/",
         "note": "Direct 10th admission for PU; leads to KCET and ISI Entrance.",
         "noteKn": "೧೦ನೇ ಅಂಕಗಳಿಂದ ಪ್ರವೇಶ; ನಂತರ ಕೆಸಿಇಟಿ ಮತ್ತು ಐಎಸ್‌ಐ ಪರೀಕ್ಷೆಗಳು."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "higher_secondary",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Bachelor's degree or eligible professional qualification",
+      "eligibilityConditions": "Pass in 10th (SSLC / CBSE / ICSE) with Science and Mathematics."
     },
     {
       "id": "pu-commerce-ceba",
@@ -696,7 +736,17 @@ window.FALLBACK_DATA = {
         "url": "https://www.icai.org/",
         "note": "Direct 10th admission for PU; register with ICAI for CA Foundation.",
         "noteKn": "೧೦ನೇ ಅಂಕಗಳಿಂದ ನೇರ ಪ್ರವೇಶ; ಸಿಎ ಫೌಂಡೇಶನ್‌ಗೆ ಐಸಿಎಐ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನೋಂದಣಿ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "higher_secondary",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Bachelor's degree or eligible professional qualification",
+      "eligibilityConditions": "Pass in 10th (SSLC / CBSE / ICSE) from any recognized board."
     },
     {
       "id": "pu-commerce-seba",
@@ -827,7 +877,17 @@ window.FALLBACK_DATA = {
         "url": "https://icmai.in/",
         "note": "Direct 10th admission for PU; register with ICMAI / ICAI.",
         "noteKn": "೧೦ನೇ ಅಂಕಗಳಿಂದ ನೇರ ಪ್ರವೇಶ; ಸಿಎಂಎ ಮತ್ತು ಸಿಎಗೆ ನೋಂದಣಿ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "higher_secondary",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Bachelor's degree or eligible professional qualification",
+      "eligibilityConditions": "Pass in 10th (SSLC / CBSE / ICSE) from any recognized board."
     },
     {
       "id": "pu-commerce-ebac",
@@ -958,7 +1018,17 @@ window.FALLBACK_DATA = {
         "url": "https://pue.karnataka.gov.in",
         "note": "Direct 10th admission for PU.",
         "noteKn": "೧೦ನೇ ಅಂಕಗಳ ಮೆರಿಟ್ ಆಧಾರದಲ್ಲಿ ನೇರ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "higher_secondary",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Bachelor's degree or eligible professional qualification",
+      "eligibilityConditions": "Pass in 10th (SSLC / CBSE / ICSE) from any recognized board."
     },
     {
       "id": "pu-commerce-meba",
@@ -1089,7 +1159,17 @@ window.FALLBACK_DATA = {
         "url": "https://pue.karnataka.gov.in",
         "note": "Direct 10th admission for PU.",
         "noteKn": "೧೦ನೇ ಅಂಕಗಳ ಆಧಾರದಲ್ಲಿ ನೇರ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "higher_secondary",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Bachelor's degree or eligible professional qualification",
+      "eligibilityConditions": "Pass in 10th (SSLC / CBSE / ICSE) from any recognized board."
     },
     {
       "id": "pu-arts-heps",
@@ -1221,7 +1301,17 @@ window.FALLBACK_DATA = {
         "url": "https://consortiumofnlus.ac.in/",
         "note": "Direct 10th admission for PU; leads to CLAT for National Law Universities.",
         "noteKn": "೧೦ನೇ ಅಂಕಗಳಿಂದ ನೇರ ಪ್ರವೇಶ; ರಾಷ್ಟ್ರೀಯ ಕಾನೂನು ವಿವಿಗಳಿಗೆ ಕ್ಲಾಟ್ ಪರೀಕ್ಷೆ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "higher_secondary",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Bachelor's degree or eligible professional qualification",
+      "eligibilityConditions": "Pass in 10th (SSLC / CBSE / ICSE) from any recognized board."
     },
     {
       "id": "pu-arts-hesp",
@@ -1352,7 +1442,17 @@ window.FALLBACK_DATA = {
         "url": "https://nimhans.ac.in/",
         "note": "Direct 10th admission for PU; leads to premier behavioral health degrees.",
         "noteKn": "೧೦ನೇ ಅಂಕಗಳಿಂದ ನೇರ ಪ್ರವೇಶ; ನಂತರ ಉನ್ನತ ಮನೋವಿಜ್ಞಾನ ಸಂಸ್ಥೆಗಳು."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "higher_secondary",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Bachelor's degree or eligible professional qualification",
+      "eligibilityConditions": "Pass in 10th (SSLC / CBSE / ICSE) from any recognized board."
     },
     {
       "id": "pu-arts-hege",
@@ -1484,7 +1584,17 @@ window.FALLBACK_DATA = {
         "url": "https://pue.karnataka.gov.in",
         "note": "Direct 10th admission for PU.",
         "noteKn": "೧೦ನೇ ಅಂಕಗಳ ಆಧಾರದಲ್ಲಿ ನೇರ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "higher_secondary",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Bachelor's degree or eligible professional qualification",
+      "eligibilityConditions": "Pass in 10th (SSLC / CBSE / ICSE) from any recognized board."
     },
     {
       "id": "pu-arts-hepk",
@@ -1616,7 +1726,17 @@ window.FALLBACK_DATA = {
         "url": "https://kpsc.kar.nic.in/",
         "note": "Direct 10th admission for PU; leads to KPSC competitive exams.",
         "noteKn": "೧೦ನೇ ಅಂಕಗಳಿಂದ ನೇರ ಪ್ರವೇಶ; ನಂತರ ಕೆಪಿಎಸ್‌ಸಿ ಪರೀಕ್ಷೆಗಳು."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "higher_secondary",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Bachelor's degree or eligible professional qualification",
+      "eligibilityConditions": "Pass in 10th (SSLC / CBSE / ICSE) from any recognized board."
     },
     {
       "id": "diploma-civil",
@@ -1758,7 +1878,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic diploma admission portal across Karnataka.",
         "noteKn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ಪಾಲಿಟೆಕ್ನಿಕ್ ಕಾಲೇಜುಗಳ ಕೇಂದ್ರೀಕೃತ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics from KSEAB or equivalent."
     },
     {
       "id": "diploma-mechanical",
@@ -1900,7 +2030,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized Diploma Admission.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "diploma-eee",
@@ -2041,7 +2181,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "diploma-ece",
@@ -2183,7 +2333,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "diploma-cse",
@@ -2324,7 +2484,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "diploma-ise",
@@ -2463,7 +2633,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "diploma-automobile",
@@ -2604,7 +2784,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "diploma-architecture",
@@ -2745,7 +2935,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "diploma-chemical",
@@ -2886,7 +3086,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "diploma-mining",
@@ -3027,7 +3237,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "diploma-textile",
@@ -3166,7 +3386,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "diploma-printing",
@@ -3305,7 +3535,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "diploma-pharmacy",
@@ -3439,7 +3679,17 @@ window.FALLBACK_DATA = {
         "url": "https://beadpharmacy.org/",
         "note": "Official portal for D.Pharm admissions and examinations.",
         "noteKn": "ಡಿ.ಫಾರ್ಮ್ ಪ್ರವೇಶ ಮತ್ತು ಪರೀಕ್ಷಾ ಅಧಿಕೃತ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "10th pass for integrated programs OR 10+2 Science under PCI regulations in Karnataka."
     },
     {
       "id": "diploma-hotel-management",
@@ -3573,7 +3823,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) from any recognized board."
     },
     {
       "id": "diploma-commercial-practice",
@@ -3706,7 +3966,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) from any recognized board."
     },
     {
       "id": "diploma-agriculture",
@@ -3848,7 +4118,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "diploma-fashion-garment",
@@ -3981,7 +4261,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) from any recognized board."
     },
     {
       "id": "diploma-interior-design",
@@ -4114,7 +4404,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) from any recognized board."
     },
     {
       "id": "diploma-mechatronics",
@@ -4256,7 +4556,17 @@ window.FALLBACK_DATA = {
         "url": "https://gttc.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "diploma-cyber-physical",
@@ -4398,7 +4708,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized polytechnic admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "iti-electrician",
@@ -4531,7 +4851,17 @@ window.FALLBACK_DATA = {
         "url": "https://kaushalya.karnataka.gov.in/",
         "note": "Centralized ITI admissions across Karnataka.",
         "noteKn": "ಕರ್ನಾಟಕದ ಸರ್ಕಾರಿ ಮತ್ತು ಖಾಸಗಿ ಐಟಿಐಗಳ ಕೇಂದ್ರೀಕೃತ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "certificate",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Trade-related apprenticeship, employment or advanced skill training",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "iti-fitter",
@@ -4664,7 +4994,17 @@ window.FALLBACK_DATA = {
         "url": "https://kaushalya.karnataka.gov.in/",
         "note": "Centralized ITI admissions.",
         "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "certificate",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Trade-related apprenticeship, employment or advanced skill training",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "iti-welder",
@@ -4797,7 +5137,17 @@ window.FALLBACK_DATA = {
         "url": "https://kaushalya.karnataka.gov.in/",
         "note": "Centralized ITI admissions.",
         "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "certificate",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Trade-related apprenticeship, employment or advanced skill training",
+      "eligibilityConditions": "Pass in 10th (SSLC) or 8th standard in certain trades."
     },
     {
       "id": "iti-copa",
@@ -4930,7 +5280,17 @@ window.FALLBACK_DATA = {
         "url": "https://kaushalya.karnataka.gov.in/",
         "note": "Centralized ITI admissions.",
         "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "certificate",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Trade-related apprenticeship, employment or advanced skill training",
+      "eligibilityConditions": "Pass in 10th (SSLC) from any recognized board."
     },
     {
       "id": "iti-mechanic-motor-vehicle",
@@ -5062,7 +5422,17 @@ window.FALLBACK_DATA = {
         "url": "https://kaushalya.karnataka.gov.in/",
         "note": "Centralized ITI admissions.",
         "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "certificate",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Trade-related apprenticeship, employment or advanced skill training",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "iti-mechanic-diesel",
@@ -5194,7 +5564,17 @@ window.FALLBACK_DATA = {
         "url": "https://kaushalya.karnataka.gov.in/",
         "note": "Centralized ITI admissions.",
         "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "certificate",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Trade-related apprenticeship, employment or advanced skill training",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "iti-refrigeration-ac",
@@ -5326,7 +5706,17 @@ window.FALLBACK_DATA = {
         "url": "https://kaushalya.karnataka.gov.in/",
         "note": "Centralized ITI admissions.",
         "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "certificate",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Trade-related apprenticeship, employment or advanced skill training",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "iti-plumber",
@@ -5458,7 +5848,17 @@ window.FALLBACK_DATA = {
         "url": "https://kaushalya.karnataka.gov.in/",
         "note": "Centralized ITI admissions.",
         "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "certificate",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Trade-related apprenticeship, employment or advanced skill training",
+      "eligibilityConditions": "Pass in 10th (SSLC) or 8th standard."
     },
     {
       "id": "iti-turner",
@@ -5591,7 +5991,17 @@ window.FALLBACK_DATA = {
         "url": "https://kaushalya.karnataka.gov.in/",
         "note": "Centralized ITI admissions.",
         "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "certificate",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Trade-related apprenticeship, employment or advanced skill training",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "iti-machinist",
@@ -5724,7 +6134,17 @@ window.FALLBACK_DATA = {
         "url": "https://kaushalya.karnataka.gov.in/",
         "note": "Centralized ITI admissions.",
         "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "certificate",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Trade-related apprenticeship, employment or advanced skill training",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "iti-draughtsman-civil",
@@ -5857,7 +6277,17 @@ window.FALLBACK_DATA = {
         "url": "https://kaushalya.karnataka.gov.in/",
         "note": "Centralized ITI admissions.",
         "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "certificate",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Trade-related apprenticeship, employment or advanced skill training",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "iti-draughtsman-mechanical",
@@ -5990,7 +6420,17 @@ window.FALLBACK_DATA = {
         "url": "https://kaushalya.karnataka.gov.in/",
         "note": "Centralized ITI admissions.",
         "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "certificate",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Trade-related apprenticeship, employment or advanced skill training",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "iti-electronic-mechanic",
@@ -6123,7 +6563,17 @@ window.FALLBACK_DATA = {
         "url": "https://kaushalya.karnataka.gov.in/",
         "note": "Centralized ITI admissions.",
         "noteKn": "ಐಟಿಐ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "certificate",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Trade-related apprenticeship, employment or advanced skill training",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science and Mathematics."
     },
     {
       "id": "gttc-tool-die",
@@ -6264,7 +6714,17 @@ window.FALLBACK_DATA = {
         "url": "https://gttc.karnataka.gov.in/",
         "note": "Admission portal across 30+ GTTC training centres in Karnataka.",
         "noteKn": "ಕರ್ನಾಟಕದ ೩೦ಕ್ಕೂ ಹೆಚ್ಚು ಜಿಟಿಟಿಸಿ ಕೇಂದ್ರಗಳ ಅಧಿಕೃತ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with minimum 50% marks in Science and Mathematics."
     },
     {
       "id": "paramedical-diploma-10th",
@@ -6397,7 +6857,17 @@ window.FALLBACK_DATA = {
         "url": "http://www.pmbkarnataka.org/",
         "note": "Centralized admission and examination board for all paramedical courses.",
         "noteKn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ಪ್ಯಾರಾಮೆಡಿಕಲ್ ಕೋರ್ಸ್‌ಗಳ ಅಧಿಕೃತ ಮಂಡಳಿ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Pass in 10th (SSLC) with Science subjects."
     },
     {
       "id": "sainik-school-entry",
@@ -6538,7 +7008,17 @@ window.FALLBACK_DATA = {
         "url": "https://exams.nta.ac.in/AISSEE/",
         "note": "Official national admission testing portal.",
         "noteKn": "ಅಖಿಲ ಭಾರತ ಸೈನಿಕ ಶಾಲೆ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "skill",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Employment, advanced skills or eligible further study",
+      "eligibilityConditions": "Class 10 pass with medical fitness standards prescribed by Armed Forces."
     },
     {
       "id": "navodaya-kv-stream",
@@ -6672,7 +7152,17 @@ window.FALLBACK_DATA = {
         "url": "https://navodaya.gov.in/",
         "note": "Class 11 lateral entry registration portal.",
         "noteKn": "೧೧ನೇ ತರಗತಿ ಲ್ಯಾಟರಲ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "skill",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Employment, advanced skills or eligible further study",
+      "eligibilityConditions": "Pass in 10th standard from rural schools (for JNV) or defence/central govt wards/merit (for KV)."
     },
     {
       "id": "apprenticeship-pmkvy",
@@ -6805,7 +7295,17 @@ window.FALLBACK_DATA = {
         "url": "https://www.apprenticeshipindia.gov.in/",
         "note": "Official national portal to find verified paid apprenticeships across Karnataka.",
         "noteKn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ಕೈಗಾರಿಕೆಗಳಲ್ಲಿ ಸ್ಟೈಫಂಡ್ ಸಹಿತ ಅಪ್ರೆಂಟಿಸ್‌ಶಿಪ್ ಹುಡುಕುವ ಅಧಿಕೃತ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Class 10 / SSLC or recognized equivalent",
+      "educationStage": "skill",
+      "eligiblePreviousStreams": [
+        "class_10"
+      ],
+      "nextPossibleEducationStage": "Employment, advanced skills or eligible further study",
+      "eligibilityConditions": "Pass in 10th standard (SSLC) with minimum 14 years age."
     },
     {
       "id": "mbbs-medicine",
@@ -6946,7 +7446,17 @@ window.FALLBACK_DATA = {
         "url": "https://cetonline.karnataka.gov.in/kea/",
         "note": "Admission is conducted exclusively through KEA NEET-UG counselling.",
         "noteKn": "ಪ್ರವೇಶವು ಸಂಪೂರ್ಣವಾಗಿ ಕೆಇಎ ನೀಟ್ ಕೌನ್ಸೆಲಿಂಗ್ ಮೂಲಕ ನಡೆಯುತ್ತದೆ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics, Chemistry, Biology & English. Minimum 50% aggregate (40% for SC/ST/OBC). Mandatory NEET-UG qualification."
     },
     {
       "id": "bds-dental",
@@ -7086,7 +7596,17 @@ window.FALLBACK_DATA = {
         "url": "https://cetonline.karnataka.gov.in/kea/",
         "note": "Allotment via KEA NEET-UG dental counselling.",
         "noteKn": "ಕೆಇಎ ನೀಟ್ ದಂತ ಕೌನ್ಸೆಲಿಂಗ್ ಮೂಲಕ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics, Chemistry, Biology & English (50% aggregate, 40% for SC/ST). NEET-UG qualification mandatory."
     },
     {
       "id": "bams-ayurveda",
@@ -7228,7 +7748,17 @@ window.FALLBACK_DATA = {
         "url": "https://cetonline.karnataka.gov.in/kea/",
         "note": "Centralized admission through KEA AYUSH portal.",
         "noteKn": "ಕೆಇಎ ಆಯುಷ್ ಪೋರ್ಟಲ್ ಮೂಲಕ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics, Chemistry, Biology & English. Mandatory NEET-UG qualification."
     },
     {
       "id": "bhms-homeopathy",
@@ -7365,7 +7895,17 @@ window.FALLBACK_DATA = {
         "url": "https://cetonline.karnataka.gov.in/kea/",
         "note": "Admission via KEA NEET AYUSH counselling.",
         "noteKn": "ಕೆಇಎ ನೀಟ್ ಆಯುಷ್ ಕೌನ್ಸೆಲಿಂಗ್ ಮೂಲಕ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics, Chemistry, Biology & English. Mandatory NEET-UG qualification."
     },
     {
       "id": "bsc-nursing",
@@ -7506,7 +8046,17 @@ window.FALLBACK_DATA = {
         "url": "https://cetonline.karnataka.gov.in/kea/",
         "note": "KCET rank is compulsory for B.Sc Nursing admission across all Karnataka institutions.",
         "noteKn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ಕಾಲೇಜುಗಳಲ್ಲಿ ಬಿಎಸ್ಸಿ ನರ್ಸಿಂಗ್ ಪ್ರವೇಶಕ್ಕೆ ಕೆಸಿಇಟಿ ರ್ಯಾಂಕ್ ಕಡ್ಡಾಯ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics, Chemistry, Biology & English with minimum 45% aggregate (40% for SC/ST). Mandatory KCET examination."
     },
     {
       "id": "bsc-agriculture",
@@ -7648,7 +8198,17 @@ window.FALLBACK_DATA = {
         "url": "https://cetonline.karnataka.gov.in/kea/",
         "note": "Admission is conducted strictly on KCET Farm Science merit and practical test.",
         "noteKn": "ಕೆಸಿಇಟಿ ಕೃಷಿ ವಿಜ್ಞಾನ ರ್ಯಾಂಕ್ ಮತ್ತು ಕೃಷಿಕ ಪ್ರಾಯೋಗಿಕ ಪರೀಕ್ಷೆಯ ಆಧಾರದಲ್ಲಿ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics, Chemistry, Biology & Mathematics / Computer Science. Mandatory KCET Farm Science rank."
     },
     {
       "id": "bvsc-veterinary",
@@ -7790,7 +8350,17 @@ window.FALLBACK_DATA = {
         "url": "https://cetonline.karnataka.gov.in/kea/",
         "note": "Admission is conducted strictly on KCET PCB Veterinary rank.",
         "noteKn": "ಕೆಸಿಇಟಿ ಪಿಸಿಬಿ ಪಶುವೈದ್ಯಕೀಯ ರ್ಯಾಂಕ್ ಆಧಾರದಲ್ಲಿ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics, Chemistry, Biology & English (min 50% aggregate, 40% for SC/ST). Mandatory KCET Veterinary rank."
     },
     {
       "id": "b-pharm",
@@ -7927,7 +8497,17 @@ window.FALLBACK_DATA = {
         "url": "https://cetonline.karnataka.gov.in/kea/",
         "note": "Admission is based on KCET PCB or PCM rank.",
         "noteKn": "ಕೆಸಿಇಟಿ ಪಿಸಿಬಿ ಅಥವಾ ಪಿಸಿಎಂ ರ್ಯಾಂಕ್ ಆಧಾರದಲ್ಲಿ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics, Chemistry and EITHER Biology OR Mathematics. KCET B.Pharm rank mandatory."
     },
     {
       "id": "pharm-d",
@@ -8060,7 +8640,17 @@ window.FALLBACK_DATA = {
         "url": "https://cetonline.karnataka.gov.in/kea/",
         "note": "Allotment via KEA KCET counselling.",
         "noteKn": "ಕೆಇಎ ಕೆಸಿಇಟಿ ಕೌನ್ಸೆಲಿಂಗ್ ಮೂಲಕ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics, Chemistry and Biology OR Mathematics. KCET Pharm.D rank mandatory."
     },
     {
       "id": "bsc-allied-health",
@@ -8202,7 +8792,17 @@ window.FALLBACK_DATA = {
         "url": "https://cetonline.karnataka.gov.in/kea/",
         "note": "Admission is conducted via KEA KCET Allied Health quota.",
         "noteKn": "ಕೆಇಎ ಕೆಸಿಇಟಿ ಅಲೈಡ್ ಹೆಲ್ತ್ ಕೋಟಾ ಮೂಲಕ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics, Chemistry, Biology & English. KCET ranking mandatory via KEA."
     },
     {
       "id": "bpt-physiotherapy",
@@ -8343,7 +8943,17 @@ window.FALLBACK_DATA = {
         "url": "https://cetonline.karnataka.gov.in/kea/",
         "note": "Admission is conducted via KEA KCET counselling.",
         "noteKn": "ಕೆಇಎ ಕೆಸಿಇಟಿ ಕೌನ್ಸೆಲಿಂಗ್ ಮೂಲಕ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics, Chemistry, Biology & English (min 50% aggregate). KEA KCET counselling."
     },
     {
       "id": "be-btech-cse",
@@ -8484,7 +9094,17 @@ window.FALLBACK_DATA = {
         "url": "https://cetonline.karnataka.gov.in/kea/",
         "note": "Admission is conducted strictly on KCET PCM rank and COMEDK merit.",
         "noteKn": "ಕೆಸಿಇಟಿ ಪಿಸಿಎಂ ರ್ಯಾಂಕ್ ಮತ್ತು ಕಾಮೆಡ್-ಕೆ ಮೆರಿಟ್ ಆಧಾರದಲ್ಲಿ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics and Mathematics as compulsory subjects, along with Chemistry / Biotechnology / Computer Science (min 45% aggregate, 40% for SC/ST/OBC). KCET / COMEDK / JEE Main rank mandatory."
     },
     {
       "id": "be-btech-ece",
@@ -8626,7 +9246,17 @@ window.FALLBACK_DATA = {
         "url": "https://cetonline.karnataka.gov.in/kea/",
         "note": "Admission is conducted via KCET PCM rank.",
         "noteKn": "ಕೆಸಿಇಟಿ ಪಿಸಿಎಂ ರ್ಯಾಂಕ್ ಆಧಾರದಲ್ಲಿ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics and Mathematics (min 45% aggregate). KCET / COMEDK rank mandatory."
     },
     {
       "id": "be-btech-mechanical",
@@ -8768,7 +9398,17 @@ window.FALLBACK_DATA = {
         "url": "https://cetonline.karnataka.gov.in/kea/",
         "note": "Admission is conducted via KCET PCM rank.",
         "noteKn": "ಕೆಸಿಇಟಿ ಪಿಸಿಎಂ ರ್ಯಾಂಕ್ ಆಧಾರದಲ್ಲಿ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics and Mathematics (min 45% aggregate). KCET / COMEDK rank mandatory."
     },
     {
       "id": "be-btech-civil",
@@ -8909,7 +9549,17 @@ window.FALLBACK_DATA = {
         "url": "https://cetonline.karnataka.gov.in/kea/",
         "note": "Admission is conducted via KCET PCM rank.",
         "noteKn": "ಕೆಸಿಇಟಿ ಪಿಸಿಎಂ ರ್ಯಾಂಕ್ ಆಧಾರದಲ್ಲಿ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics and Mathematics (min 45% aggregate). KCET / COMEDK rank mandatory."
     },
     {
       "id": "be-btech-biotech",
@@ -9051,7 +9701,17 @@ window.FALLBACK_DATA = {
         "url": "https://cetonline.karnataka.gov.in/kea/",
         "note": "Admission is conducted via KCET ranking.",
         "noteKn": "ಕೆಸಿಇಟಿ ರ್ಯಾಂಕ್ ಆಧಾರದಲ್ಲಿ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics and Mathematics along with Chemistry / Biology. KCET / COMEDK rank mandatory."
     },
     {
       "id": "b-arch-architecture",
@@ -9192,7 +9852,17 @@ window.FALLBACK_DATA = {
         "url": "https://www.nata.in/",
         "note": "Candidate must qualify NATA conducted by Council of Architecture and apply through KEA.",
         "noteKn": "ನಾಟಾ ಪರೀಕ್ಷೆ ಉತ್ತೀರ್ಣರಾಗಿ ಕೆಇಎ ಪೋರ್ಟಲ್ ಮೂಲಕ ಸೀಟು ಪಡೆಯಬೇಕು."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics, Chemistry and Mathematics (min 50% aggregate) OR 10+3 Diploma with Maths. Mandatory NATA (National Aptitude Test in Architecture) or JEE Main Paper-2 score."
     },
     {
       "id": "nda-airforce-navy",
@@ -9332,7 +10002,17 @@ window.FALLBACK_DATA = {
         "url": "https://upsc.gov.in/",
         "note": "UPSC conducts NDA examination twice a year in April and September.",
         "noteKn": "ಯುಪಿಎಸ್‌ಸಿ ವರ್ಷಕ್ಕೆ ಎರಡು ಬಾರಿ (ಏಪ್ರಿಲ್ ಮತ್ತು ಸೆಪ್ಟೆಂಬರ್) ಪರೀಕ್ಷೆ ನಡೆಸುತ್ತದೆ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "government",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Employment or career progression under current recruitment rules",
+      "eligibilityConditions": "10+2 / PU Science pass with Physics and Mathematics (only Science stream). Unmarried male/female candidates aged 16.5 to 19.5 years. Strict physical and medical standards."
     },
     {
       "id": "bsc-pure-science-iisc",
@@ -9474,7 +10154,17 @@ window.FALLBACK_DATA = {
         "url": "https://b-ug.iisc.ac.in/",
         "note": "Official IISc undergraduate research admission portal.",
         "noteKn": "ಐಐಎಸ್ಸಿ ಅಂಡರ್‌ಗ್ರ್ಯಾಜುಯೇಟ್ ಸಂಶೋಧನಾ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics, Chemistry and Mathematics. KVPY / JEE Advanced / JEE Main / IAT (IISER Aptitude Test) or NEET rank."
     },
     {
       "id": "bsc-data-science",
@@ -9612,7 +10302,17 @@ window.FALLBACK_DATA = {
         "url": "https://uucms.karnataka.gov.in/",
         "note": "Unified university college admission portal in Karnataka.",
         "noteKn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ವಿವಿ ಪದವಿ ಕಾಲೇಜುಗಳ ಅಧಿಕೃತ ಏಕೀಕೃತ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Mathematics / Statistics as one of the subjects."
     },
     {
       "id": "bcom-regular",
@@ -9747,7 +10447,18 @@ window.FALLBACK_DATA = {
         "url": "https://uucms.karnataka.gov.in/",
         "note": "Centralized admission for all government, aided and private university colleges.",
         "noteKn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ವಿಶ್ವವಿದ್ಯಾಲಯಗಳ ಪದವಿ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / Pre-University Examination in Commerce / Science from recognized board."
     },
     {
       "id": "bcom-honours-cma",
@@ -9880,7 +10591,18 @@ window.FALLBACK_DATA = {
         "url": "https://www.accaglobal.com/",
         "note": "Admission via university autonomous colleges.",
         "noteKn": "ಸ್ವಾಯತ್ತ ಕಾಲೇಜುಗಳ ಮೂಲಕ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Commerce with minimum 55% aggregate."
     },
     {
       "id": "bba-business-administration",
@@ -10017,7 +10739,19 @@ window.FALLBACK_DATA = {
         "url": "https://uucms.karnataka.gov.in/",
         "note": "Unified university college admission portal in Karnataka.",
         "noteKn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ವಿವಿ ಪದವಿ ಕಾಲೇಜುಗಳ ಅಧಿಕೃತ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU in Commerce / Science / Arts from recognized board."
     },
     {
       "id": "ca-chartered-accountant",
@@ -10154,7 +10888,19 @@ window.FALLBACK_DATA = {
         "url": "https://www.icai.org/",
         "note": "Official national body governing CA registration, articleship, and examinations.",
         "noteKn": "ಸಿಎ ನೋಂದಣಿ ಮತ್ತು ಪರೀಕ್ಷೆಗಳನ್ನು ನಡೆಸುವ ಭಾರತದ ಅಧಿಕೃತ ಸಂಸ್ಥೆ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "professional",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Professional qualification, employment or eligible higher study",
+      "eligibilityConditions": "Pass in 10+2 / PU Examination in Commerce / Science / Arts. Registration with ICAI for CA Foundation."
     },
     {
       "id": "cs-company-secretary",
@@ -10291,7 +11037,19 @@ window.FALLBACK_DATA = {
         "url": "https://www.icsi.edu/",
         "note": "Official national body governing CS examinations and training.",
         "noteKn": "ಸಿಎಸ್ ಪರೀಕ್ಷೆಗಳನ್ನು ನಡೆಸುವ ಭಾರತದ ಅಧಿಕೃತ ಸಂಸ್ಥೆ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "professional",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Professional qualification, employment or eligible higher study",
+      "eligibilityConditions": "Pass in 10+2 / PU Examination in any stream (Commerce / Science / Arts). Registration with ICSI."
     },
     {
       "id": "cma-cost-accountant",
@@ -10428,7 +11186,19 @@ window.FALLBACK_DATA = {
         "url": "https://icmai.in/",
         "note": "Official national body governing Cost and Management Accountancy in India.",
         "noteKn": "ಕಾಸ್ಟ್ ಅಕೌಂಟೆನ್ಸಿ ಪರೀಕ್ಷೆ ಮತ್ತು ತರಬೇತಿ ನಡೆಸುವ ಭಾರತದ ಅಧಿಕೃತ ಸಂಸ್ಥೆ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "professional",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Professional qualification, employment or eligible higher study",
+      "eligibilityConditions": "Pass in 10+2 / PU Examination in Commerce / Science / Arts. Registration with ICMAI."
     },
     {
       "id": "bca-commerce-eligible",
@@ -10562,7 +11332,18 @@ window.FALLBACK_DATA = {
         "url": "https://uucms.karnataka.gov.in/",
         "note": "Centralized degree admission portal for all Karnataka universities.",
         "noteKn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ವಿವಿ ಪದವಿ ಕಾಲೇಜುಗಳ ಅಧಿಕೃತ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Commerce (with Accountancy / Mathematics / Computer Science) with minimum 45% aggregate in Karnataka universities."
     },
     {
       "id": "bfsi-banking-finance",
@@ -10697,7 +11478,19 @@ window.FALLBACK_DATA = {
         "url": "https://www.iibf.org.in/",
         "note": "Official banking certification portal.",
         "noteKn": "ಅಧಿಕೃತ ಬ್ಯಾಂಕಿಂಗ್ ಪ್ರಮಾಣಪತ್ರ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Commerce from recognized board."
     },
     {
       "id": "bvoc-retail-ecommerce",
@@ -10832,7 +11625,19 @@ window.FALLBACK_DATA = {
         "url": "https://uucms.karnataka.gov.in/",
         "note": "Centralized degree admissions.",
         "noteKn": "ಪದವಿ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU in Commerce / Arts / Science from recognized board."
     },
     {
       "id": "ba-liberal-arts",
@@ -10972,7 +11777,19 @@ window.FALLBACK_DATA = {
         "url": "https://uucms.karnataka.gov.in/",
         "note": "Centralized degree admission portal for all Karnataka universities.",
         "noteKn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ವಿವಿ ಪದವಿ ಕಾಲೇಜುಗಳ ಅಧಿಕೃತ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / Pre-University Examination in Arts / Commerce / Science."
     },
     {
       "id": "ba-journalism-media",
@@ -11110,7 +11927,19 @@ window.FALLBACK_DATA = {
         "url": "https://uucms.karnataka.gov.in/",
         "note": "Centralized degree admissions.",
         "noteKn": "ಪದವಿ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Examination in Arts / Science / Commerce with strong language proficiency."
     },
     {
       "id": "law-ba-llb",
@@ -11247,7 +12076,19 @@ window.FALLBACK_DATA = {
         "url": "https://consortiumofnlus.ac.in/",
         "note": "National entrance test for NLUs and KSLU Hubballi portal for state colleges.",
         "noteKn": "ರಾಷ್ಟ್ರೀಯ ಕಾನೂನು ಶಾಲೆಗಳ ಪ್ರವೇಶಕ್ಕೆ ಕ್ಲಾಟ್ ಪರೀಕ್ಷೆ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Examination in Arts / Commerce / Science with minimum 45% marks (40% for SC/ST). CLAT score for NLUs or direct merit under KSLU."
     },
     {
       "id": "bfa-fine-arts",
@@ -11384,7 +12225,19 @@ window.FALLBACK_DATA = {
         "url": "https://karnatakachitrakalaparishath.com/",
         "note": "Admission includes drawing practical assessment and portfolio interview.",
         "noteKn": "ಪ್ರಾಯೋಗಿಕ ಚಿತ್ರಕಲಾ ಪರೀಕ್ಷೆಯ ಆಧಾರದಲ್ಲಿ ಪ್ರವೇಶ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU in any stream with creative drawing aptitude."
     },
     {
       "id": "bsw-social-work",
@@ -11521,7 +12374,19 @@ window.FALLBACK_DATA = {
         "url": "https://uucms.karnataka.gov.in/",
         "note": "Centralized degree admission portal.",
         "noteKn": "ಪದವಿ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Examination in Arts / Commerce / Science."
     },
     {
       "id": "bed-integrated-itep",
@@ -11658,7 +12523,19 @@ window.FALLBACK_DATA = {
         "url": "https://ncet.nta.ac.in/",
         "note": "Official national entrance test for 4-year integrated teacher education.",
         "noteKn": "೪ ವರ್ಷಗಳ ಇಂಟಿಗ್ರೇಟೆಡ್ ಶಿಕ್ಷಕರ ಪದವಿಯ ರಾಷ್ಟ್ರೀಯ ಪ್ರವೇಶ ಪರೀಕ್ಷಾ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Examination in Arts / Commerce / Science with minimum 50% marks (45% for SC/ST). NCET examination mandatory under National Testing Agency."
     },
     {
       "id": "civil-services-foundation",
@@ -11795,7 +12672,19 @@ window.FALLBACK_DATA = {
         "url": "https://kpsc.kar.nic.in/",
         "note": "Official recruitment portals for state and national civil services.",
         "noteKn": "ರಾಜ್ಯ ಮತ್ತು ಕೇಂದ್ರ ನಾಗರಿಕ ಸೇವೆಗಳ ಅಧಿಕೃತ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Any degree pass (12th pass can begin foundational preparation). Minimum age 21 at time of preliminary exam."
     },
     {
       "id": "ba-languages-linguistics",
@@ -11932,7 +12821,19 @@ window.FALLBACK_DATA = {
         "url": "https://uucms.karnataka.gov.in/",
         "note": "Centralized degree admissions.",
         "noteKn": "ಪದವಿ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU in Arts / Commerce / Science with passion for languages."
     },
     {
       "id": "bhm-hotel-management",
@@ -12070,7 +12971,19 @@ window.FALLBACK_DATA = {
         "url": "https://nchm.gov.in/",
         "note": "National entrance test for central and state institutes of hotel management.",
         "noteKn": "ರಾಷ್ಟ್ರೀಯ ಹೋಟೆಲ್ ಮ್ಯಾನೇಜ್‌ಮೆಂಟ್ ಸಂಸ್ಥೆಗಳ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / Pre-University examination in Science, Commerce, or Arts with English."
     },
     {
       "id": "b-des-design",
@@ -12208,7 +13121,19 @@ window.FALLBACK_DATA = {
         "url": "https://uceed.iitb.ac.in/",
         "note": "National entrance examination for bachelor of design programs.",
         "noteKn": "ರಾಷ್ಟ್ರೀಯ ಡಿಸೈನ್ ಪ್ರವೇಶ ಪರೀಕ್ಷಾ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / Pre-University Examination in Science, Commerce, or Arts from any recognized board."
     },
     {
       "id": "law-integrated-bba-llb",
@@ -12345,7 +13270,19 @@ window.FALLBACK_DATA = {
         "url": "https://consortiumofnlus.ac.in/",
         "note": "Centralized legal admission portal.",
         "noteKn": "ಕಾನೂನು ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU in any stream (Commerce / Science / Arts) with minimum 45% marks (40% for SC/ST). CLAT / LSAT or direct merit under KSLU."
     },
     {
       "id": "defence-nda-army",
@@ -12480,7 +13417,19 @@ window.FALLBACK_DATA = {
         "url": "https://joinindianarmy.nic.in/",
         "note": "Official portal for Indian Army officer recruitment.",
         "noteKn": "ಭಾರತೀಯ ಸೇನಾ ಅಧಿಕಾರಿ ನೇಮಕಾತಿಯ ಅಧಿಕೃತ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "government",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Employment or career progression under current recruitment rules",
+      "eligibilityConditions": "10+2 / PU pass in ANY stream (Arts, Commerce, or Science). Unmarried male/female candidates aged 16.5 to 19.5 years. Physical fitness standards."
     },
     {
       "id": "karnataka-police-constable",
@@ -12618,7 +13567,19 @@ window.FALLBACK_DATA = {
         "url": "https://ksp.karnataka.gov.in/",
         "note": "Official portal for all police constable and sub-inspector recruitments in Karnataka.",
         "noteKn": "ಕರ್ನಾಟಕದ ಎಲ್ಲಾ ಪೊಲೀಸ್ ನೇಮಕಾತಿಗಳ ಅಧಿಕೃತ ವೆಬ್‌ಸೈಟ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "government",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Employment or career progression under current recruitment rules",
+      "eligibilityConditions": "Pass in 10+2 / Pre-University Examination in any stream (Arts, Commerce, Science). Age 19 to 25 years (relaxed to 27 for OBC, 28 for SC/ST). Height & endurance standards."
     },
     {
       "id": "ssc-chsl-gov-jobs",
@@ -12756,7 +13717,19 @@ window.FALLBACK_DATA = {
         "url": "https://ssc.gov.in/",
         "note": "Official recruitment portal for all central government examinations.",
         "noteKn": "ಕೇಂದ್ರ ಸರ್ಕಾರದ ನೇಮಕಾತಿಗಳ ಅಧಿಕೃತ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "government",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Employment or career progression under current recruitment rules",
+      "eligibilityConditions": "Pass in 10+2 / Pre-University Examination from any recognized board. Age 18 to 27 years (age relaxations apply for OBC/SC/ST)."
     },
     {
       "id": "event-management-pr",
@@ -12892,7 +13865,19 @@ window.FALLBACK_DATA = {
         "url": "https://eemaindia.com/",
         "note": "National apex body for event management industry.",
         "noteKn": "ಇವೆಂಟ್ ಉದ್ಯಮದ ರಾಷ್ಟ್ರೀಯ ಸಂಸ್ಥೆ."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / Pre-University Examination in any stream."
     },
     {
       "id": "commercial-pilot-operations",
@@ -13030,7 +14015,19 @@ window.FALLBACK_DATA = {
         "url": "https://www.dgca.gov.in/",
         "note": "Official national regulatory portal for pilot licensing and aviation examinations.",
         "noteKn": "ಪೈಲಟ್ ಲೈಸೆನ್ಸ್ ಮತ್ತು ವಾಯುಯಾನ ಪರೀಕ್ಷೆಗಳ ಅಧಿಕೃತ ಕೇಂದ್ರ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects OR 2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "For Cabin Crew & Airport Operations: 10+2 in ANY stream (Arts, Commerce, Science). For Commercial Pilot License (CPL): 10+2 with Physics and Mathematics (or NIOS bridge exam) and DGCA Class 1 Medical."
     },
     {
       "id": "polytechnic-lateral-12th",
@@ -13169,7 +14166,17 @@ window.FALLBACK_DATA = {
         "url": "https://dte.karnataka.gov.in/",
         "note": "Centralized lateral entry admissions.",
         "noteKn": "ಪಾಲಿಟೆಕ್ನಿಕ್ ಲ್ಯಾಟರಲ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics and Mathematics OR 10+2 Vocational technical stream."
     },
     {
       "id": "d-pharm-after-12th",
@@ -13301,7 +14308,17 @@ window.FALLBACK_DATA = {
         "url": "https://beadpharmacy.org/",
         "note": "Official portal for D.Pharm admissions.",
         "noteKn": "ಡಿ.ಫಾರ್ಮ್ ಪ್ರವೇಶ ಮತ್ತು ಪರೀಕ್ಷಾ ಅಧಿಕೃತ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics, Chemistry and Biology OR Mathematics."
     },
     {
       "id": "paramedical-diploma-12th",
@@ -13432,7 +14449,17 @@ window.FALLBACK_DATA = {
         "url": "http://www.pmbkarnataka.org/",
         "note": "Centralized admission portal for paramedical courses in Karnataka.",
         "noteKn": "ಪ್ಯಾರಾಮೆಡಿಕಲ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
-      }
+      },
+      "academic_year": "2026-27",
+      "last_verified": "2024 (Official Gazette / KEA / DTE / Council regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Pass in 10+2 / PU Science with Physics, Chemistry and Biology / Mathematics."
     },
     {
       "id": "bsc-biotechnology",
@@ -13515,7 +14542,17 @@ window.FALLBACK_DATA = {
         "bvoc-retail-ecommerce"
       ],
       "verifyFlag": false,
-      "lastVerified": "2024 (KSHEC NEP Regulations)"
+      "lastVerified": "2024 (KSHEC NEP Regulations)",
+      "academic_year": "2026-27",
+      "last_verified": "2024 (KSHEC NEP Regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Eligible because you studied Science with Biology & Chemistry in PUC."
     },
     {
       "id": "bsc-microbiology",
@@ -13591,7 +14628,17 @@ window.FALLBACK_DATA = {
         "bvoc-retail-ecommerce"
       ],
       "verifyFlag": false,
-      "lastVerified": "2024"
+      "lastVerified": "2024",
+      "academic_year": "2026-27",
+      "last_verified": "2024",
+      "needs_verification": true,
+      "minimumEntryQualification": "2nd PUC / Class 12 Science with the course-specific subjects",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "science"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Eligible because you studied Science with Biology in PUC."
     },
     {
       "id": "lateral-be-cse-ise",
@@ -13665,7 +14712,17 @@ window.FALLBACK_DATA = {
         "noteKn": "ಡಿಸಿಇಟಿ ಅರ್ಜಿ ಮತ್ತು ಕೌನ್ಸೆಲಿಂಗ್ ಅಧಿಕೃತ ಪೋರ್ಟಲ್."
       },
       "verifyFlag": false,
-      "lastVerified": "2024 (DTE Karnataka DCET Regulations)"
+      "lastVerified": "2024 (DTE Karnataka DCET Regulations)",
+      "academic_year": "2026-27",
+      "last_verified": "2024 (DTE Karnataka DCET Regulations)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Recognized Diploma in the specified eligible branch",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "diploma"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Eligible because you completed a 3-Year Polytechnic Diploma in Computer Science or Information Science."
     },
     {
       "id": "lateral-be-mechanical",
@@ -13738,7 +14795,17 @@ window.FALLBACK_DATA = {
         "noteKn": "ಡಿಸಿಇಟಿ ಸೀಟು ಹಂಚಿಕೆ ಅಧಿಕೃತ ಪೋರ್ಟಲ್."
       },
       "verifyFlag": false,
-      "lastVerified": "2024 (DTE Karnataka)"
+      "lastVerified": "2024 (DTE Karnataka)",
+      "academic_year": "2026-27",
+      "last_verified": "2024 (DTE Karnataka)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Recognized Diploma in the specified eligible branch",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "diploma"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Eligible because you completed a 3-Year Polytechnic Diploma in Mechanical, Automobile, or Mechatronics."
     },
     {
       "id": "lateral-be-civil",
@@ -13810,7 +14877,17 @@ window.FALLBACK_DATA = {
         "noteKn": "ಡಿಸಿಇಟಿ ಸೀಟು ಹಂಚಿಕೆ."
       },
       "verifyFlag": false,
-      "lastVerified": "2024 (DTE Karnataka)"
+      "lastVerified": "2024 (DTE Karnataka)",
+      "academic_year": "2026-27",
+      "last_verified": "2024 (DTE Karnataka)",
+      "needs_verification": true,
+      "minimumEntryQualification": "Recognized Diploma in the specified eligible branch",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "diploma"
+      ],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Eligible because you completed a 3-Year Polytechnic Diploma in Civil Engineering."
     },
     {
       "id": "iti-lateral-diploma-eee",
@@ -13878,7 +14955,18 @@ window.FALLBACK_DATA = {
         "noteKn": "೨ನೇ ವರ್ಷದ ಲ್ಯಾಟರಲ್ ಡಿಪ್ಲೊಮಾ ಪ್ರವೇಶಕ್ಕೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ."
       },
       "verifyFlag": false,
-      "lastVerified": "2024 (DTE Karnataka Regulations)"
+      "lastVerified": "2024 (DTE Karnataka Regulations)",
+      "academic_year": "2026-27",
+      "last_verified": "2024 (DTE Karnataka Regulations)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Recognized ITI qualification in the specified eligible trade",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "iti"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Eligible because you completed a 2-Year ITI trade in Electrician."
     },
     {
       "id": "iti-lateral-diploma-mech",
@@ -13948,7 +15036,18 @@ window.FALLBACK_DATA = {
         "noteKn": "ಡಿಟಿಇ ಲ್ಯಾಟರಲ್ ಪ್ರವೇಶ ಅರ್ಜಿ."
       },
       "verifyFlag": false,
-      "lastVerified": "2024"
+      "lastVerified": "2024",
+      "academic_year": "2026-27",
+      "last_verified": "2024",
+      "needs_verification": false,
+      "minimumEntryQualification": "Recognized ITI qualification in the specified eligible trade",
+      "educationStage": "diploma",
+      "eligiblePreviousStreams": [
+        "iti"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Relevant lateral-entry degree, advanced technical study, apprenticeship or employment",
+      "eligibilityConditions": "Eligible because you completed a 2-Year ITI trade in Fitter, Turner, or Machinist."
     },
     {
       "id": "iti-apprenticeship-naps",
@@ -14023,7 +15122,501 @@ window.FALLBACK_DATA = {
         "noteKn": "ಅಪ್ರೆಂಟಿಸ್ ತರಬೇತಿಗಾಗಿ ಅಧಿಕೃತ ಕೇಂದ್ರ ಸರ್ಕಾರಿ ಪೋರ್ಟಲ್."
       },
       "verifyFlag": false,
-      "lastVerified": "2024"
+      "lastVerified": "2024",
+      "academic_year": "2026-27",
+      "last_verified": "2024",
+      "needs_verification": false,
+      "minimumEntryQualification": "Recognized ITI qualification in the specified eligible trade",
+      "educationStage": "certificate",
+      "eligiblePreviousStreams": [
+        "iti"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Trade-related apprenticeship, employment or advanced skill training",
+      "eligibilityConditions": "Eligible because you have passed an ITI trade course."
+    },
+    {
+      "id": "ma-postgraduate",
+      "name": "Master of Arts (M.A.)",
+      "nameKn": "ಎಂ.ಎ. (ಮಾಸ್ಟರ್ ಆಫ್ ಆರ್ಟ್ಸ್)",
+      "level": "after_12th",
+      "category": "study",
+      "pathGroup": "study",
+      "educationLevel": "postgraduate",
+      "eligibleAfter": [
+        "bachelor_arts",
+        "bachelor_science",
+        "bachelor_commerce"
+      ],
+      "allowedStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "requiresMaths": false,
+      "requiresBiology": false,
+      "duration": "2 Years",
+      "durationKn": "೨ ವರ್ಷಗಳು",
+      "entranceExam": "University PG entrance, merit or PGCET; subject-specific rules vary.",
+      "entranceExamKn": "ವಿಶ್ವವಿದ್ಯಾಲಯ ಪಿಜಿ ಪ್ರವೇಶ, ಮೆರಿಟ್ ಅಥವಾ ಪಿಜಿಸಿಇಟಿ; ವಿಷಯಕ್ಕೆ ತಕ್ಕ ನಿಯಮ ಬದಲಾಗುತ್ತದೆ.",
+      "overview": "Postgraduate study in a relevant Arts, Humanities or Social Science subject.",
+      "overviewKn": "ಸಂಬಂಧಿತ ಕಲಾ, ಮಾನವಿಕ ಅಥವಾ ಸಾಮಾಜಿಕ ವಿಜ್ಞಾನ ವಿಷಯದಲ್ಲಿ ಸ್ನಾತಕೋತ್ತರ ಅಧ್ಯಯನ.",
+      "higherStudies": "M.Phil/Ph.D. where the university and UGC rules are applicable.",
+      "higherStudiesKn": "ವಿಶ್ವವಿದ್ಯಾಲಯ ಮತ್ತು ಯುಜಿಸಿ ನಿಯಮಗಳಿದ್ದಲ್ಲಿ ಎಂ.ಫಿಲ್/ಪಿಎಚ್‌ಡಿ.",
+      "futurePathways": "Relevant Bachelor's degree → M.A. → UGC-NET/KSET → Teaching or research.",
+      "futurePathwaysKn": "ಸಂಬಂಧಿತ ಪದವಿ → ಎಂ.ಎ → ಯುಜಿಸಿ-ನೆಟ್/KSET → ಅಧ್ಯಾಪನೆ ಅಥವಾ ಸಂಶೋಧನೆ.",
+      "eligibilityExplanation": "Subject-specific M.A. eligibility requires a relevant recognized bachelor's degree.",
+      "eligibilityExplanationKn": "ಎಂ.ಎಗೆ ಸಂಬಂಧಿತ ಮಾನ್ಯ ಪದವಿ ಅಗತ್ಯ; ವಿಷಯವನ್ನು ವಿಶ್ವವಿದ್ಯಾಲಯ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಪರಿಶೀಲಿಸಬೇಕು.",
+      "needs_verification": true,
+      "academic_year": "2026-27",
+      "last_verified": "2026-12-08",
+      "minimumEntryQualification": "Recognized Bachelor degree in the specified discipline",
+      "educationStage": "postgraduate",
+      "eligiblePreviousStreams": [
+        "bachelor"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Doctoral research or professional specialization",
+      "eligibilityConditions": "Subject-specific M.A. eligibility requires a relevant recognized bachelor's degree."
+    },
+    {
+      "id": "msc-postgraduate",
+      "name": "Master of Science (M.Sc.)",
+      "nameKn": "ಎಂ.ಎಸ್‌.ಸಿ. (ಮಾಸ್ಟರ್ ಆಫ್ ಸೈನ್ಸ್)",
+      "level": "after_12th",
+      "category": "study",
+      "pathGroup": "study",
+      "educationLevel": "postgraduate",
+      "eligibleAfter": [
+        "bachelor_science_bio",
+        "bachelor_science_maths"
+      ],
+      "allowedStreams": [
+        "science"
+      ],
+      "requiresMaths": false,
+      "requiresBiology": false,
+      "duration": "2 Years",
+      "durationKn": "೨ ವರ್ಷಗಳು",
+      "entranceExam": "University PG entrance or PGCET; subject-specific.",
+      "entranceExamKn": "ವಿಶ್ವವಿದ್ಯಾಲಯ ಪಿಜಿ ಪ್ರವೇಶ ಅಥವಾ ಪಿಜಿಸಿಇಟಿ; ವಿಷಯಾಧಾರಿತ.",
+      "overview": "Postgraduate study in a relevant science discipline.",
+      "overviewKn": "ಸಂಬಂಧಿತ ವಿಜ್ಞಾನ ವಿಭಾಗದಲ್ಲಿ ಸ್ನಾತಕೋತ್ತರ ಅಧ್ಯಯನ.",
+      "higherStudies": "Ph.D. or research/industry specialization.",
+      "higherStudiesKn": "ಪಿಎಚ್‌ಡಿ ಅಥವಾ ಸಂಶೋಧನೆ/ಉದ್ಯಮ ವಿಶೇಷತೆ.",
+      "futurePathways": "Relevant B.Sc./B.E. subject background → M.Sc. → research or specialist career.",
+      "futurePathwaysKn": "ಸಂಬಂಧಿತ ಬಿ.ಎಸ್‌ಸಿ/ಬಿ.ಇ ವಿಷಯ ಹಿನ್ನೆಲೆ → ಎಂ.ಎಸ್‌ಸಿ → ಸಂಶೋಧನೆ ಅಥವಾ ತಜ್ಞ ವೃತ್ತಿ.",
+      "needs_verification": true,
+      "academic_year": "2026-27",
+      "last_verified": "2026-12-08",
+      "minimumEntryQualification": "Recognized Bachelor degree in the specified discipline",
+      "educationStage": "postgraduate",
+      "eligiblePreviousStreams": [
+        "bachelor"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Doctoral research or professional specialization",
+      "eligibilityConditions": "Admission and minimum-mark rules vary by course and institution; check the current official notice."
+    },
+    {
+      "id": "mca-postgraduate",
+      "name": "Master of Computer Applications (MCA)",
+      "nameKn": "ಎಂ.ಸಿ‌.ಎ. (ಮಾಸ್ಟರ್ ಆಫ್ ಕಂಪ್ಯೂಟರ್ ಅಪ್ಲಿಕೇಷನ್ಸ್)",
+      "level": "after_12th",
+      "category": "study",
+      "pathGroup": "study",
+      "educationLevel": "postgraduate",
+      "eligibleAfter": [
+        "bachelor_engineering",
+        "bachelor_science_maths",
+        "bachelor_commerce"
+      ],
+      "allowedStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "requiresMaths": false,
+      "requiresBiology": false,
+      "duration": "2 Years",
+      "durationKn": "೨ ವರ್ಷಗಳು",
+      "entranceExam": "University/PGCET/MCA entrance as applicable; Mathematics eligibility varies.",
+      "entranceExamKn": "PGCET ಅಥವಾ ವಿಶ್ವವಿದ್ಯಾಲಯ MCA ಪ್ರವೇಶ; ಗಣಿತದ ಅರ್ಹತೆ ವಿಶ್ವವಿದ್ಯಾಲಯಾನುಸಾರ ಬದಲಾಗುತ್ತದೆ.",
+      "overview": "Postgraduate computer application and software systems degree.",
+      "overviewKn": "ಸಾಫ್ಟ್‌ವೇರ್ ಮತ್ತು ಕಂಪ್ಯೂಟರ್ ಅಪ್ಲಿಕೇಶನ್ ಕ್ಷೇತ್ರದ ಸ್ನಾತಕೋತ್ತರ ಪದವಿ.",
+      "higherStudies": "Ph.D. in Computer Science or specialist industry certifications.",
+      "higherStudiesKn": "ಕಂಪ್ಯೂಟರ್ ವಿಜ್ಞಾನ ಪಿಎಚ್‌ಡಿ ಅಥವಾ ತಜ್ಞ ಉದ್ಯಮ ಪ್ರಮಾಣಪತ್ರ.",
+      "futurePathways": "Recognized bachelor degree with applicable Mathematics eligibility → MCA → software career.",
+      "futurePathwaysKn": "ಅರ್ಹ ಗಣಿತ ಹಿನ್ನೆಲೆಯ ಪದವಿ → MCA → ಸಾಫ್ಟ್‌ವೇರ್ ವೃತ್ತಿ.",
+      "needs_verification": true,
+      "academic_year": "2026-27",
+      "last_verified": "2026-12-08",
+      "minimumEntryQualification": "Recognized Bachelor degree in the specified discipline",
+      "educationStage": "postgraduate",
+      "eligiblePreviousStreams": [
+        "bachelor"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Doctoral research or professional specialization",
+      "eligibilityConditions": "Admission and minimum-mark rules vary by course and institution; check the current official notice."
+    },
+    {
+      "id": "llb-3-year",
+      "name": "3-Year LL.B.",
+      "nameKn": "೩ ವರ್ಷಗಳ ಎಲ್‌ಎಲ್‌ಬಿ",
+      "level": "after_12th",
+      "category": "study",
+      "pathGroup": "study",
+      "educationLevel": "postgraduate",
+      "eligibleAfter": [
+        "bachelor_any"
+      ],
+      "allowedStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "requiresMaths": false,
+      "requiresBiology": false,
+      "duration": "3 Years",
+      "durationKn": "೩ ವರ್ಷಗಳು",
+      "entranceExam": "University admission or CLAT/CUET-PG only where applicable.",
+      "entranceExamKn": "ವಿಶ್ವವಿದ್ಯಾಲಯ ಪ್ರವೇಶ ಅಥವಾ CLAT/CUET-PG, ಅದು ಅನ್ವಯಿಸಿದಲ್ಲಿ ಮಾತ್ರ.",
+      "overview": "Three-year LL.B. for students who already hold a qualifying bachelor's degree.",
+      "overviewKn": "ಅರ್ಹ ಪದವಿ ಪೂರ್ಣಗೊಳಿಸಿದವರಿಗೆ ೩ ವರ್ಷಗಳ ಎಲ್‌ಎಲ್‌ಬಿ.",
+      "higherStudies": "LL.M. → Ph.D. in Law.",
+      "higherStudiesKn": "ಎಲ್‌ಎಲ್‌ಎಂ → ಕಾನೂನು ಪಿಎಚ್‌ಡಿ.",
+      "futurePathways": "Bachelor's degree → 3-year LL.B. → AIBE → practice or LL.M.",
+      "futurePathwaysKn": "ಪದವಿ → ೩ ವರ್ಷದ ಎಲ್‌ಎಲ್‌ಬಿ → AIBE → ಕಾನೂನು ವೃತ್ತಿ ಅಥವಾ ಎಲ್‌ಎಲ್‌ಎಂ.",
+      "needs_verification": true,
+      "academic_year": "2026-27",
+      "last_verified": "2026-12-08",
+      "minimumEntryQualification": "Recognized Bachelor degree in the specified discipline",
+      "educationStage": "postgraduate",
+      "eligiblePreviousStreams": [
+        "bachelor"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Doctoral research or professional specialization",
+      "eligibilityConditions": "Admission and minimum-mark rules vary by course and institution; check the current official notice."
+    },
+    {
+      "id": "llm-postgraduate",
+      "name": "Master of Laws (LL.M.)",
+      "nameKn": "ಎಲ್‌ಎಲ್‌ಎಂ (ಮಾಸ್ಟರ್ ಆಫ್ ಲಾಸ್)",
+      "level": "after_12th",
+      "category": "study",
+      "pathGroup": "study",
+      "educationLevel": "postgraduate",
+      "eligibleAfter": [
+        "bachelor_law"
+      ],
+      "allowedStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "requiresMaths": false,
+      "requiresBiology": false,
+      "duration": "1 or 2 Years",
+      "durationKn": "೧ ಅಥವಾ ೨ ವರ್ಷಗಳು",
+      "entranceExam": "University merit or CLAT-PG/CUET-PG where applicable.",
+      "entranceExamKn": "ವಿಶ್ವವಿದ್ಯಾಲಯ ಮೆರಿಟ್ ಅಥವಾ ಅನ್ವಯಿಸಿದಲ್ಲಿ CLAT-PG/CUET-PG.",
+      "overview": "Postgraduate legal specialization after a recognized LL.B. degree.",
+      "overviewKn": "ಮಾನ್ಯ ಎಲ್‌ಎಲ್‌ಬಿ ಪದವಿಯ ನಂತರದ ಕಾನೂನು ಸ್ನಾತಕೋತ್ತರ ವಿಶೇಷತೆ.",
+      "higherStudies": "Ph.D. in Law.",
+      "higherStudiesKn": "ಕಾನೂನು ಪಿಎಚ್‌ಡಿ.",
+      "needs_verification": true,
+      "academic_year": "2026-27",
+      "last_verified": "2026-12-08",
+      "minimumEntryQualification": "Recognized Bachelor degree in the specified discipline",
+      "educationStage": "postgraduate",
+      "eligiblePreviousStreams": [
+        "bachelor"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Doctoral research or professional specialization",
+      "eligibilityConditions": "Admission and minimum-mark rules vary by course and institution; check the current official notice."
+    },
+    {
+      "id": "bed-postgraduate",
+      "name": "Bachelor of Education (B.Ed.)",
+      "nameKn": "ಬಿಎಡ್ (ಬ್ಯಾಚುಲರ್ ಆಫ್ ಎಡ್ಯೂಕೇಶನ್)",
+      "level": "after_12th",
+      "category": "study",
+      "pathGroup": "study",
+      "educationLevel": "postgraduate",
+      "eligibleAfter": [
+        "bachelor_any"
+      ],
+      "allowedStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "requiresMaths": false,
+      "requiresBiology": false,
+      "duration": "2 Years",
+      "durationKn": "೨ ವರ್ಷಗಳು",
+      "entranceExam": "University/NCTE admission rules; state entrance where applicable.",
+      "entranceExamKn": "NCTE ಮತ್ತು ವಿಶ್ವವಿದ್ಯಾಲಯ ನಿಯಮ; ಅನ್ವಯಿಸಿದಲ್ಲಿ ರಾಜ್ಯ ಪ್ರವೇಶ ಪರೀಕ್ಷೆ.",
+      "overview": "Professional teacher education after a qualifying bachelor's degree.",
+      "overviewKn": "ಅರ್ಹ ಪದವಿಯ ನಂತರದ ಶಿಕ್ಷಕರ ಶಿಕ್ಷಣ ಪದವಿ.",
+      "higherStudies": "M.Ed., UGC-NET/KSET and Ph.D. in Education.",
+      "higherStudiesKn": "M.Ed., UGC-NET/KSET ಮತ್ತು ಶಿಕ್ಷಣ ಪಿಎಚ್‌ಡಿ.",
+      "needs_verification": true,
+      "academic_year": "2026-27",
+      "last_verified": "2026-12-08",
+      "minimumEntryQualification": "Recognized Bachelor degree in the specified discipline",
+      "educationStage": "postgraduate",
+      "eligiblePreviousStreams": [
+        "bachelor"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Doctoral research or professional specialization",
+      "eligibilityConditions": "Admission and minimum-mark rules vary by course and institution; check the current official notice."
+    },
+    {
+      "id": "phd-doctorate",
+      "name": "Doctor of Philosophy (Ph.D.)",
+      "nameKn": "ಪಿಎಚ್‌ಡಿ (ಡಾಕ್ಟರ್ ಆಫ್ ಫಿಲಾಸಫಿ)",
+      "level": "after_12th",
+      "category": "study",
+      "pathGroup": "study",
+      "educationLevel": "doctorate",
+      "eligibleAfter": [
+        "master_any"
+      ],
+      "allowedStreams": [
+        "science",
+        "commerce",
+        "arts"
+      ],
+      "requiresMaths": false,
+      "requiresBiology": false,
+      "duration": "Typically 3-6 Years",
+      "durationKn": "ಸಾಮಾನ್ಯವಾಗಿ ೩-೬ ವರ್ಷಗಳು",
+      "entranceExam": "National/University entrance and interview as applicable.",
+      "entranceExamKn": "ರಾಷ್ಟ್ರೀಯ/ವಿಶ್ವವಿದ್ಯಾಲಯ ಪ್ರವೇಶ ಮತ್ತು ಸಂದರ್ಶನ.",
+      "overview": "Advanced research degree requiring a relevant postgraduate qualification.",
+      "overviewKn": "ಸಂಬಂಧಿತ ಸ್ನಾತಕೋತ್ತರ ಅರ್ಹತೆಯ ಅಗತ್ಯವಿರುವ ಉನ್ನತ ಸಂಶೋಧನಾ ಪದವಿ.",
+      "needs_verification": true,
+      "academic_year": "2026-27",
+      "last_verified": "2026-12-08",
+      "minimumEntryQualification": "Recognized Master degree in a relevant discipline",
+      "educationStage": "doctorate",
+      "eligiblePreviousStreams": [
+        "master"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Research, teaching or advanced professional specialization",
+      "eligibilityConditions": "Admission and minimum-mark rules vary by course and institution; check the current official notice."
+    },
+    {
+      "id": "law-integrated-bcom-llb",
+      "name": "5-Year Integrated B.Com LL.B.",
+      "nameKn": "೫ ವರ್ಷಗಳ ಬಿ.ಕಾಂ ಎಲ್‌ಎಲ್‌ಬಿ",
+      "level": "after_12th",
+      "category": "study",
+      "pathGroup": "study",
+      "educationLevel": "undergraduate",
+      "eligibleAfter": [
+        "puc_commerce",
+        "puc_arts"
+      ],
+      "allowedStreams": [
+        "commerce",
+        "arts"
+      ],
+      "requiresMaths": false,
+      "requiresBiology": false,
+      "duration": "5 Years",
+      "durationKn": "೫ ವರ್ಷಗಳು",
+      "entranceExam": "CLAT/other university or state law entrance as applicable.",
+      "entranceExamKn": "ಅನ್ವಯಿಸಿದಲ್ಲಿ CLAT ಅಥವಾ ವಿಶ್ವವಿದ್ಯಾಲಯ/ರಾಜ್ಯ ಕಾನೂನು ಪ್ರವೇಶ.",
+      "overview": "Integrated commerce and law degree; eligibility, admissions and subject combinations vary by university.",
+      "overviewKn": "ವಾಣಿಜ್ಯ ಮತ್ತು ಕಾನೂನು ಸಂಯೋಜಿತ ಪದವಿ; ವಿಶ್ವವಿದ್ಯಾಲಯಾನುಸಾರ ಅರ್ಹತೆ ಮತ್ತು ಪ್ರವೇಶ ಬದಲಾಗಬಹುದು.",
+      "needs_verification": true,
+      "academic_year": "2026-27",
+      "last_verified": "2026-12-08",
+      "minimumEntryQualification": "2nd PUC / Class 12 Commerce; institution-specific subject requirements apply OR 2nd PUC / Class 12 Arts or Humanities",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "commerce",
+        "arts"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Admission and minimum-mark rules vary by course and institution; check the current official notice."
+    },
+    {
+      "id": "lateral-be-ece",
+      "name": "B.E. Electronics / ECE (Diploma Lateral Entry)",
+      "nameKn": "ಬಿ.ಇ. ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್/ECE (ಡಿಪ್ಲೊಮಾ ಲ್ಯಾಟರಲ್)",
+      "level": "after_12th",
+      "category": "study",
+      "pathGroup": "diploma_technical",
+      "educationLevel": "undergraduate",
+      "eligibleAfter": [
+        "diploma_ece",
+        "diploma_eee"
+      ],
+      "allowedStreams": [
+        "science"
+      ],
+      "requiresMaths": true,
+      "requiresBiology": false,
+      "duration": "3 Years after Diploma",
+      "durationKn": "ಡಿಪ್ಲೊಮಾ ನಂತರ ೩ ವರ್ಷಗಳು",
+      "entranceExam": "Karnataka DCET.",
+      "entranceExamKn": "ಕರ್ನಾಟಕ ಡಿಸಿಇಟಿ.",
+      "needs_verification": true,
+      "academic_year": "2026-27",
+      "last_verified": "2026-12-08",
+      "minimumEntryQualification": "Recognized Diploma in the specified eligible branch",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "diploma"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Admission and minimum-mark rules vary by course and institution; check the current official notice."
+    },
+    {
+      "id": "lateral-be-eee",
+      "name": "B.E. Electrical & Electronics (Diploma Lateral Entry)",
+      "nameKn": "ಬಿ.ಇ. Electrical & Electronics (ಡಿಪ್ಲೊಮಾ ಲ್ಯಾಟರಲ್)",
+      "level": "after_12th",
+      "category": "study",
+      "pathGroup": "diploma_technical",
+      "educationLevel": "undergraduate",
+      "eligibleAfter": [
+        "diploma_eee",
+        "diploma_electronics"
+      ],
+      "allowedStreams": [
+        "science"
+      ],
+      "requiresMaths": true,
+      "requiresBiology": false,
+      "duration": "3 Years after Diploma",
+      "durationKn": "ಡಿಪ್ಲೊಮಾ ನಂತರ ೩ ವರ್ಷಗಳು",
+      "entranceExam": "Karnataka DCET.",
+      "entranceExamKn": "ಕರ್ನಾಟಕ ಡಿಸಿಇಟಿ.",
+      "needs_verification": true,
+      "academic_year": "2026-27",
+      "last_verified": "2026-12-08",
+      "minimumEntryQualification": "Recognized Diploma in the specified eligible branch",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "diploma"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Admission and minimum-mark rules vary by course and institution; check the current official notice."
+    },
+    {
+      "id": "lateral-be-mechatronics",
+      "name": "B.E. Mechatronics (Diploma Lateral Entry)",
+      "nameKn": "ಬಿ.ಇ. ಮೆಕ್ಯಾಟ್ರಾನಿಕ್ಸ್ (ಡಿಪ್ಲೊಮಾ ಲ್ಯಾಟರಲ್)",
+      "level": "after_12th",
+      "category": "study",
+      "pathGroup": "diploma_technical",
+      "educationLevel": "undergraduate",
+      "eligibleAfter": [
+        "diploma_mechatronics",
+        "diploma_mechanical"
+      ],
+      "allowedStreams": [
+        "science"
+      ],
+      "requiresMaths": true,
+      "requiresBiology": false,
+      "duration": "3 Years after Diploma",
+      "durationKn": "ಡಿಪ್ಲೊಮಾ ನಂತರ ೩ ವರ್ಷಗಳು",
+      "entranceExam": "Karnataka DCET.",
+      "entranceExamKn": "ಕರ್ನಾಟಕ ಡಿಸಿಇಟಿ.",
+      "needs_verification": true,
+      "academic_year": "2026-27",
+      "last_verified": "2026-12-08",
+      "minimumEntryQualification": "Recognized Diploma in the specified eligible branch",
+      "educationStage": "undergraduate",
+      "eligiblePreviousStreams": [
+        "diploma"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Relevant postgraduate study or professional qualification",
+      "eligibilityConditions": "Admission and minimum-mark rules vary by course and institution; check the current official notice."
+    },
+    {
+      "id": "diploma-employment-pathway",
+      "name": "Employment after a Recognized Diploma",
+      "nameKn": "ಮಾನ್ಯ ಡಿಪ್ಲೊಮಾ ನಂತರ ಉದ್ಯೋಗ",
+      "level": "after_12th",
+      "category": "skill",
+      "pathGroup": "skill",
+      "educationLevel": "employment",
+      "eligibleAfter": [
+        "diploma_any"
+      ],
+      "allowedStreams": [
+        "all"
+      ],
+      "requiredSubjects": [],
+      "requiresMaths": false,
+      "requiresBiology": false,
+      "duration": "Varies by role and employer",
+      "durationKn": "ಹುದ್ದೆ ಮತ್ತು ಉದ್ಯೋಗದಾತರ ಪ್ರಕಾರ ಬದಲಾಗುತ್ತದೆ",
+      "eligibility": "Vacancy-specific; the employer or recruiting authority decides the accepted Diploma branch, marks, experience and other requirements.",
+      "eligibilityKn": "ಹುದ್ದೆಯ ಅಧಿಸೂಚನೆಯ ಪ್ರಕಾರ ಡಿಪ್ಲೊಮಾ ಶಾಖೆ, ಅಂಕ, ಅನುಭವ ಮತ್ತು ಇತರ ಅರ್ಹತೆಗಳನ್ನು ಉದ್ಯೋಗದಾತರು ನಿರ್ಧರಿಸುತ್ತಾರೆ.",
+      "minimumEntryQualification": "Recognized Diploma; the specific vacancy may require a particular branch or additional qualifications.",
+      "educationStage": "employment",
+      "eligiblePreviousStreams": [
+        "diploma"
+      ],
+      "nextPossibleEducationStage": "Employment progression or eligible higher study",
+      "eligibilityConditions": "Check the current official employer or recruitment notice; this is a general pathway, not a job offer or guaranteed eligibility.",
+      "overview": "Explore branch-related vacancies only where the current employer or official recruitment notice accepts the student's Diploma.",
+      "overviewKn": "ಪ್ರಸ್ತುತ ಉದ್ಯೋಗದಾತ ಅಥವಾ ಅಧಿಕೃತ ನೇಮಕಾತಿ ಅಧಿಸೂಚನೆ ವಿದ್ಯಾರ್ಥಿಯ ಡಿಪ್ಲೊಮಾವನ್ನು ಒಪ್ಪುವ ಹುದ್ದೆಗಳನ್ನು ಮಾತ್ರ ಪರಿಶೀಲಿಸಿ.",
+      "needs_verification": true,
+      "verifyFlag": true,
+      "academic_year": "2026-27",
+      "last_verified": "2026-12-08"
+    },
+    {
+      "id": "iti-employment-pathway",
+      "name": "Trade-Related Employment after ITI",
+      "nameKn": "ಐಟಿಐ ನಂತರ ಟ್ರೇಡ್ ಸಂಬಂಧಿತ ಉದ್ಯೋಗ",
+      "level": "after_10th",
+      "category": "skill",
+      "pathGroup": "skill",
+      "educationLevel": "employment",
+      "eligibleAfter": [
+        "iti_any"
+      ],
+      "allowedStreams": [
+        "all"
+      ],
+      "requiredSubjects": [],
+      "requiresMaths": false,
+      "requiresBiology": false,
+      "duration": "Varies by role and employer",
+      "durationKn": "ಹುದ್ದೆ ಮತ್ತು ಉದ್ಯೋಗದಾತರ ಪ್ರಕಾರ ಬದಲಾಗುತ್ತದೆ",
+      "eligibility": "Vacancy-specific; the employer or recruiting authority decides the accepted ITI trade, certificate, experience and other requirements.",
+      "eligibilityKn": "ಹುದ್ದೆಯ ಅಧಿಸೂಚನೆ ಪ್ರಕಾರ ಐಟಿಐ ಟ್ರೇಡ್, ಪ್ರಮಾಣಪತ್ರ, ಅನುಭವ ಮತ್ತು ಇತರ ಅರ್ಹತೆಗಳನ್ನು ಉದ್ಯೋಗದಾತರು ನಿರ್ಧರಿಸುತ್ತಾರೆ.",
+      "minimumEntryQualification": "Recognized ITI qualification; the specific vacancy may require a particular trade or additional qualifications.",
+      "educationStage": "employment",
+      "eligiblePreviousStreams": [
+        "iti"
+      ],
+      "nextPossibleEducationStage": "Employment progression or eligible advanced skill training",
+      "eligibilityConditions": "Check the current official employer or recruitment notice; this is a general pathway, not a job offer or guaranteed eligibility.",
+      "overview": "Explore trade-related vacancies only where the current employer or official recruitment notice accepts the student's ITI trade.",
+      "overviewKn": "ಪ್ರಸ್ತುತ ಉದ್ಯೋಗದಾತ ಅಥವಾ ಅಧಿಕೃತ ನೇಮಕಾತಿ ಅಧಿಸೂಚನೆ ವಿದ್ಯಾರ್ಥಿಯ ಐಟಿಐ ಟ್ರೇಡ್ ಅನ್ನು ಒಪ್ಪುವ ಹುದ್ದೆಗಳನ್ನು ಮಾತ್ರ ಪರಿಶೀಲಿಸಿ.",
+      "needs_verification": true,
+      "verifyFlag": true,
+      "academic_year": "2026-27",
+      "last_verified": "2026-12-08"
     },
     {
       "id": "mba-postgraduate",
@@ -14098,7 +15691,18 @@ window.FALLBACK_DATA = {
         "noteKn": "ರಾಜ್ಯದ ಎಂಬಿಎ ಸೀಟುಗಳ ಅಧಿಕೃತ ಕೌನ್ಸೆಲಿಂಗ್ ಪೋರ್ಟಲ್."
       },
       "verifyFlag": false,
-      "lastVerified": "2024 (KEA PGCET)"
+      "lastVerified": "2024 (KEA PGCET)",
+      "academic_year": "2026-27",
+      "last_verified": "2024 (KEA PGCET)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Recognized Bachelor degree in the specified discipline",
+      "educationStage": "postgraduate",
+      "eligiblePreviousStreams": [
+        "bachelor"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Doctoral research or professional specialization",
+      "eligibilityConditions": "Requires completion of a recognised 3 or 4-year Bachelor's Degree in any discipline with minimum 50% marks (45% for SC/ST/Cat-1 of Karnataka). NOT available directly after PUC/10th."
     },
     {
       "id": "mtech-postgraduate",
@@ -14167,7 +15771,18 @@ window.FALLBACK_DATA = {
         "noteKn": "ಎಂ.ಟೆಕ್ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
       },
       "verifyFlag": false,
-      "lastVerified": "2024"
+      "lastVerified": "2024",
+      "academic_year": "2026-27",
+      "last_verified": "2024",
+      "needs_verification": false,
+      "minimumEntryQualification": "Recognized Bachelor degree in the specified discipline",
+      "educationStage": "postgraduate",
+      "eligiblePreviousStreams": [
+        "bachelor"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Doctoral research or professional specialization",
+      "eligibilityConditions": "Requires completion of B.E. / B.Tech in a relevant branch. NOT available after 10th or PUC."
     },
     {
       "id": "mcom-postgraduate",
@@ -14235,7 +15850,18 @@ window.FALLBACK_DATA = {
         "noteKn": "ರಾಜ್ಯದ ಎಲ್ಲಾ ವಿಶ್ವವಿದ್ಯಾಲಯಗಳ ಪಿಜಿ ಪ್ರವೇಶ ಪೋರ್ಟಲ್."
       },
       "verifyFlag": false,
-      "lastVerified": "2024"
+      "lastVerified": "2024",
+      "academic_year": "2026-27",
+      "last_verified": "2024",
+      "needs_verification": false,
+      "minimumEntryQualification": "Recognized Bachelor degree in the specified discipline",
+      "educationStage": "postgraduate",
+      "eligiblePreviousStreams": [
+        "bachelor"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Doctoral research or professional specialization",
+      "eligibilityConditions": "Requires completion of B.Com, BBA, or BBM with minimum 50% marks. NOT available directly after PUC/10th."
     },
     {
       "id": "civil-services-upsc-postdegree",
@@ -14313,7 +15939,18 @@ window.FALLBACK_DATA = {
         "noteKn": "ಅಧಿಕೃತ ಪರೀಕ್ಷಾ ಅಧಿಸೂಚನೆ ಮತ್ತು ಅರ್ಜಿ ಪೋರ್ಟಲ್."
       },
       "verifyFlag": false,
-      "lastVerified": "2024 (UPSC Notification)"
+      "lastVerified": "2024 (UPSC Notification)",
+      "academic_year": "2026-27",
+      "last_verified": "2024 (UPSC Notification)",
+      "needs_verification": false,
+      "minimumEntryQualification": "Recognized Bachelor degree in the specified discipline",
+      "educationStage": "government",
+      "eligiblePreviousStreams": [
+        "bachelor"
+      ],
+      "requiredSubjects": [],
+      "nextPossibleEducationStage": "Employment or career progression under current recruitment rules",
+      "eligibilityConditions": "Must hold a recognised Bachelor's Degree in any discipline (B.A., B.Sc, B.Com, B.E., MBBS, etc.) and be at least 21 years of age. NOT eligible with only 10th or PUC."
     }
   ],
   "colleges": [

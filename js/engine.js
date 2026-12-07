@@ -43,7 +43,20 @@
         (typeof window !== 'undefined' && window.FALLBACK_DATA ? window.FALLBACK_DATA.courses : []);
 
       // 1. Normalize intake inputs
-      const normQual = (qualification || '10th').toLowerCase().trim();
+      const rawQual = (qualification || '10th').toLowerCase().trim();
+      const qualificationAliases = {
+        after10: '10th',
+        after_10th: '10th',
+        sslc: '10th',
+        after12: 'puc_completed',
+        after_12th: 'puc_completed',
+        '12th': 'puc_completed',
+        pu: 'puc_completed',
+        bachelors: 'bachelor',
+        degree: 'bachelor',
+        postgraduate: 'master'
+      };
+      const normQual = qualificationAliases[rawQual] || rawQual;
       const normStream = (stream || 'any').toLowerCase().trim();
       const normBranchOrTrade = (branchOrTrade || '').toLowerCase().trim();
       const userInterests = Array.isArray(interests) ? interests.map(i => i.toLowerCase().trim()) : [];
@@ -88,6 +101,7 @@
       const isDiploma = (normQual === 'diploma');
       const isITI = (normQual === 'iti');
       const isBachelor = (normQual === 'bachelor' || normQual === 'bachelors' || normQual === 'degree');
+      const isMaster = (normQual === 'master' || normQual === 'postgraduate');
 
       const eligibleList = [];
       const ineligibleList = [];
@@ -95,6 +109,35 @@
 
       // 2. Iterate through courses and apply official qualification and eligibility rules
       allCourses.forEach(course => {
+        const isPostgraduateCourse = course.educationLevel === 'postgraduate' || course.educationLevel === 'doctorate';
+        const isPost10Course = course.level === 'after_10th' || course.level === 'after10';
+        const isPostPUCourse = course.level === 'after_12th' || course.level === 'after12';
+        const isLateralDegree = course.id.startsWith('lateral-be-');
+        const eligibleAfter = course.eligibleAfter || [];
+        const isDiplomaCourse = (course.educationLevel === 'diploma' || /diploma/i.test(course.name)) &&
+          course.id !== 'd-pharm-after-12th';
+
+        if (is10th && (!isPost10Course || isLateralDegree || !eligibleAfter.includes('10th'))) return;
+        if (isPUC) {
+          const streamEntry = `puc_${normStream}`;
+          if (!isPostPUCourse || isPostgraduateCourse || isDiplomaCourse || isLateralDegree ||
+              !eligibleAfter.includes(streamEntry)) return;
+        }
+        if (isDiploma && (isPost10Course || !eligibleAfter.some(entry => entry.startsWith('diploma_')))) return;
+        if (isITI && !(course.id === 'apprenticeship-pmkvy' ||
+            eligibleAfter.some(entry => entry === `iti_${normBranchOrTrade}`) ||
+            eligibleAfter.includes('iti_any') ||
+            course.id === 'iti-lateral-diploma-mech' && ['fitter', 'turner', 'machinist'].includes(normBranchOrTrade) ||
+            course.id === 'iti-lateral-diploma-eee' && normBranchOrTrade === 'electrician')) return;
+        if (isBachelor && !(isPostgraduateCourse ||
+            eligibleAfter.some(entry => entry.startsWith('bachelor_')) ||
+            ['ca-chartered-accountant', 'cs-company-secretary', 'cma-cost-accountant'].includes(course.id))) return;
+        if (isMaster && !(
+            course.educationLevel === 'doctorate' && eligibleAfter.some(entry => entry.startsWith('master_')) ||
+            (course.educationLevel === 'government' || course.category === 'govt_defence') &&
+              eligibleAfter.some(entry => entry.startsWith('bachelor_'))
+          )) return;
+
         const check = PathwayEngine.evaluateEligibility(course, {
           qualification: normQual,
           stream: normStream,
@@ -108,7 +151,8 @@
           isPUC,
           isDiploma,
           isITI,
-          isBachelor
+          isBachelor,
+          isMaster
         });
 
         if (check.isFutureStep) {
@@ -210,7 +254,7 @@
      * Internal eligibility evaluator for a single course against student profile
      */
     evaluateEligibility: function(course, student) {
-      const { qualification, stream, branchOrTrade, subjectSet, hasPhysics, hasChemistry, hasMaths, hasBiology, is10th, isPUC, isDiploma, isITI, isBachelor } = student;
+      const { qualification, stream, branchOrTrade, subjectSet, hasPhysics, hasChemistry, hasMaths, hasBiology, is10th, isPUC, isDiploma, isITI, isBachelor, isMaster } = student;
 
       // -------------------------------------------------------------
       // RULE 0: POSTGRADUATE SEPARATION
@@ -218,7 +262,7 @@
       // They are NEVER immediate next options for 10th or PUC!
       // -------------------------------------------------------------
       if (course.educationLevel === 'postgraduate' || course.id.includes('postgraduate') || course.id === 'civil-services-upsc-postdegree') {
-        if (!isBachelor) {
+        if (!isBachelor && !isMaster) {
           return {
             eligible: false,
             isFutureStep: true,
@@ -263,6 +307,14 @@
       // RULE 2: AFTER ITI (TRADE-SPECIFIC)
       // -------------------------------------------------------------
       if (isITI) {
+        if (course.educationLevel === 'employment') {
+          return {
+            eligible: true,
+            isFutureStep: false,
+            reason: 'Trade-related employment may be available; check the current employer or official recruitment notice for accepted trades and requirements.',
+            reasonKn: 'ಟ್ರೇಡ್ ಸಂಬಂಧಿತ ಉದ್ಯೋಗ ಲಭ್ಯವಿರಬಹುದು; ಸ್ವೀಕರಿಸುವ ಟ್ರೇಡ್ ಮತ್ತು ಅರ್ಹತೆಗಳಿಗಾಗಿ ಪ್ರಸ್ತುತ ಉದ್ಯೋಗ/ನೇಮಕಾತಿ ಅಧಿಸೂಚನೆ ಪರಿಶೀಲಿಸಿ.'
+          };
+        }
         // ITI students can take:
         // 1. NAPS Apprenticeship (open to all ITI trades)
         if (course.id === 'iti-apprenticeship-naps' || course.id === 'apprenticeship-pmkvy') {
@@ -343,6 +395,14 @@
       // RULE 3: AFTER DIPLOMA (BRANCH-SPECIFIC)
       // -------------------------------------------------------------
       if (isDiploma) {
+        if (course.educationLevel === 'employment') {
+          return {
+            eligible: true,
+            isFutureStep: false,
+            reason: 'Diploma-related employment may be available; check the current employer or official recruitment notice for accepted branches and requirements.',
+            reasonKn: 'ಡಿಪ್ಲೊಮಾ ಸಂಬಂಧಿತ ಉದ್ಯೋಗ ಲಭ್ಯವಿರಬಹುದು; ಸ್ವೀಕರಿಸುವ ಶಾಖೆ ಮತ್ತು ಅರ್ಹತೆಗಳಿಗಾಗಿ ಪ್ರಸ್ತುತ ಉದ್ಯೋಗ/ನೇಮಕಾತಿ ಅಧಿಸೂಚನೆ ಪರಿಶೀಲಿಸಿ.'
+          };
+        }
         // Lateral entry to B.E. via DCET
         if (course.id === 'lateral-be-cse-ise') {
           if (branchOrTrade === 'cse' || branchOrTrade === 'ise' || branchOrTrade.includes('computer')) {
@@ -380,22 +440,44 @@
           }
         }
 
-        if (course.id === 'lateral-be-civil') {
-          if (['civil', 'architecture'].includes(branchOrTrade)) {
+        const diplomaBranchRules = {
+          'lateral-be-civil': {
+            branches: ['civil', 'architecture'],
+            label: 'Civil Engineering',
+            labelKn: 'ಸಿವಿಲ್ ಇಂಜಿನಿಯರಿಂಗ್'
+          },
+          'lateral-be-ece': {
+            branches: ['ece', 'eee', 'electronics', 'instrumentation'],
+            label: 'Electronics / ECE',
+            labelKn: 'ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್ / ECE'
+          },
+          'lateral-be-eee': {
+            branches: ['eee', 'electronics', 'instrumentation', 'mechatronics'],
+            label: 'Electrical & Electronics',
+            labelKn: 'ಎಲೆಕ್ಟ್ರಿಕಲ್ ಮತ್ತು ಎಲೆಕ್ಟ್ರಾನಿಕ್ಸ್'
+          },
+          'lateral-be-mechatronics': {
+            branches: ['mechatronics', 'mechanical', 'automobile'],
+            label: 'Mechatronics',
+            labelKn: 'ಮೆಕ್ಯಾಟ್ರಾನಿಕ್ಸ್'
+          }
+        };
+        const lateralRule = diplomaBranchRules[course.id];
+        if (lateralRule) {
+          if (lateralRule.branches.includes(branchOrTrade)) {
             return {
               eligible: true,
               isFutureStep: false,
-              reason: 'Eligible for direct entry to 2nd year B.E. Civil Engineering via DCET.',
-              reasonKn: 'ಸಿವಿಲ್ ಡಿಪ್ಲೊಮಾ ಮುಗಿಸಿದವರಿಗೆ ಡಿಸಿಇಟಿ ಮೂಲಕ ಬಿ.ಇ. ಸಿವಿಲ್ ೨ನೇ ವರ್ಷಕ್ಕೆ ನೇರ ಪ್ರವೇಶ.'
-            };
-          } else {
-            return {
-              eligible: false,
-              isFutureStep: false,
-              reason: 'Reserved for Diploma in Civil Engineering or Architecture Assistantship.',
-              reasonKn: 'ಸಿವಿಲ್ ಡಿಪ್ಲೊಮಾ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಮಾತ್ರ ಲಭ್ಯ.'
+              reason: `Related Diploma branch may qualify for ${lateralRule.label} B.E. lateral entry through DCET; verify the current DTE seat matrix.`,
+              reasonKn: `ಸಂಬಂಧಿತ ಡಿಪ್ಲೊಮಾ ಶಾಖೆಗೆ DCET ಮೂಲಕ ${lateralRule.labelKn} ಬಿ.ಇ. ಲ್ಯಾಟರಲ್ ಪ್ರವೇಶ ಸಾಧ್ಯ; ಪ್ರಸ್ತುತ DTE ಸೀಟ್ ಪಟ್ಟಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.`
             };
           }
+          return {
+            eligible: false,
+            isFutureStep: false,
+            reason: `This Diploma branch is not listed for the ${lateralRule.label} lateral-entry pathway.`,
+            reasonKn: `ಈ ಡಿಪ್ಲೊಮಾ ಶಾಖೆಯು ${lateralRule.labelKn} ಲ್ಯಾಟರಲ್ ಪ್ರವೇಶಕ್ಕೆ ಹೊಂದಿಕೆಯಾಗುವುದಿಲ್ಲ.`
+          };
         }
 
         // Open government/police routes for diploma holders
@@ -427,12 +509,57 @@
       }
 
       // -------------------------------------------------------------
-      // RULE 4: AFTER BACHELOR'S DEGREE
+      // RULE 4: AFTER MASTER'S DEGREE
+      // -------------------------------------------------------------
+      if (isMaster) {
+        if (course.educationLevel === 'doctorate') {
+          return {
+            eligible: true,
+            isFutureStep: false,
+            reason: 'A relevant recognized Master’s degree is the normal entry qualification for doctoral study; verify the university’s subject, marks and entrance requirements.',
+            reasonKn: 'ಸಂಬಂಧಿತ ಮಾನ್ಯ ಸ್ನಾತಕೋತ್ತರ ಪದವಿ ಪಿಎಚ್‌ಡಿ ಪ್ರವೇಶದ ಸಾಮಾನ್ಯ ಅರ್ಹತೆ; ವಿಷಯ, ಅಂಕ ಮತ್ತು ಪ್ರವೇಶ ಪರೀಕ್ಷೆಯನ್ನು ವಿಶ್ವವಿದ್ಯಾಲಯದಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.'
+          };
+        }
+        if (course.educationLevel === 'government' || course.category === 'govt_defence') {
+          return {
+            eligible: true,
+            isFutureStep: false,
+            reason: 'A Master’s degree holder may apply where the current recruitment notification accepts the qualification.',
+            reasonKn: 'ಪ್ರಸ್ತುತ ನೇಮಕಾತಿ ಅಧಿಸೂಚನೆ ಈ ಅರ್ಹತೆಯನ್ನು ಒಪ್ಪಿದರೆ ಸ್ನಾತಕೋತ್ತರ ಪದವೀಧರರು ಅರ್ಜಿ ಸಲ್ಲಿಸಬಹುದು.'
+          };
+        }
+        return {
+          eligible: false,
+          isFutureStep: false,
+          reason: 'This is not a progression option after a Master’s degree.',
+          reasonKn: 'ಸ್ನಾತಕೋತ್ತರ ಪದವಿಯ ನಂತರ ಇದು ಮುಂದಿನ ಹಂತದ ಆಯ್ಕೆಯಲ್ಲ.'
+        };
+      }
+
+      // -------------------------------------------------------------
+      // RULE 5: AFTER BACHELOR'S DEGREE
       // -------------------------------------------------------------
       if (isBachelor) {
+        if (course.educationLevel === 'doctorate') {
+          return {
+            eligible: false,
+            isFutureStep: true,
+            reason: 'Ph.D. requires completion of a relevant postgraduate degree and university eligibility; it is not an immediate option after a bachelor degree.',
+            reasonKn: 'ಪಿಎಚ್‌ಡಿಗೆ ಸಂಬಂಧಿತ ಸ್ನಾತಕೋತ್ತರ ಪದವಿ ಪೂರ್ಣಗೊಳಿಸಿರಬೇಕು; ಇದು ಪದವಿಯ ನಂತರದ ತಕ್ಷಣದ ಆಯ್ಕೆಯಲ್ಲ.',
+            needsVerification: true
+          };
+        }
         if (course.educationLevel === 'postgraduate' || course.id === 'civil-services-upsc-postdegree') {
+          const degree = (branchOrTrade || '').toLowerCase().trim();
+          const isEngineering = ['b_e_btech', 'engineering', 'btech', 'be'].includes(degree);
+          const isCommerce = ['bcom_bba', 'commerce', 'bcom', 'bba', 'bbm'].includes(degree);
+          const isScienceBio = ['bsc_bio', 'science_bio', 'bsc-bio'].includes(degree);
+          const isScienceMaths = ['bsc_maths', 'science_maths', 'bsc-maths'].includes(degree);
+          const isArts = ['ba_humanities', 'arts', 'ba', 'bachelor-arts', 'humanities'].includes(degree);
+          const isLaw = ['bachelor_law', 'law', 'llb', 'ba-llb', 'bba-llb', 'bcom-llb'].includes(degree);
+
           // Check specific degree match:
-          if (course.id === 'mtech-postgraduate' && branchOrTrade !== 'engineering') {
+          if (course.id === 'mtech-postgraduate' && !isEngineering) {
             return {
               eligible: false,
               isFutureStep: false,
@@ -440,7 +567,7 @@
               reasonKn: 'ಎಂ.ಟೆಕ್ ಪ್ರವೇಶಕ್ಕೆ ಬಿ.ಇ. / ಬಿ.ಟೆಕ್ ಪದವಿ ಕಡ್ಡಾಯ.'
             };
           }
-          if (course.id === 'mcom-postgraduate' && branchOrTrade !== 'commerce') {
+          if (course.id === 'mcom-postgraduate' && !isCommerce) {
             return {
               eligible: false,
               isFutureStep: false,
@@ -448,11 +575,84 @@
               reasonKn: 'ಎಂ.ಕಾಂ ಪ್ರವೇಶಕ್ಕೆ ಬಿಕಾಂ ಅಥವಾ ಬಿಬಿಎ ಪದವಿ ಕಡ್ಡಾಯ.'
             };
           }
+          if (course.id === 'ma-postgraduate' && !(isArts || isCommerce || isScienceBio || isScienceMaths)) {
+            return {
+              eligible: false,
+              isFutureStep: false,
+              reason: 'M.A. usually requires a relevant undergraduate degree or subject background; this combination needs university verification.',
+              reasonKn: 'ಎಂ.ಎ ಪ್ರವೇಶಕ್ಕೆ ಸಾಮಾನ್ಯವಾಗಿ ಸಂಬಂಧಿತ ಪದವಿ ಅಥವಾ ವಿಷಯದ ಹಿನ್ನೆಲೆ ಬೇಕು; ವಿಶ್ವವಿದ್ಯಾಲಯ ನಿಯಮ ಪರಿಶೀಲಿಸಬೇಕು.',
+              needsVerification: true
+            };
+          }
+          if (course.id === 'msc-postgraduate' && !(isScienceBio || isScienceMaths)) {
+            return {
+              eligible: false,
+              isFutureStep: false,
+              reason: 'M.Sc requires a relevant science undergraduate degree and subject combination.',
+              reasonKn: 'ಎಂ.ಎಸ್‌ಸಿ ಪ್ರವೇಶಕ್ಕೆ ಸಂಬಂಧಿತ ವಿಜ್ಞಾನ ಪದವಿ ಮತ್ತು ವಿಷಯ ಸಂಯೋಜನೆ ಕಡ್ಡಾಯ.'
+            };
+          }
+          if (course.id === 'mca-postgraduate' && !(isEngineering || isScienceMaths)) {
+            return {
+              eligible: false,
+              isFutureStep: false,
+              reason: 'MCA eligibility depends on the university rules and Mathematics requirement.',
+              reasonKn: 'MCA ಅರ್ಹತೆಯು ವಿಶ್ವವಿದ್ಯಾಲಯ ನಿಯಮಗಳು ಮತ್ತು ಗಣಿತದ ಅವಶ್ಯಕತೆಗೆ ಒಳಪಟ್ಟಿರುತ್ತದೆ.',
+              needsVerification: true
+            };
+          }
+          if (course.id === 'llb-3-year' && !degree) {
+            return {
+              eligible: false,
+              isFutureStep: false,
+              reason: '3-year LL.B requires a qualifying bachelor degree and minimum marks; select the degree category.',
+              reasonKn: '೩ ವರ್ಷಗಳ ಎಲ್‌ಎಲ್‌ಬಿಗೆ ಅರ್ಹ ಪದವಿ ಮತ್ತು ಕನಿಷ್ಠ ಅಂಕಗಳ ಅಗತ್ಯ; ಪದವಿ ವರ್ಗವನ್ನು ಆಯ್ಕೆಮಾಡಿ.',
+              needsVerification: true
+            };
+          }
+          if (course.id === 'llm-postgraduate' && !isLaw) {
+            return {
+              eligible: false,
+              isFutureStep: false,
+              reason: 'LL.M requires a recognized 3-year or 5-year LL.B. degree.',
+              reasonKn: 'ಎಲ್‌ಎಲ್‌ಎಂಗೆ ಮಾನ್ಯತೆ ಪಡೆದ ೩ ಅಥವಾ ೫ ವರ್ಷದ ಎಲ್‌ಎಲ್‌ಬಿ ಪದವಿ ಕಡ್ಡಾಯ.'
+            };
+          }
+          if (course.id === 'bed-postgraduate' && !(isArts || isCommerce || isScienceBio || isScienceMaths || isEngineering)) {
+            return {
+              eligible: false,
+              isFutureStep: false,
+              reason: 'B.Ed requires a relevant recognized bachelor degree and subject combination.',
+              reasonKn: 'ಬಿಎಡ್‌ಗೆ ಸಂಬಂಧಿತ ಮಾನ್ಯ ಪದವಿ ಮತ್ತು ವಿಷಯ ಸಂಯೋಜನೆ ಅಗತ್ಯ.',
+              needsVerification: true
+            };
+          }
+          if (course.educationLevel === 'postgraduate') {
+            if (course.needs_verification || course.verifyFlag) {
+              return {
+                eligible: true,
+                isFutureStep: false,
+                reason: `${course.name} may be eligible after this bachelor's degree, but university-specific rules need verification.`,
+                reasonKn: `${course.nameKn || course.name} ಈ ಪದವಿಯ ನಂತರ ಲಭ್ಯವಾಗಬಹುದು; ವಿಶ್ವವಿದ್ಯಾಲಯದ ನಿಖರ ನಿಯಮ ಪರಿಶೀಲನೆ ಅಗತ್ಯ.`,
+                needsVerification: true
+              };
+            }
+          }
           return {
             eligible: true,
             isFutureStep: false,
             reason: `Eligible as an immediate postgraduate advancement after completing your Bachelor's degree.`,
             reasonKn: `ಪದವಿ ಪೂರ್ಣಗೊಳಿಸಿರುವುದರಿಂದ ಉನ್ನತ ಸ್ನಾತಕೋತ್ತರ ಅಧ್ಯಯನಕ್ಕೆ ನೀವು ಅರ್ಹರು.`
+          };
+        }
+
+        if (course.educationLevel === 'professional' &&
+            ['ca-chartered-accountant', 'cs-company-secretary', 'cma-cost-accountant'].includes(course.id)) {
+          return {
+            eligible: true,
+            isFutureStep: false,
+            reason: `${course.name} has graduate-entry provisions; confirm the applicable direct-entry route and current professional-body requirements before applying.`,
+            reasonKn: `${course.nameKn || course.name}ಗೆ ಪದವೀಧರರ ಪ್ರವೇಶ ನಿಯಮಗಳಿವೆ; ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು ಪ್ರಸ್ತುತ ವೃತ್ತಿಪರ ಸಂಸ್ಥೆಯ ನೇರ ಪ್ರವೇಶ ನಿಯಮಗಳನ್ನು ಪರಿಶೀಲಿಸಿ.`
           };
         }
 
@@ -475,7 +675,7 @@
       }
 
       // -------------------------------------------------------------
-      // RULE 5: AFTER PUC / 12TH (STREAM & SUBJECT-BASED ELIGIBILITY)
+      // RULE 6: AFTER PUC / 12TH (STREAM & SUBJECT-BASED ELIGIBILITY)
       // -------------------------------------------------------------
       if (isPUC) {
         const allowedStreams = course.allowedStreams || ['science', 'commerce', 'arts'];
